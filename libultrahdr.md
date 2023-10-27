@@ -8,21 +8,17 @@
 
 ### Functions
 
-- [decodeJPEGMetadata](../wiki/libultrahdr#decodejpegmetadata)
-- [encodeJPEGMetadata](../wiki/libultrahdr#encodejpegmetadata)
 - [getLibrary](../wiki/libultrahdr#getlibrary)
 
-## Type Aliases
+### Decoding
 
-### LibultraHDRModule
+- [decodeJPEGMetadata](../wiki/libultrahdr#decodejpegmetadata)
 
-Ƭ **LibultraHDRModule**: `MainModule`
+### Encoding
 
-#### Defined in
+- [encodeJPEGMetadata](../wiki/libultrahdr#encodejpegmetadata)
 
-[src/libultrahdr.ts:8](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/libultrahdr.ts#L8)
-
-## Functions
+## Decoding
 
 ### decodeJPEGMetadata
 
@@ -42,11 +38,15 @@ Decodes a JPEG file with an embedded Gainmap and XMP Metadata (aka JPEG-R)
 
 The decoded data
 
+**`Throws`**
+
+if the provided file cannot be parsed or does not contain a valid Gainmap
+
 #### Defined in
 
-[src/libultrahdr.ts:73](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/libultrahdr.ts#L73)
+[src/libultrahdr.ts:79](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/libultrahdr.ts#L79)
 
-___
+## Encoding
 
 ### encodeJPEGMetadata
 
@@ -69,7 +69,17 @@ an Uint8Array representing a JPEG-R file
 
 #### Defined in
 
-[src/libultrahdr.ts:28](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/libultrahdr.ts#L28)
+[src/libultrahdr.ts:31](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/libultrahdr.ts#L31)
+
+## Other
+
+### LibultraHDRModule
+
+Ƭ **LibultraHDRModule**: `MainModule`
+
+#### Defined in
+
+[src/libultrahdr.ts:8](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/libultrahdr.ts#L8)
 
 ___
 
@@ -85,4 +95,4 @@ Instances the WASM module and returns it, only one module will be created upon m
 
 #### Defined in
 
-[src/libultrahdr.ts:14](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/libultrahdr.ts#L14)
+[src/libultrahdr.ts:14](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/libultrahdr.ts#L14)

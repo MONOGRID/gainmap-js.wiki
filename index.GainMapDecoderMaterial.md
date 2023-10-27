@@ -2,6 +2,8 @@
 
 [index](../wiki/index).GainMapDecoderMaterial
 
+A Material which is able to decode the Gainmap into a full HDR Representation
+
 ## Hierarchy
 
 - `ShaderMaterial`
@@ -36,7 +38,7 @@ ShaderMaterial.constructor
 
 #### Defined in
 
-[src/materials/GainMapDecoderMaterial.ts:44](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/materials/GainMapDecoderMaterial.ts#L44)
+[src/materials/GainMapDecoderMaterial.ts:49](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/materials/GainMapDecoderMaterial.ts#L49)
 
 ## Accessors
 
@@ -48,9 +50,13 @@ ShaderMaterial.constructor
 
 `number`
 
+**`See`**
+
+[GainmapDecodingParameters](../wiki/index#gainmapdecodingparameters)
+
 #### Defined in
 
-[src/materials/GainMapDecoderMaterial.ts:71](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/materials/GainMapDecoderMaterial.ts#L71)
+[src/materials/GainMapDecoderMaterial.ts:79](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/materials/GainMapDecoderMaterial.ts#L79)
 
 • `set` **maxDisplayBoost**(`value`): `void`
 
@@ -66,4 +72,4 @@ ShaderMaterial.constructor
 
 #### Defined in
 
-[src/materials/GainMapDecoderMaterial.ts:72](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/materials/GainMapDecoderMaterial.ts#L72)
+[src/materials/GainMapDecoderMaterial.ts:80](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/materials/GainMapDecoderMaterial.ts#L80)
