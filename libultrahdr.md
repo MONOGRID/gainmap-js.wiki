@@ -50,7 +50,7 @@ if the provided file cannot be parsed or does not contain a valid Gainmap
 
 #### Defined in
 
-[src/libultrahdr.ts:79](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/libultrahdr.ts#L79)
+[src/libultrahdr.ts:79](https://github.com/MONOGRID/gainmap-js/blob/2011a39/src/libultrahdr.ts#L79)
 
 ## Encoding
 
@@ -65,7 +65,7 @@ as the sdr visualization and the gainMap encoded into a MPF (Multi-Picture Forma
 
 | Name | Type |
 | :------ | :------ |
-| `encodingResult` | [`GainmapEncodingResult`](../wiki/index#gainmapencodingresult) |
+| `encodingResult` | [`CompressedEncodingResult`](../wiki/index#compressedencodingresult) |
 
 #### Returns
 
@@ -75,7 +75,7 @@ an Uint8Array representing a JPEG-R file
 
 #### Defined in
 
-[src/libultrahdr.ts:31](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/libultrahdr.ts#L31)
+[src/libultrahdr.ts:31](https://github.com/MONOGRID/gainmap-js/blob/2011a39/src/libultrahdr.ts#L31)
 
 ## Other
 
@@ -151,4 +151,4 @@ Instances the WASM module and returns it, only one module will be created upon m
 
 #### Defined in
 
-[src/libultrahdr.ts:14](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/libultrahdr.ts#L14)
+[src/libultrahdr.ts:14](https://github.com/MONOGRID/gainmap-js/blob/2011a39/src/libultrahdr.ts#L14)
