@@ -16,6 +16,8 @@
 - [EncodeParametersBase](../wiki/index#encodeparametersbase)
 - [EncodeParametersWithMimetype](../wiki/index#encodeparameterswithmimetype)
 - [GainMapMetadata](../wiki/index#gainmapmetadata)
+- [GainmapDecodingParameters](../wiki/index#gainmapdecodingparameters)
+- [GainmapEncodingParameters](../wiki/index#gainmapencodingparameters)
 - [GainmapEncodingResult](../wiki/index#gainmapencodingresult)
 - [GainmapRawEncodingResult](../wiki/index#gainmaprawencodingresult)
 
@@ -32,11 +34,11 @@
 
 ### DecodeToDataArrayParameters
 
-Ƭ **DecodeToDataArrayParameters**: { `gainMap`: `ImageBitmap` ; `maxDisplayBoost`: `number` ; `renderer?`: `WebGLRenderer` ; `sdr`: `ImageBitmap`  } & [`GainMapMetadata`](../wiki/index#gainmapmetadata)
+Ƭ **DecodeToDataArrayParameters**: { `gainMap`: `ImageBitmap` ; `renderer?`: `WebGLRenderer` ; `sdr`: `ImageBitmap`  } & [`GainmapDecodingParameters`](../wiki/index#gainmapdecodingparameters) & [`GainMapMetadata`](../wiki/index#gainmapmetadata)
 
 #### Defined in
 
-[src/types.ts:197](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/types.ts#L197)
+[src/types.ts:240](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/types.ts#L240)
 
 ___
 
@@ -46,39 +48,29 @@ ___
 
 #### Defined in
 
-[src/types.ts:209](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/types.ts#L209)
+[src/types.ts:256](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/types.ts#L256)
 
 ___
 
 ### EncodeBuffersParameters
 
-Ƭ **EncodeBuffersParameters**: `Object`
+Ƭ **EncodeBuffersParameters**: [`GainmapEncodingParameters`](../wiki/index#gainmapencodingparameters) & { `hdr`: `Uint8Array` \| `Uint8ClampedArray` \| `Uint16Array` \| `Float32Array` ; `height`: `number` ; `sdr`: `Uint8ClampedArray` ; `width`: `number`  }
 
-#### Type declaration
-
-| Name | Type |
-| :------ | :------ |
-| `gamma?` | [`number`, `number`, `number`] |
-| `hdr` | `Uint8Array` \| `Uint8ClampedArray` \| `Uint16Array` \| `Float32Array` |
-| `height` | `number` |
-| `maxContentBoost?` | `number` |
-| `minContentBoost?` | `number` |
-| `sdr` | `Uint8ClampedArray` |
-| `width` | `number` |
+Parameters used to encode a GainMap
 
 #### Defined in
 
-[src/types.ts:170](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/types.ts#L170)
+[src/types.ts:205](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/types.ts#L205)
 
 ___
 
 ### EncodeMimetypeParameters
 
-Ƭ **EncodeMimetypeParameters**: { `flipY?`: `boolean` ; `outMimeType`: ``"image/png"`` \| ``"image/jpeg"`` \| ``"image/webp"`` ; `outQuality?`: `number`  } & { `source`: `ImageData`  } \| { `source`: `Uint8Array` \| `Uint8ClampedArray` ; `sourceMimeType`: `string`  }
+Ƭ **EncodeMimetypeParameters**: `EncodeMimeTypeOptions` & { `source`: `ImageData`  } \| { `source`: `Uint8Array` \| `Uint8ClampedArray` ; `sourceMimeType`: `string`  }
 
 #### Defined in
 
-[src/types.ts:180](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/types.ts#L180)
+[src/types.ts:224](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/types.ts#L224)
 
 ___
 
@@ -88,42 +80,31 @@ ___
 
 #### Defined in
 
-[src/types.ts:116](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/types.ts#L116)
+[src/types.ts:151](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/types.ts#L151)
 
 ___
 
 ### EncodeParametersBase
 
-Ƭ **EncodeParametersBase**: `Object`
+Ƭ **EncodeParametersBase**: [`GainmapEncodingParameters`](../wiki/index#gainmapencodingparameters) & { `image`: `EXR` \| `RGBE` \| `LogLuv` \| `DataTexture` ; `renderer?`: `WebGLRenderer` ; `withWorker?`: `WorkerInterfaceImplementation`  }
 
 Paramaters used to Encode a GainMap
 
-#### Type declaration
-
-| Name | Type | Description |
-| :------ | :------ | :------ |
-| `gamma?` | [`number`, `number`, `number`] | This is the gamma to apply to the stored map values. Typically you can use a gamma of 1.0. You can use a different value if your gain map has a very uneven distribution of log_recovery(x, y) values. For example, this might apply if a gain map has a lot of detail just above SDR range (represented as small log_recovery(x, y) values), and a very large map_max_log2 for the top end of the HDR rendition's desired brightness (represented by large log_recovery(x, y) values). In this case, you can use a map_gamma higher than 1.0 so that recovery(x, y) can precisely encode the detail in both the low end and high end of log_recovery(x, y). |
-| `image` | `EXR` \| `RGBE` \| `LogLuv` \| `DataTexture` | Input image for encoding, must be an HDR image |
-| `maxContentBoost?` | `number` | This value lets the content creator constrain how much brighter an image can get, when shown on an HDR display, relative to the SDR rendition. This value is a constant for a particular image. For example, if the value is four, then for any given pixel, the linear luminance of the displayed HDR rendition must be, at the most, 4x the linear luminance of the SDR rendition. In practice, this means that the brighter parts of the scene can be shown up to 4x brighter. In practice, this value is typically greater than 1.0. Always greater than or equal to Min content boost. |
-| `minContentBoost?` | `number` | This value lets the content creator constrain how much darker an image can get, when shown on an HDR display, relative to the SDR rendition. This value is a constant for a particular image. If, for example, the value is 0.5, then for any given pixel, the linear luminance of the displayed HDR rendition must be (at the least) 0.5x the linear luminance of the SDR rendition. In practice, this value is typically equal to or just less than 1.0. Always less than or equal to Max content boost. |
-| `renderer?` | `WebGLRenderer` | Optional WebGLRenderer, will be created and destroyed on demand if not provided. |
-| `withWorker?` | `WorkerInterfaceImplementation` | Encodes the Gainmap using a Web Worker |
-
 #### Defined in
 
-[src/types.ts:51](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/types.ts#L51)
+[src/types.ts:113](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/types.ts#L113)
 
 ___
 
 ### EncodeParametersWithMimetype
 
-Ƭ **EncodeParametersWithMimetype**: [`EncodeParametersBase`](../wiki/index#encodeparametersbase) & { `flipY?`: `boolean` ; `outMimeType`: ``"image/png"`` \| ``"image/jpeg"`` \| ``"image/webp"`` ; `outQuality?`: `number`  }
+Ƭ **EncodeParametersWithMimetype**: [`EncodeParametersBase`](../wiki/index#encodeparametersbase) & `EncodeMimeTypeOptions`
 
 Additional parameters to encode a GainMap compressed with a mimeType
 
 #### Defined in
 
-[src/types.ts:99](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/types.ts#L99)
+[src/types.ts:147](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/types.ts#L147)
 
 ___
 
@@ -131,13 +112,16 @@ ___
 
 Ƭ **GainMapMetadata**: `Object`
 
+This is the Metadata stored in an encoded Gainmap which is used
+to decode it and return an HDR image
+
 #### Type declaration
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
 | `gainMapMax` | [`number`, `number`, `number`] | This is log2 of max content boost, which is the maximum allowed ratio of the linear luminance for the Target HDR rendition relative to (divided by) that of the SDR image, at a given pixel. |
 | `gainMapMin` | [`number`, `number`, `number`] | This is log2 of min content boost, which is the minimum allowed ratio of the linear luminance for the target HDR rendition relative to (divided by) that of the SDR image, at a given pixel. |
-| `gamma` | [`number`, `number`, `number`] | This is the gamma to apply to the stored map values. |
+| `gamma` | [`number`, `number`, `number`] | This is the gamma to apply to the stored map values. Typically you can use a gamma of 1.0. You can use a different value if your gain map has a very uneven distribution of log_recovery(x, y) values. For example, this might apply if a gain map has a lot of detail just above SDR range (represented as small log_recovery(x, y) values), and a very large map_max_log2 for the top end of the HDR rendition's desired brightness (represented by large log_recovery(x, y) values). In this case, you can use a map_gamma higher than 1.0 so that recovery(x, y) can precisely encode the detail in both the low end and high end of log_recovery(x, y). |
 | `hdrCapacityMax` | `number` | Stores the value of hdr_capacity_max. This is log2 of the maximum display boost value for which the map is applied completely. This value also affects how much to apply the gain map based on the display boost. Must be greater than hdrCapacityMin. Required. |
 | `hdrCapacityMin` | `number` | This is log2 of the minimum display boost value for which the map is applied at all. This value also affects how much to apply the gain map based on the display boost. Must be 0.0 or greater. |
 | `offsetHdr` | [`number`, `number`, `number`] | This is the offset to apply to the HDR pixel values during gain map generation and application. |
@@ -145,7 +129,45 @@ ___
 
 #### Defined in
 
-[src/types.ts:8](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/types.ts#L8)
+[src/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/types.ts#L11)
+
+___
+
+### GainmapDecodingParameters
+
+Ƭ **GainmapDecodingParameters**: `Object`
+
+Parameters for decoding a Gainmap
+
+#### Type declaration
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `maxDisplayBoost` | `number` | The maximum available boost supported by a display, at a given point in time. This value can change over time based on device settings and other factors, such as ambient light conditions, or how many bright pixels are on the screen. |
+
+#### Defined in
+
+[src/types.ts:100](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/types.ts#L100)
+
+___
+
+### GainmapEncodingParameters
+
+Ƭ **GainmapEncodingParameters**: `Object`
+
+Parameters used by content Creators in order to create a GainMap
+
+#### Type declaration
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `gamma?` | [`number`, `number`, `number`] | This is the gamma to apply to the stored map values. Typically you can use a gamma of 1.0. You can use a different value if your gain map has a very uneven distribution of log_recovery(x, y) values. For example, this might apply if a gain map has a lot of detail just above SDR range (represented as small log_recovery(x, y) values), and a very large map_max_log2 for the top end of the HDR rendition's desired brightness (represented by large log_recovery(x, y) values). In this case, you can use a map_gamma higher than 1.0 so that recovery(x, y) can precisely encode the detail in both the low end and high end of log_recovery(x, y). |
+| `maxContentBoost?` | `number` | This value lets the content creator constrain how much brighter an image can get, when shown on an HDR display, relative to the SDR rendition. This value is a constant for a particular image. For example, if the value is four, then for any given pixel, the linear luminance of the displayed HDR rendition must be, at the most, 4x the linear luminance of the SDR rendition. In practice, this means that the brighter parts of the scene can be shown up to 4x brighter. In practice, this value is typically greater than 1.0. Always greater than or equal to Min content boost. |
+| `minContentBoost?` | `number` | This value lets the content creator constrain how much darker an image can get, when shown on an HDR display, relative to the SDR rendition. This value is a constant for a particular image. If, for example, the value is 0.5, then for any given pixel, the linear luminance of the displayed HDR rendition must be (at the least) 0.5x the linear luminance of the SDR rendition. In practice, this value is typically equal to or just less than 1.0. Always less than or equal to Max content boost. |
+
+#### Defined in
+
+[src/types.ts:65](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/types.ts#L65)
 
 ___
 
@@ -155,7 +177,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:120](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/types.ts#L120)
+[src/types.ts:155](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/types.ts#L155)
 
 ___
 
@@ -165,13 +187,15 @@ ___
 
 #### Defined in
 
-[src/types.ts:149](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/types.ts#L149)
+[src/types.ts:184](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/types.ts#L184)
 
 ## Functions
 
 ### convertImageBufferToMimetype
 
 ▸ **convertImageBufferToMimetype**(`params`): `Promise`<{ `data`: `Uint8Array` = arrBuffer; `height`: `number` ; `width`: `number`  }\>
+
+Converts a RAW RGBA image buffer into the provided `mimeType` using the provided `quality`
 
 #### Parameters
 
@@ -185,7 +209,7 @@ ___
 
 #### Defined in
 
-[src/encode-utils/encode-mimetype.ts:7](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/encode-utils/encode-mimetype.ts#L7)
+[src/encode-utils/encode-mimetype.ts:7](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/encode-utils/encode-mimetype.ts#L7)
 
 ___
 
@@ -207,7 +231,7 @@ Decodes a Gainmap to a raw `Uint16Array` which can be used to popupate a `DataTe
 
 #### Defined in
 
-[src/decode.ts:133](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/decode.ts#L133)
+[src/decode.ts:133](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/decode.ts#L133)
 
 ___
 
@@ -235,7 +259,7 @@ Decodes a gainmap using a WebGLRenderTarget
 
 #### Defined in
 
-[src/decode.ts:55](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/decode.ts#L55)
+[src/decode.ts:55](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/decode.ts#L55)
 
 ___
 
@@ -263,7 +287,7 @@ Encodes a Gainmap starting from an HDR file.
 
 #### Defined in
 
-[src/encode.ts:22](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/encode.ts#L22)
+[src/encode.ts:22](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/encode.ts#L22)
 
 ___
 
@@ -271,11 +295,17 @@ ___
 
 ▸ **encodeBuffers**(`params`): `Object`
 
+Calculates a Gainmap stasting from the HDR and the SDR Representation.
+
+This is the core of the encode process and will last many secods depending on the size of your HDR image.
+
+It can be run into a worker in order to avoid blocking the UI.
+
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `params` | [`EncodeBuffersParameters`](../wiki/index#encodebuffersparameters) |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `params` | [`EncodeBuffersParameters`](../wiki/index#encodebuffersparameters) | Encoding Params |
 
 #### Returns
 
@@ -286,7 +316,7 @@ ___
 | `gainMap` | `Uint8ClampedArray` | - |
 | `gainMapMax` | [`number`, `number`, `number`] | This is log2 of max content boost, which is the maximum allowed ratio of the linear luminance for the Target HDR rendition relative to (divided by) that of the SDR image, at a given pixel. |
 | `gainMapMin` | [`number`, `number`, `number`] | This is log2 of min content boost, which is the minimum allowed ratio of the linear luminance for the target HDR rendition relative to (divided by) that of the SDR image, at a given pixel. |
-| `gamma` | [`number`, `number`, `number`] | This is the gamma to apply to the stored map values. |
+| `gamma` | [`number`, `number`, `number`] | This is the gamma to apply to the stored map values. Typically you can use a gamma of 1.0. You can use a different value if your gain map has a very uneven distribution of log_recovery(x, y) values. For example, this might apply if a gain map has a lot of detail just above SDR range (represented as small log_recovery(x, y) values), and a very large map_max_log2 for the top end of the HDR rendition's desired brightness (represented by large log_recovery(x, y) values). In this case, you can use a map_gamma higher than 1.0 so that recovery(x, y) can precisely encode the detail in both the low end and high end of log_recovery(x, y). |
 | `hdrCapacityMax` | `number` | Stores the value of hdr_capacity_max. This is log2 of the maximum display boost value for which the map is applied completely. This value also affects how much to apply the gain map based on the display boost. Must be greater than hdrCapacityMin. Required. |
 | `hdrCapacityMin` | `number` | This is log2 of the minimum display boost value for which the map is applied at all. This value also affects how much to apply the gain map based on the display boost. Must be 0.0 or greater. |
 | `offsetHdr` | [`number`, `number`, `number`] | This is the offset to apply to the HDR pixel values during gain map generation and application. |
@@ -294,20 +324,22 @@ ___
 
 #### Defined in
 
-[src/encode-utils/encode-buffers.ts:9](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/encode-utils/encode-buffers.ts#L9)
+[src/encode-utils/encode-buffers.ts:14](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/encode-utils/encode-buffers.ts#L14)
 
 ___
 
 ### renderSDR
 
-▸ **renderSDR**(`tex`, `renderer?`): `Uint8ClampedArray`
+▸ **renderSDR**(`hdrTexture`, `renderer?`): `Uint8ClampedArray`
+
+Renders an SDR Representation of an HDR Image
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `tex` | `DataTexture` |
-| `renderer?` | `WebGLRenderer` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `hdrTexture` | `DataTexture` | The HDR image to be rendered |
+| `renderer?` | `WebGLRenderer` | (optional) WebGLRenderer to use diring the rendering, a disposable renderer will be create and destroyed if this is not provided. |
 
 #### Returns
 
@@ -315,4 +347,4 @@ ___
 
 #### Defined in
 
-[src/encode-utils/render-sdr.ts:40](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/encode-utils/render-sdr.ts#L40)
+[src/encode-utils/render-sdr.ts:41](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/encode-utils/render-sdr.ts#L41)

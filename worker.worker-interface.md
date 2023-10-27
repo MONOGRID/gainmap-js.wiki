@@ -25,7 +25,7 @@
 
 #### Defined in
 
-[src/worker/worker-interface.ts:10](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/worker/worker-interface.ts#L10)
+[src/worker/worker-interface.ts:10](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/worker/worker-interface.ts#L10)
 
 ___
 
@@ -45,4 +45,4 @@ ___
 
 #### Defined in
 
-[src/worker/worker-interface.ts:18](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/worker/worker-interface.ts#L18)
+[src/worker/worker-interface.ts:18](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/worker/worker-interface.ts#L18)

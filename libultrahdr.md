@@ -20,7 +20,7 @@
 
 #### Defined in
 
-[src/libultrahdr.ts:8](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/libultrahdr.ts#L8)
+[src/libultrahdr.ts:8](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/libultrahdr.ts#L8)
 
 ## Functions
 
@@ -44,7 +44,7 @@ The decoded data
 
 #### Defined in
 
-[src/libultrahdr.ts:73](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/libultrahdr.ts#L73)
+[src/libultrahdr.ts:73](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/libultrahdr.ts#L73)
 
 ___
 
@@ -69,7 +69,7 @@ an Uint8Array representing a JPEG-R file
 
 #### Defined in
 
-[src/libultrahdr.ts:28](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/libultrahdr.ts#L28)
+[src/libultrahdr.ts:28](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/libultrahdr.ts#L28)
 
 ___
 
@@ -85,4 +85,4 @@ Instances the WASM module and returns it, only one module will be created upon m
 
 #### Defined in
 
-[src/libultrahdr.ts:14](https://github.com/MONOGRID/gainmap-js/blob/3016cee/src/libultrahdr.ts#L14)
+[src/libultrahdr.ts:14](https://github.com/MONOGRID/gainmap-js/blob/6c04bc9/src/libultrahdr.ts#L14)
