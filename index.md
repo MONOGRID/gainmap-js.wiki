@@ -26,6 +26,7 @@
 ### Encoding Parameters
 
 - [EncodeBuffersParameters](../wiki/index#encodebuffersparameters)
+- [EncodeMimeTypeOptions](../wiki/index#encodemimetypeoptions)
 - [EncodeMimetypeParameters](../wiki/index#encodemimetypeparameters)
 - [EncodeParameters](../wiki/index#encodeparameters)
 - [EncodeParametersBase](../wiki/index#encodeparametersbase)
@@ -74,7 +75,7 @@ Uses [decodeToRenderTarget](../wiki/index#decodetorendertarget) internally then 
 
 #### Defined in
 
-[src/decode.ts:159](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/decode.ts#L159)
+[src/decode.ts:159](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/decode.ts#L159)
 
 ___
 
@@ -128,7 +129,7 @@ if the WebGLRenderer fails to render the gainmap
 
 #### Defined in
 
-[src/decode.ts:83](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/decode.ts#L83)
+[src/decode.ts:83](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/decode.ts#L83)
 
 ## Decoding Parameters
 
@@ -138,7 +139,7 @@ if the WebGLRenderer fails to render the gainmap
 
 #### Defined in
 
-[src/types.ts:268](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/types.ts#L268)
+[src/types.ts:270](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/types.ts#L270)
 
 ___
 
@@ -148,7 +149,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:287](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/types.ts#L287)
+[src/types.ts:289](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/types.ts#L289)
 
 ## Decoding Results
 
@@ -166,7 +167,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:298](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/types.ts#L298)
+[src/types.ts:300](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/types.ts#L300)
 
 ## Encoding Functions
 
@@ -196,7 +197,7 @@ if the function fails to create a canvas context
 
 #### Defined in
 
-[src/encode-utils/encode-mimetype.ts:33](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/encode-utils/encode-mimetype.ts#L33)
+[src/encode-utils/encode-mimetype.ts:33](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/encode-utils/encode-mimetype.ts#L33)
 
 ___
 
@@ -244,7 +245,7 @@ const gainmap = await encode({image})
 
 #### Defined in
 
-[src/encode.ts:41](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/encode.ts#L41)
+[src/encode.ts:41](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/encode.ts#L41)
 
 ___
 
@@ -281,7 +282,7 @@ It can be run into a worker in order to avoid blocking the UI.
 
 #### Defined in
 
-[src/encode-utils/encode-buffers.ts:16](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/encode-utils/encode-buffers.ts#L16)
+[src/encode-utils/encode-buffers.ts:16](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/encode-utils/encode-buffers.ts#L16)
 
 ___
 
@@ -308,7 +309,7 @@ if the WebGLRenderer fails to render the SDR image
 
 #### Defined in
 
-[src/encode-utils/render-sdr.ts:44](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/encode-utils/render-sdr.ts#L44)
+[src/encode-utils/render-sdr.ts:44](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/encode-utils/render-sdr.ts#L44)
 
 ## Encoding Parameters
 
@@ -320,17 +321,37 @@ Parameters used to encode a GainMap
 
 #### Defined in
 
-[src/types.ts:227](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/types.ts#L227)
+[src/types.ts:229](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/types.ts#L229)
+
+___
+
+### EncodeMimeTypeOptions
+
+Ƭ **EncodeMimeTypeOptions**: `Object`
+
+Options for encoing a RAW RGBA image into the specified mimeType
+
+#### Type declaration
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `flipY?` | `boolean` | FlipY of the encoding process |
+| `outMimeType` | ``"image/png"`` \| ``"image/jpeg"`` \| ``"image/webp"`` | The mimeType of the output |
+| `outQuality?` | `number` | Encoding quality [0-1] |
+
+#### Defined in
+
+[src/types.ts:146](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/types.ts#L146)
 
 ___
 
 ### EncodeMimetypeParameters
 
-Ƭ **EncodeMimetypeParameters**: `EncodeMimeTypeOptions` & { `source`: `ImageData`  } \| { `source`: `Uint8Array` \| `Uint8ClampedArray` ; `sourceMimeType`: `string`  }
+Ƭ **EncodeMimetypeParameters**: [`EncodeMimeTypeOptions`](../wiki/index#encodemimetypeoptions) & { `source`: `ImageData`  } \| { `source`: `Uint8Array` \| `Uint8ClampedArray` ; `sourceMimeType`: `string`  }
 
 #### Defined in
 
-[src/types.ts:249](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/types.ts#L249)
+[src/types.ts:251](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/types.ts#L251)
 
 ___
 
@@ -340,31 +361,31 @@ ___
 
 #### Defined in
 
-[src/types.ts:169](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/types.ts#L169)
+[src/types.ts:171](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/types.ts#L171)
 
 ___
 
 ### EncodeParametersBase
 
-Ƭ **EncodeParametersBase**: [`GainmapEncodingParameters`](../wiki/index#gainmapencodingparameters) & { `image`: `EXR` \| `RGBE` \| `LogLuv` \| `DataTexture` ; `renderer?`: `WebGLRenderer` ; `withWorker?`: `WorkerInterfaceImplementation`  }
+Ƭ **EncodeParametersBase**: [`GainmapEncodingParameters`](../wiki/index#gainmapencodingparameters) & { `image`: `EXR` \| `RGBE` \| `LogLuv` \| `DataTexture` ; `renderer?`: `WebGLRenderer` ; `withWorker?`: [`WorkerInterfaceImplementation`](../wiki/worker.worker-interface#workerinterfaceimplementation)  }
 
 Paramaters used to Encode a GainMap
 
 #### Defined in
 
-[src/types.ts:124](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/types.ts#L124)
+[src/types.ts:124](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/types.ts#L124)
 
 ___
 
 ### EncodeParametersWithMimetype
 
-Ƭ **EncodeParametersWithMimetype**: [`EncodeParametersBase`](../wiki/index#encodeparametersbase) & `EncodeMimeTypeOptions`
+Ƭ **EncodeParametersWithMimetype**: [`EncodeParametersBase`](../wiki/index#encodeparametersbase) & [`EncodeMimeTypeOptions`](../wiki/index#encodemimetypeoptions)
 
 Additional parameters to encode a GainMap compressed with a mimeType
 
 #### Defined in
 
-[src/types.ts:164](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/types.ts#L164)
+[src/types.ts:166](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/types.ts#L166)
 
 ___
 
@@ -384,7 +405,7 @@ Parameters used by content Creators in order to create a GainMap
 
 #### Defined in
 
-[src/types.ts:72](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/types.ts#L72)
+[src/types.ts:72](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/types.ts#L72)
 
 ## Encoding Results
 
@@ -394,7 +415,7 @@ Parameters used by content Creators in order to create a GainMap
 
 #### Defined in
 
-[src/types.ts:174](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/types.ts#L174)
+[src/types.ts:176](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/types.ts#L176)
 
 ___
 
@@ -404,7 +425,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:204](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/types.ts#L204)
+[src/types.ts:206](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/types.ts#L206)
 
 ## Gainmap Specifications
 
@@ -429,7 +450,7 @@ to decode it and return an HDR image
 
 #### Defined in
 
-[src/types.ts:15](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/types.ts#L15)
+[src/types.ts:15](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/types.ts#L15)
 
 ___
 
@@ -447,4 +468,4 @@ Parameters for decoding a Gainmap
 
 #### Defined in
 
-[src/types.ts:108](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/types.ts#L108)
+[src/types.ts:108](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/types.ts#L108)

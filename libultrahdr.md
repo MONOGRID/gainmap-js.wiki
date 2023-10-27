@@ -2,9 +2,15 @@
 
 ## Table of contents
 
+### Interfaces
+
+- [MainModule](../wiki/libultrahdr.MainModule)
+
 ### Type Aliases
 
-- [LibultraHDRModule](../wiki/libultrahdr#libultrahdrmodule)
+- [JPEGRInfo](../wiki/libultrahdr#jpegrinfo)
+- [UltraHDRMetadata](../wiki/libultrahdr#ultrahdrmetadata)
+- [UltraHDRUnpacked](../wiki/libultrahdr#ultrahdrunpacked)
 
 ### Functions
 
@@ -44,7 +50,7 @@ if the provided file cannot be parsed or does not contain a valid Gainmap
 
 #### Defined in
 
-[src/libultrahdr.ts:79](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/libultrahdr.ts#L79)
+[src/libultrahdr.ts:79](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/libultrahdr.ts#L79)
 
 ## Encoding
 
@@ -69,30 +75,80 @@ an Uint8Array representing a JPEG-R file
 
 #### Defined in
 
-[src/libultrahdr.ts:31](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/libultrahdr.ts#L31)
+[src/libultrahdr.ts:31](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/libultrahdr.ts#L31)
 
 ## Other
 
-### LibultraHDRModule
+### JPEGRInfo
 
-Ƭ **LibultraHDRModule**: `MainModule`
+Ƭ **JPEGRInfo**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `height` | `number` |
+| `width` | `number` |
 
 #### Defined in
 
-[src/libultrahdr.ts:8](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/libultrahdr.ts#L8)
+libultrahdr-wasm/build/libultrahdr.d.ts:1
+
+___
+
+### UltraHDRMetadata
+
+Ƭ **UltraHDRMetadata**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `gamma` | `number` |
+| `hdrCapacityMax` | `number` |
+| `hdrCapacityMin` | `number` |
+| `maxContentBoost` | `number` |
+| `minContentBoost` | `number` |
+| `offsetHdr` | `number` |
+| `offsetSdr` | `number` |
+| `version` | `ArrayBuffer` \| `Uint8Array` \| `Uint8ClampedArray` \| `Int8Array` \| `string` |
+
+#### Defined in
+
+libultrahdr-wasm/build/libultrahdr.d.ts:6
+
+___
+
+### UltraHDRUnpacked
+
+Ƭ **UltraHDRUnpacked**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `errorMessage` | `any` |
+| `gainMap` | `any` |
+| `metadata` | `ArrayBuffer` \| `Uint8Array` \| `Uint8ClampedArray` \| `Int8Array` \| `string` |
+| `sdr` | `any` |
+| `success` | `boolean` |
+
+#### Defined in
+
+libultrahdr-wasm/build/libultrahdr.d.ts:17
 
 ___
 
 ### getLibrary
 
-▸ **getLibrary**(): `Promise`<`MainModule`\>
+▸ **getLibrary**(): `Promise`<[`MainModule`](../wiki/libultrahdr.MainModule)\>
 
 Instances the WASM module and returns it, only one module will be created upon multiple calls
 
 #### Returns
 
-`Promise`<`MainModule`\>
+`Promise`<[`MainModule`](../wiki/libultrahdr.MainModule)\>
 
 #### Defined in
 
-[src/libultrahdr.ts:14](https://github.com/MONOGRID/gainmap-js/blob/168c96b/src/libultrahdr.ts#L14)
+[src/libultrahdr.ts:14](https://github.com/MONOGRID/gainmap-js/blob/a30708f/src/libultrahdr.ts#L14)
