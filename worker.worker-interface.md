@@ -30,7 +30,7 @@
 
 #### Defined in
 
-[src/worker/worker-types.ts:33](https://github.com/MONOGRID/gainmap-js/blob/34a22ad/src/worker/worker-types.ts#L33)
+[src/worker/worker-types.ts:33](https://github.com/MONOGRID/gainmap-js/blob/ffdd74b/src/worker/worker-types.ts#L33)
 
 ___
 
@@ -42,7 +42,7 @@ Transferable
 
 #### Defined in
 
-[src/worker/worker-types.ts:23](https://github.com/MONOGRID/gainmap-js/blob/34a22ad/src/worker/worker-types.ts#L23)
+[src/worker/worker-types.ts:23](https://github.com/MONOGRID/gainmap-js/blob/ffdd74b/src/worker/worker-types.ts#L23)
 
 ___
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[src/worker/worker-types.ts:31](https://github.com/MONOGRID/gainmap-js/blob/34a22ad/src/worker/worker-types.ts#L31)
+[src/worker/worker-types.ts:31](https://github.com/MONOGRID/gainmap-js/blob/ffdd74b/src/worker/worker-types.ts#L31)
 
 ___
 
@@ -90,15 +90,10 @@ ___
 | `compress.request.payload` | [`CompressParameters`](../wiki/index#compressparameters) |
 | `compress.request.type` | ``"compress"`` |
 | `compress.result` | `Awaited`<[`CompressedImage`](../wiki/index#compressedimage)\> & { `source`: `Uint8ClampedArray`  } |
-| `encodeGainmapBuffers` | { `request`: { `payload`: [`EncodeBuffersParameters`](../wiki/index#encodebuffersparameters) ; `type`: ``"encode-gainmap-buffers"``  } ; `result`: [`EncodeBuffersResult`](../wiki/index#encodebuffersresult) & { `hdr`: [`EncodeBuffersParameters`](../wiki/index#encodebuffersparameters)[``"hdr"``] ; `sdr`: [`EncodeBuffersParameters`](../wiki/index#encodebuffersparameters)[``"sdr"``]  }  } |
-| `encodeGainmapBuffers.request` | { `payload`: [`EncodeBuffersParameters`](../wiki/index#encodebuffersparameters) ; `type`: ``"encode-gainmap-buffers"``  } |
-| `encodeGainmapBuffers.request.payload` | [`EncodeBuffersParameters`](../wiki/index#encodebuffersparameters) |
-| `encodeGainmapBuffers.request.type` | ``"encode-gainmap-buffers"`` |
-| `encodeGainmapBuffers.result` | [`EncodeBuffersResult`](../wiki/index#encodebuffersresult) & { `hdr`: [`EncodeBuffersParameters`](../wiki/index#encodebuffersparameters)[``"hdr"``] ; `sdr`: [`EncodeBuffersParameters`](../wiki/index#encodebuffersparameters)[``"sdr"``]  } |
 
 #### Defined in
 
-[src/worker/worker-types.ts:3](https://github.com/MONOGRID/gainmap-js/blob/34a22ad/src/worker/worker-types.ts#L3)
+[src/worker/worker-types.ts:3](https://github.com/MONOGRID/gainmap-js/blob/ffdd74b/src/worker/worker-types.ts#L3)
 
 ___
 
@@ -108,7 +103,7 @@ ___
 
 #### Defined in
 
-[src/worker/worker-types.ts:25](https://github.com/MONOGRID/gainmap-js/blob/34a22ad/src/worker/worker-types.ts#L25)
+[src/worker/worker-types.ts:25](https://github.com/MONOGRID/gainmap-js/blob/ffdd74b/src/worker/worker-types.ts#L25)
 
 ___
 
@@ -118,7 +113,7 @@ ___
 
 #### Defined in
 
-[src/worker/worker-types.ts:29](https://github.com/MONOGRID/gainmap-js/blob/34a22ad/src/worker/worker-types.ts#L29)
+[src/worker/worker-types.ts:29](https://github.com/MONOGRID/gainmap-js/blob/ffdd74b/src/worker/worker-types.ts#L29)
 
 ## Functions
 
@@ -138,7 +133,7 @@ ___
 
 #### Defined in
 
-[src/worker/worker-interface.ts:12](https://github.com/MONOGRID/gainmap-js/blob/34a22ad/src/worker/worker-interface.ts#L12)
+[src/worker/worker-interface.ts:12](https://github.com/MONOGRID/gainmap-js/blob/ffdd74b/src/worker/worker-interface.ts#L12)
 
 ___
 
@@ -158,4 +153,4 @@ ___
 
 #### Defined in
 
-[src/worker/worker-interface.ts:20](https://github.com/MONOGRID/gainmap-js/blob/34a22ad/src/worker/worker-interface.ts#L20)
+[src/worker/worker-interface.ts:20](https://github.com/MONOGRID/gainmap-js/blob/ffdd74b/src/worker/worker-interface.ts#L20)

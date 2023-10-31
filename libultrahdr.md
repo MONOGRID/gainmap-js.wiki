@@ -28,7 +28,7 @@
 
 ### decodeJPEGMetadata
 
-▸ **decodeJPEGMetadata**(`file`): `Promise`<{ `errorMessage`: `any` ; `gainMap`: `any` ; `metadata`: `string` \| `Uint8ClampedArray` \| `Uint8Array` \| `ArrayBuffer` \| `Int8Array` ; `parsedMetadata`: [`GainMapMetadata`](../wiki/index#gainmapmetadata) ; `sdr`: `any` ; `success`: `boolean`  }\>
+▸ **decodeJPEGMetadata**(`file`): `Promise`<{ `errorMessage`: `any` ; `gainMap`: `any` ; `metadata`: `string` \| `Uint8ClampedArray` \| `ArrayBuffer` \| `Uint8Array` \| `Int8Array` ; `parsedMetadata`: [`GainMapMetadata`](../wiki/index#gainmapmetadata) ; `sdr`: `any` ; `success`: `boolean`  }\>
 
 Decodes a JPEG file with an embedded Gainmap and XMP Metadata (aka JPEG-R)
 
@@ -40,7 +40,7 @@ Decodes a JPEG file with an embedded Gainmap and XMP Metadata (aka JPEG-R)
 
 #### Returns
 
-`Promise`<{ `errorMessage`: `any` ; `gainMap`: `any` ; `metadata`: `string` \| `Uint8ClampedArray` \| `Uint8Array` \| `ArrayBuffer` \| `Int8Array` ; `parsedMetadata`: [`GainMapMetadata`](../wiki/index#gainmapmetadata) ; `sdr`: `any` ; `success`: `boolean`  }\>
+`Promise`<{ `errorMessage`: `any` ; `gainMap`: `any` ; `metadata`: `string` \| `Uint8ClampedArray` \| `ArrayBuffer` \| `Uint8Array` \| `Int8Array` ; `parsedMetadata`: [`GainMapMetadata`](../wiki/index#gainmapmetadata) ; `sdr`: `any` ; `success`: `boolean`  }\>
 
 The decoded data
 
@@ -50,7 +50,7 @@ if the provided file cannot be parsed or does not contain a valid Gainmap
 
 #### Defined in
 
-[src/libultrahdr.ts:94](https://github.com/MONOGRID/gainmap-js/blob/34a22ad/src/libultrahdr.ts#L94)
+[src/libultrahdr.ts:94](https://github.com/MONOGRID/gainmap-js/blob/ffdd74b/src/libultrahdr.ts#L94)
 
 ## Encoding
 
@@ -83,7 +83,7 @@ If `encodingResult.gainMap.mimeType !== 'image/jpeg'`
 
 #### Defined in
 
-[src/libultrahdr.ts:35](https://github.com/MONOGRID/gainmap-js/blob/34a22ad/src/libultrahdr.ts#L35)
+[src/libultrahdr.ts:35](https://github.com/MONOGRID/gainmap-js/blob/ffdd74b/src/libultrahdr.ts#L35)
 
 ## General
 
@@ -99,7 +99,7 @@ Instances the WASM module and returns it, only one module will be created upon m
 
 #### Defined in
 
-[src/libultrahdr.ts:16](https://github.com/MONOGRID/gainmap-js/blob/34a22ad/src/libultrahdr.ts#L16)
+[src/libultrahdr.ts:16](https://github.com/MONOGRID/gainmap-js/blob/ffdd74b/src/libultrahdr.ts#L16)
 
 ## Other
 
