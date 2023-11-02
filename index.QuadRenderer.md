@@ -58,7 +58,7 @@ Utility structure used for rendering a texture with a material
 
 #### Defined in
 
-[src/utils/QuadRenderer.ts:59](https://github.com/MONOGRID/gainmap-js/blob/20d6a09/src/utils/QuadRenderer.ts#L59)
+[src/utils/QuadRenderer.ts:59](https://github.com/MONOGRID/gainmap-js/blob/60f082a/src/utils/QuadRenderer.ts#L59)
 
 ## Accessors
 
@@ -74,7 +74,7 @@ Height of the texture
 
 #### Defined in
 
-[src/utils/QuadRenderer.ts:189](https://github.com/MONOGRID/gainmap-js/blob/20d6a09/src/utils/QuadRenderer.ts#L189)
+[src/utils/QuadRenderer.ts:189](https://github.com/MONOGRID/gainmap-js/blob/60f082a/src/utils/QuadRenderer.ts#L189)
 
 • `set` **height**(`value`): `void`
 
@@ -90,7 +90,7 @@ Height of the texture
 
 #### Defined in
 
-[src/utils/QuadRenderer.ts:190](https://github.com/MONOGRID/gainmap-js/blob/20d6a09/src/utils/QuadRenderer.ts#L190)
+[src/utils/QuadRenderer.ts:190](https://github.com/MONOGRID/gainmap-js/blob/60f082a/src/utils/QuadRenderer.ts#L190)
 
 ___
 
@@ -106,7 +106,7 @@ The `Material` used.
 
 #### Defined in
 
-[src/utils/QuadRenderer.ts:214](https://github.com/MONOGRID/gainmap-js/blob/20d6a09/src/utils/QuadRenderer.ts#L214)
+[src/utils/QuadRenderer.ts:214](https://github.com/MONOGRID/gainmap-js/blob/60f082a/src/utils/QuadRenderer.ts#L214)
 
 ___
 
@@ -122,7 +122,7 @@ The `WebGLRenderTarget` used.
 
 #### Defined in
 
-[src/utils/QuadRenderer.ts:203](https://github.com/MONOGRID/gainmap-js/blob/20d6a09/src/utils/QuadRenderer.ts#L203)
+[src/utils/QuadRenderer.ts:203](https://github.com/MONOGRID/gainmap-js/blob/60f082a/src/utils/QuadRenderer.ts#L203)
 
 • `set` **renderTarget**(`value`): `void`
 
@@ -138,7 +138,7 @@ The `WebGLRenderTarget` used.
 
 #### Defined in
 
-[src/utils/QuadRenderer.ts:204](https://github.com/MONOGRID/gainmap-js/blob/20d6a09/src/utils/QuadRenderer.ts#L204)
+[src/utils/QuadRenderer.ts:204](https://github.com/MONOGRID/gainmap-js/blob/60f082a/src/utils/QuadRenderer.ts#L204)
 
 ___
 
@@ -154,7 +154,7 @@ The renderer used
 
 #### Defined in
 
-[src/utils/QuadRenderer.ts:198](https://github.com/MONOGRID/gainmap-js/blob/20d6a09/src/utils/QuadRenderer.ts#L198)
+[src/utils/QuadRenderer.ts:198](https://github.com/MONOGRID/gainmap-js/blob/60f082a/src/utils/QuadRenderer.ts#L198)
 
 ___
 
@@ -170,7 +170,7 @@ Width of the texture
 
 #### Defined in
 
-[src/utils/QuadRenderer.ts:180](https://github.com/MONOGRID/gainmap-js/blob/20d6a09/src/utils/QuadRenderer.ts#L180)
+[src/utils/QuadRenderer.ts:180](https://github.com/MONOGRID/gainmap-js/blob/60f082a/src/utils/QuadRenderer.ts#L180)
 
 • `set` **width**(`value`): `void`
 
@@ -186,7 +186,7 @@ Width of the texture
 
 #### Defined in
 
-[src/utils/QuadRenderer.ts:181](https://github.com/MONOGRID/gainmap-js/blob/20d6a09/src/utils/QuadRenderer.ts#L181)
+[src/utils/QuadRenderer.ts:181](https://github.com/MONOGRID/gainmap-js/blob/60f082a/src/utils/QuadRenderer.ts#L181)
 
 ## Methods
 
@@ -202,7 +202,7 @@ If using a disposable renderer, it will dispose it.
 
 #### Defined in
 
-[src/utils/QuadRenderer.ts:169](https://github.com/MONOGRID/gainmap-js/blob/20d6a09/src/utils/QuadRenderer.ts#L169)
+[src/utils/QuadRenderer.ts:169](https://github.com/MONOGRID/gainmap-js/blob/60f082a/src/utils/QuadRenderer.ts#L169)
 
 ___
 
@@ -218,7 +218,7 @@ Renders the input texture using the specified material
 
 #### Defined in
 
-[src/utils/QuadRenderer.ts:119](https://github.com/MONOGRID/gainmap-js/blob/20d6a09/src/utils/QuadRenderer.ts#L119)
+[src/utils/QuadRenderer.ts:119](https://github.com/MONOGRID/gainmap-js/blob/60f082a/src/utils/QuadRenderer.ts#L119)
 
 ___
 
@@ -234,7 +234,7 @@ Obtains a Buffer containing the rendered texture.
 
 #### Defined in
 
-[src/utils/QuadRenderer.ts:135](https://github.com/MONOGRID/gainmap-js/blob/20d6a09/src/utils/QuadRenderer.ts#L135)
+[src/utils/QuadRenderer.ts:135](https://github.com/MONOGRID/gainmap-js/blob/60f082a/src/utils/QuadRenderer.ts#L135)
 
 ___
 
@@ -250,4 +250,4 @@ Instantiates a temporary renderer
 
 #### Defined in
 
-[src/utils/QuadRenderer.ts:103](https://github.com/MONOGRID/gainmap-js/blob/20d6a09/src/utils/QuadRenderer.ts#L103)
+[src/utils/QuadRenderer.ts:103](https://github.com/MONOGRID/gainmap-js/blob/60f082a/src/utils/QuadRenderer.ts#L103)
