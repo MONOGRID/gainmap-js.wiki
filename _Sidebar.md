@@ -6,4 +6,4 @@
 
 - [index](../wiki/index)
 - [libultrahdr](../wiki/libultrahdr)
-- [worker/worker-interface](../wiki/worker.worker-interface)
+- [worker-interface](../wiki/worker-interface)
