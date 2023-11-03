@@ -1,4 +1,4 @@
-## gainmap-js
+## @monogrid/gainmap-js
 
 - [Home](../wiki/Home)
 

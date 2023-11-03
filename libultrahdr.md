@@ -47,8 +47,8 @@ The decoded data
 **`Example`**
 
 ```ts
-import { decode } from 'gainmap-js'
-import { decodeJPEGMetadata } from 'gainmap-js/libultrahdr'
+import { decode } from '@monogrid/gainmap-js'
+import { decodeJPEGMetadata } from '@monogrid/gainmap-js/libultrahdr'
 import { Mesh, MeshBasicMaterial, PlaneGeometry } from 'three'
 // fetch a JPEG image containing a gainmap as ArrayBuffer
 const gainmap = await (await fetch('gainmap.jpeg')).arrayBuffer()
@@ -75,7 +75,7 @@ if the provided file cannot be parsed or does not contain a valid Gainmap
 
 #### Defined in
 
-[src/libultrahdr.ts:176](https://github.com/MONOGRID/gainmap-js/blob/60d58dc/src/libultrahdr.ts#L176)
+[src/libultrahdr.ts:176](https://github.com/MONOGRID/gainmap-js/blob/0e30758/src/libultrahdr.ts#L176)
 
 ## Encoding
 
@@ -101,8 +101,8 @@ an Uint8Array representing a JPEG-R file
 **`Example`**
 
 ```ts
-import { compress, encode, findTextureMinMax } from 'gainmap-js'
-import { encodeJPEGMetadata } from 'gainmap-js/libultrahdr'
+import { compress, encode, findTextureMinMax } from '@monogrid/gainmap-js'
+import { encodeJPEGMetadata } from '@monogrid/gainmap-js/libultrahdr'
 import { EXRLoader } from 'three/examples/jsm/loaders/EXRLoader.js'
 
 // load an HDR file
@@ -168,7 +168,7 @@ If `encodingResult.gainMap.mimeType !== 'image/jpeg'`
 
 #### Defined in
 
-[src/libultrahdr.ts:93](https://github.com/MONOGRID/gainmap-js/blob/60d58dc/src/libultrahdr.ts#L93)
+[src/libultrahdr.ts:93](https://github.com/MONOGRID/gainmap-js/blob/0e30758/src/libultrahdr.ts#L93)
 
 ## General
 
@@ -184,7 +184,7 @@ Instances the WASM module and returns it, only one module will be created upon m
 
 #### Defined in
 
-[src/libultrahdr.ts:16](https://github.com/MONOGRID/gainmap-js/blob/60d58dc/src/libultrahdr.ts#L16)
+[src/libultrahdr.ts:16](https://github.com/MONOGRID/gainmap-js/blob/0e30758/src/libultrahdr.ts#L16)
 
 ## Other
 
