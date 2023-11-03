@@ -38,7 +38,7 @@ ShaderMaterial.constructor
 
 #### Defined in
 
-[src/materials/GainMapDecoderMaterial.ts:49](https://github.com/MONOGRID/gainmap-js/blob/0e30758/src/materials/GainMapDecoderMaterial.ts#L49)
+[src/materials/GainMapDecoderMaterial.ts:49](https://github.com/MONOGRID/gainmap-js/blob/cffff0b/src/materials/GainMapDecoderMaterial.ts#L49)
 
 ## Accessors
 
@@ -56,7 +56,7 @@ ShaderMaterial.constructor
 
 #### Defined in
 
-[src/materials/GainMapDecoderMaterial.ts:82](https://github.com/MONOGRID/gainmap-js/blob/0e30758/src/materials/GainMapDecoderMaterial.ts#L82)
+[src/materials/GainMapDecoderMaterial.ts:82](https://github.com/MONOGRID/gainmap-js/blob/cffff0b/src/materials/GainMapDecoderMaterial.ts#L82)
 
 • `set` **maxDisplayBoost**(`value`): `void`
 
@@ -72,4 +72,4 @@ ShaderMaterial.constructor
 
 #### Defined in
 
-[src/materials/GainMapDecoderMaterial.ts:83](https://github.com/MONOGRID/gainmap-js/blob/0e30758/src/materials/GainMapDecoderMaterial.ts#L83)
+[src/materials/GainMapDecoderMaterial.ts:83](https://github.com/MONOGRID/gainmap-js/blob/cffff0b/src/materials/GainMapDecoderMaterial.ts#L83)
