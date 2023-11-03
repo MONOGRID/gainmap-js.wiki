@@ -30,7 +30,7 @@
 
 #### Defined in
 
-[src/worker-types.ts:26](https://github.com/MONOGRID/gainmap-js/blob/f7cebbe/src/worker-types.ts#L26)
+[src/worker-types.ts:26](https://github.com/MONOGRID/gainmap-js/blob/b959691/src/worker-types.ts#L26)
 
 ___
 
@@ -42,7 +42,7 @@ Transferable
 
 #### Defined in
 
-[src/worker-types.ts:16](https://github.com/MONOGRID/gainmap-js/blob/f7cebbe/src/worker-types.ts#L16)
+[src/worker-types.ts:16](https://github.com/MONOGRID/gainmap-js/blob/b959691/src/worker-types.ts#L16)
 
 ___
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[src/worker-types.ts:24](https://github.com/MONOGRID/gainmap-js/blob/f7cebbe/src/worker-types.ts#L24)
+[src/worker-types.ts:24](https://github.com/MONOGRID/gainmap-js/blob/b959691/src/worker-types.ts#L24)
 
 ___
 
@@ -93,7 +93,7 @@ ___
 
 #### Defined in
 
-[src/worker-types.ts:3](https://github.com/MONOGRID/gainmap-js/blob/f7cebbe/src/worker-types.ts#L3)
+[src/worker-types.ts:3](https://github.com/MONOGRID/gainmap-js/blob/b959691/src/worker-types.ts#L3)
 
 ___
 
@@ -103,7 +103,7 @@ ___
 
 #### Defined in
 
-[src/worker-types.ts:18](https://github.com/MONOGRID/gainmap-js/blob/f7cebbe/src/worker-types.ts#L18)
+[src/worker-types.ts:18](https://github.com/MONOGRID/gainmap-js/blob/b959691/src/worker-types.ts#L18)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[src/worker-types.ts:22](https://github.com/MONOGRID/gainmap-js/blob/f7cebbe/src/worker-types.ts#L22)
+[src/worker-types.ts:22](https://github.com/MONOGRID/gainmap-js/blob/b959691/src/worker-types.ts#L22)
 
 ## Functions
 
@@ -135,7 +135,7 @@ Wraps a Regular worker into a `PromiseWorker`
 
 #### Defined in
 
-[src/worker-interface.ts:13](https://github.com/MONOGRID/gainmap-js/blob/f7cebbe/src/worker-interface.ts#L13)
+[src/worker-interface.ts:13](https://github.com/MONOGRID/gainmap-js/blob/b959691/src/worker-interface.ts#L13)
 
 ___
 
@@ -170,4 +170,4 @@ const workerInterface = getWorkerInterface(promiseWorker)
 
 #### Defined in
 
-[src/worker-interface.ts:32](https://github.com/MONOGRID/gainmap-js/blob/f7cebbe/src/worker-interface.ts#L32)
+[src/worker-interface.ts:32](https://github.com/MONOGRID/gainmap-js/blob/b959691/src/worker-interface.ts#L32)
