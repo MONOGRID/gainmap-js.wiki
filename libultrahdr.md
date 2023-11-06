@@ -24,6 +24,10 @@
 
 - [getLibrary](../wiki/libultrahdr#getlibrary)
 
+### Loaders
+
+- [JPEGRLoader](../wiki/libultrahdr.JPEGRLoader)
+
 ## Decoding
 
 ### decodeJPEGMetadata
@@ -47,26 +51,13 @@ The decoded data
 **`Example`**
 
 ```ts
-import { decode } from '@monogrid/gainmap-js'
 import { decodeJPEGMetadata } from '@monogrid/gainmap-js/libultrahdr'
-import { Mesh, MeshBasicMaterial, PlaneGeometry } from 'three'
+
 // fetch a JPEG image containing a gainmap as ArrayBuffer
-const gainmap = await (await fetch('gainmap.jpeg')).arrayBuffer()
+const gainmap = new Uint8Array(await (await fetch('gainmap.jpeg')).arrayBuffer())
 
 // extract data from the JPEG
-const { sdr, gainMap, parsedMetadata } = await decodeJPEGMetadata(new Uint8Array(gainmap))
-
-// restore the HDR texture
-const result = await decode({
-  sdr,
-  gainMap,
-  // this will restore the full HDR range
-  maxDisplayBoost: Math.pow(2, parsedMetadata.hdrCapacityMax),
-  ...parsedMetadata
-})
-
-// result can be used to populate a Texture
-const mesh = new Mesh(new PlaneGeometry(), new MeshBasicMaterial({ map: result.renderTarget.texture }))
+const { gainMap, sdr, parsedMetadata } = await decodeJPEGMetadata(gainmap)
 ```
 
 **`Throws`**
@@ -75,7 +66,7 @@ if the provided file cannot be parsed or does not contain a valid Gainmap
 
 #### Defined in
 
-[src/libultrahdr.ts:176](https://github.com/MONOGRID/gainmap-js/blob/a23f6d1/src/libultrahdr.ts#L176)
+[src/libultrahdr.ts:172](https://github.com/MONOGRID/gainmap-js/blob/ba5f3c5/src/libultrahdr.ts#L172)
 
 ## Encoding
 
@@ -119,9 +110,17 @@ const encodingResult = encode({
 })
 
 // obtain the RAW RGBA SDR buffer and create an ImageData
-const sdrImageData = new ImageData(encodingResult.sdr.toArray(), encodingResult.sdr.width, encodingResult.sdr.height)
+const sdrImageData = new ImageData(
+  encodingResult.sdr.toArray(),
+  encodingResult.sdr.width,
+  encodingResult.sdr.height
+)
 // obtain the RAW RGBA Gain map buffer and create an ImageData
-const gainMapImageData = new ImageData(encodingResult.gainMap.toArray(), encodingResult.gainMap.width, encodingResult.gainMap.height)
+const gainMapImageData = new ImageData(
+  encodingResult.gainMap.toArray(),
+  encodingResult.gainMap.width,
+  encodingResult.gainMap.height
+)
 
 // parallel compress the RAW buffers into the specified mimeType
 const mimeType = 'image/jpeg'
@@ -168,7 +167,7 @@ If `encodingResult.gainMap.mimeType !== 'image/jpeg'`
 
 #### Defined in
 
-[src/libultrahdr.ts:93](https://github.com/MONOGRID/gainmap-js/blob/a23f6d1/src/libultrahdr.ts#L93)
+[src/libultrahdr.ts:103](https://github.com/MONOGRID/gainmap-js/blob/ba5f3c5/src/libultrahdr.ts#L103)
 
 ## General
 
@@ -184,7 +183,7 @@ Instances the WASM module and returns it, only one module will be created upon m
 
 #### Defined in
 
-[src/libultrahdr.ts:16](https://github.com/MONOGRID/gainmap-js/blob/a23f6d1/src/libultrahdr.ts#L16)
+[src/libultrahdr.ts:18](https://github.com/MONOGRID/gainmap-js/blob/ba5f3c5/src/libultrahdr.ts#L18)
 
 ## Other
 
