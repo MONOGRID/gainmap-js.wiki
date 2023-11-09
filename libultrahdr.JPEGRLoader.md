@@ -36,7 +36,7 @@ renderer.render(scene, new PerspectiveCamera())
 
 // `result.renderTarget.texture` must be
 // converted to `DataTexture` in order
-// to use it as Equirectanmgular scene background
+// to use it as Equirectangular scene background
 // if needed
 
 scene.background = result.toDataTexture()
@@ -79,7 +79,7 @@ LoaderBase<string\>.constructor
 
 #### Defined in
 
-[src/loaders/LoaderBase.ts:28](https://github.com/MONOGRID/gainmap-js/blob/cc75eb7/src/loaders/LoaderBase.ts#L28)
+[src/loaders/LoaderBase.ts:28](https://github.com/MONOGRID/gainmap-js/blob/48d9384/src/loaders/LoaderBase.ts#L28)
 
 ## Methods
 
@@ -106,4 +106,4 @@ LoaderBase.load
 
 #### Defined in
 
-[src/loaders/JPEGRLoader.ts:64](https://github.com/MONOGRID/gainmap-js/blob/cc75eb7/src/loaders/JPEGRLoader.ts#L64)
+[src/loaders/JPEGRLoader.ts:64](https://github.com/MONOGRID/gainmap-js/blob/48d9384/src/loaders/JPEGRLoader.ts#L64)
