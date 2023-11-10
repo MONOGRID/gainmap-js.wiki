@@ -32,13 +32,17 @@ A Material which is able to encode a gainmap
 
 ### constructor
 
-• **new GainMapEncoderMaterial**(`params`)
+• **new GainMapEncoderMaterial**(`params`): [`GainMapEncoderMaterial`](../wiki/index.GainMapEncoderMaterial)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `params` | { `hdr`: `Texture` ; `sdr`: `Texture`  } & [`GainmapEncodingParameters`](../wiki/index#gainmapencodingparameters) |
+| `params` | \{ `hdr`: `Texture` ; `sdr`: `Texture`  } & [`GainmapEncodingParameters`](../wiki/index#gainmapencodingparameters) |
+
+#### Returns
+
+[`GainMapEncoderMaterial`](../wiki/index.GainMapEncoderMaterial)
 
 #### Overrides
 
@@ -46,7 +50,7 @@ ShaderMaterial.constructor
 
 #### Defined in
 
-[src/materials/GainMapEncoderMaterial.ts:58](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/materials/GainMapEncoderMaterial.ts#L58)
+[src/materials/GainMapEncoderMaterial.ts:58](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/materials/GainMapEncoderMaterial.ts#L58)
 
 ## Accessors
 
@@ -68,7 +72,7 @@ Logarithmic space
 
 #### Defined in
 
-[src/materials/GainMapEncoderMaterial.ts:153](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/materials/GainMapEncoderMaterial.ts#L153)
+[src/materials/GainMapEncoderMaterial.ts:153](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/materials/GainMapEncoderMaterial.ts#L153)
 
 ___
 
@@ -90,7 +94,7 @@ Logarithmic space
 
 #### Defined in
 
-[src/materials/GainMapEncoderMaterial.ts:148](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/materials/GainMapEncoderMaterial.ts#L148)
+[src/materials/GainMapEncoderMaterial.ts:148](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/materials/GainMapEncoderMaterial.ts#L148)
 
 ___
 
@@ -108,7 +112,7 @@ ___
 
 #### Defined in
 
-[src/materials/GainMapEncoderMaterial.ts:100](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/materials/GainMapEncoderMaterial.ts#L100)
+[src/materials/GainMapEncoderMaterial.ts:100](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/materials/GainMapEncoderMaterial.ts#L100)
 
 • `set` **gamma**(`value`): `void`
 
@@ -124,7 +128,7 @@ ___
 
 #### Defined in
 
-[src/materials/GainMapEncoderMaterial.ts:101](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/materials/GainMapEncoderMaterial.ts#L101)
+[src/materials/GainMapEncoderMaterial.ts:101](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/materials/GainMapEncoderMaterial.ts#L101)
 
 ___
 
@@ -146,7 +150,7 @@ Logarithmic space
 
 #### Defined in
 
-[src/materials/GainMapEncoderMaterial.ts:164](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/materials/GainMapEncoderMaterial.ts#L164)
+[src/materials/GainMapEncoderMaterial.ts:164](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/materials/GainMapEncoderMaterial.ts#L164)
 
 ___
 
@@ -168,7 +172,7 @@ Logarithmic space
 
 #### Defined in
 
-[src/materials/GainMapEncoderMaterial.ts:159](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/materials/GainMapEncoderMaterial.ts#L159)
+[src/materials/GainMapEncoderMaterial.ts:159](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/materials/GainMapEncoderMaterial.ts#L159)
 
 ___
 
@@ -190,7 +194,7 @@ Non logarithmic space
 
 #### Defined in
 
-[src/materials/GainMapEncoderMaterial.ts:138](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/materials/GainMapEncoderMaterial.ts#L138)
+[src/materials/GainMapEncoderMaterial.ts:138](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/materials/GainMapEncoderMaterial.ts#L138)
 
 • `set` **maxContentBoost**(`value`): `void`
 
@@ -206,7 +210,7 @@ Non logarithmic space
 
 #### Defined in
 
-[src/materials/GainMapEncoderMaterial.ts:139](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/materials/GainMapEncoderMaterial.ts#L139)
+[src/materials/GainMapEncoderMaterial.ts:139](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/materials/GainMapEncoderMaterial.ts#L139)
 
 ___
 
@@ -228,7 +232,7 @@ Non logarithmic space
 
 #### Defined in
 
-[src/materials/GainMapEncoderMaterial.ts:128](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/materials/GainMapEncoderMaterial.ts#L128)
+[src/materials/GainMapEncoderMaterial.ts:128](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/materials/GainMapEncoderMaterial.ts#L128)
 
 • `set` **minContentBoost**(`value`): `void`
 
@@ -244,7 +248,7 @@ Non logarithmic space
 
 #### Defined in
 
-[src/materials/GainMapEncoderMaterial.ts:129](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/materials/GainMapEncoderMaterial.ts#L129)
+[src/materials/GainMapEncoderMaterial.ts:129](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/materials/GainMapEncoderMaterial.ts#L129)
 
 ___
 
@@ -262,7 +266,7 @@ ___
 
 #### Defined in
 
-[src/materials/GainMapEncoderMaterial.ts:109](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/materials/GainMapEncoderMaterial.ts#L109)
+[src/materials/GainMapEncoderMaterial.ts:109](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/materials/GainMapEncoderMaterial.ts#L109)
 
 • `set` **offsetHdr**(`value`): `void`
 
@@ -278,7 +282,7 @@ ___
 
 #### Defined in
 
-[src/materials/GainMapEncoderMaterial.ts:110](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/materials/GainMapEncoderMaterial.ts#L110)
+[src/materials/GainMapEncoderMaterial.ts:110](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/materials/GainMapEncoderMaterial.ts#L110)
 
 ___
 
@@ -296,7 +300,7 @@ ___
 
 #### Defined in
 
-[src/materials/GainMapEncoderMaterial.ts:118](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/materials/GainMapEncoderMaterial.ts#L118)
+[src/materials/GainMapEncoderMaterial.ts:118](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/materials/GainMapEncoderMaterial.ts#L118)
 
 • `set` **offsetSdr**(`value`): `void`
 
@@ -312,4 +316,4 @@ ___
 
 #### Defined in
 
-[src/materials/GainMapEncoderMaterial.ts:119](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/materials/GainMapEncoderMaterial.ts#L119)
+[src/materials/GainMapEncoderMaterial.ts:119](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/materials/GainMapEncoderMaterial.ts#L119)

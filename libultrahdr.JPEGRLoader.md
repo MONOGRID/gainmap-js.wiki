@@ -46,7 +46,7 @@ scene.background.minFilter = LinearFilter
 
 ## Hierarchy
 
-- `LoaderBase`<`string`\>
+- `LoaderBase`\<`string`\>
 
   ↳ **`JPEGRLoader`**
 
@@ -64,7 +64,7 @@ scene.background.minFilter = LinearFilter
 
 ### constructor
 
-• **new JPEGRLoader**(`renderer`, `manager?`)
+• **new JPEGRLoader**(`renderer`, `manager?`): [`JPEGRLoader`](../wiki/libultrahdr.JPEGRLoader)
 
 #### Parameters
 
@@ -73,32 +73,36 @@ scene.background.minFilter = LinearFilter
 | `renderer` | `WebGLRenderer` |
 | `manager?` | `LoadingManager` |
 
+#### Returns
+
+[`JPEGRLoader`](../wiki/libultrahdr.JPEGRLoader)
+
 #### Inherited from
 
-LoaderBase<string\>.constructor
+LoaderBase\<string\>.constructor
 
 #### Defined in
 
-[src/loaders/LoaderBase.ts:28](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/loaders/LoaderBase.ts#L28)
+[src/loaders/LoaderBase.ts:28](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/loaders/LoaderBase.ts#L28)
 
 ## Methods
 
 ### load
 
-▸ **load**(`url`, `onLoad?`, `onProgress?`, `onError?`): [`QuadRenderer`](../wiki/index.QuadRenderer)<``1016``, [`GainMapDecoderMaterial`](../wiki/index.GainMapDecoderMaterial)\>
+▸ **load**(`url`, `onLoad?`, `onProgress?`, `onError?`): [`QuadRenderer`](../wiki/index.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/index.GainMapDecoderMaterial)\>
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
 | `url` | `string` |
-| `onLoad?` | (`data`: [`QuadRenderer`](../wiki/index.QuadRenderer)<``1016``, [`GainMapDecoderMaterial`](../wiki/index.GainMapDecoderMaterial)\>) => `void` |
-| `onProgress?` | (`event`: `ProgressEvent`<`EventTarget`\>) => `void` |
+| `onLoad?` | (`data`: [`QuadRenderer`](../wiki/index.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/index.GainMapDecoderMaterial)\>) => `void` |
+| `onProgress?` | (`event`: `ProgressEvent`\<`EventTarget`\>) => `void` |
 | `onError?` | (`err`: `unknown`) => `void` |
 
 #### Returns
 
-[`QuadRenderer`](../wiki/index.QuadRenderer)<``1016``, [`GainMapDecoderMaterial`](../wiki/index.GainMapDecoderMaterial)\>
+[`QuadRenderer`](../wiki/index.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/index.GainMapDecoderMaterial)\>
 
 #### Overrides
 
@@ -106,4 +110,4 @@ LoaderBase.load
 
 #### Defined in
 
-[src/loaders/JPEGRLoader.ts:64](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/loaders/JPEGRLoader.ts#L64)
+[src/loaders/JPEGRLoader.ts:64](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/loaders/JPEGRLoader.ts#L64)

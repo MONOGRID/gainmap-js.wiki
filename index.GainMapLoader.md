@@ -46,7 +46,7 @@ scene.background.minFilter = LinearFilter
 
 ## Hierarchy
 
-- `LoaderBase`<[`string`, `string`, `string`]\>
+- `LoaderBase`\<[`string`, `string`, `string`]\>
 
   ↳ **`GainMapLoader`**
 
@@ -64,7 +64,7 @@ scene.background.minFilter = LinearFilter
 
 ### constructor
 
-• **new GainMapLoader**(`renderer`, `manager?`)
+• **new GainMapLoader**(`renderer`, `manager?`): [`GainMapLoader`](../wiki/index.GainMapLoader)
 
 #### Parameters
 
@@ -73,19 +73,23 @@ scene.background.minFilter = LinearFilter
 | `renderer` | `WebGLRenderer` |
 | `manager?` | `LoadingManager` |
 
+#### Returns
+
+[`GainMapLoader`](../wiki/index.GainMapLoader)
+
 #### Inherited from
 
-LoaderBase<[string, string, string]\>.constructor
+LoaderBase\<[string, string, string]\>.constructor
 
 #### Defined in
 
-[src/loaders/LoaderBase.ts:28](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/loaders/LoaderBase.ts#L28)
+[src/loaders/LoaderBase.ts:28](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/loaders/LoaderBase.ts#L28)
 
 ## Methods
 
 ### load
 
-▸ **load**(`«destructured»`, `onLoad?`, `onProgress?`, `onError?`): [`QuadRenderer`](../wiki/index.QuadRenderer)<``1016``, [`GainMapDecoderMaterial`](../wiki/index.GainMapDecoderMaterial)\>
+▸ **load**(`«destructured»`, `onLoad?`, `onProgress?`, `onError?`): [`QuadRenderer`](../wiki/index.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/index.GainMapDecoderMaterial)\>
 
 Loads a gainmap using separate data
 * sdr image
@@ -99,13 +103,13 @@ useful for webp gain maps
 | Name | Type |
 | :------ | :------ |
 | `«destructured»` | [`string`, `string`, `string`] |
-| `onLoad?` | (`data`: [`QuadRenderer`](../wiki/index.QuadRenderer)<``1016``, [`GainMapDecoderMaterial`](../wiki/index.GainMapDecoderMaterial)\>) => `void` |
-| `onProgress?` | (`event`: `ProgressEvent`<`EventTarget`\>) => `void` |
+| `onLoad?` | (`data`: [`QuadRenderer`](../wiki/index.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/index.GainMapDecoderMaterial)\>) => `void` |
+| `onProgress?` | (`event`: `ProgressEvent`\<`EventTarget`\>) => `void` |
 | `onError?` | (`err`: `unknown`) => `void` |
 
 #### Returns
 
-[`QuadRenderer`](../wiki/index.QuadRenderer)<``1016``, [`GainMapDecoderMaterial`](../wiki/index.GainMapDecoderMaterial)\>
+[`QuadRenderer`](../wiki/index.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/index.GainMapDecoderMaterial)\>
 
 #### Overrides
 
@@ -113,4 +117,4 @@ LoaderBase.load
 
 #### Defined in
 
-[src/loaders/GainMapLoader.ts:72](https://github.com/MONOGRID/gainmap-js/blob/50dc23e/src/loaders/GainMapLoader.ts#L72)
+[src/loaders/GainMapLoader.ts:72](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/loaders/GainMapLoader.ts#L72)
