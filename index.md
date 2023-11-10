@@ -70,7 +70,7 @@ Options for compressing a RAW RGBA image into the specified mimeType
 
 #### Defined in
 
-[src/types.ts:207](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/types.ts#L207)
+[src/types.ts:207](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/types.ts#L207)
 
 ___
 
@@ -80,7 +80,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:239](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/types.ts#L239)
+[src/types.ts:239](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/types.ts#L239)
 
 ___
 
@@ -101,7 +101,7 @@ Data structure representing a compressed image with a mimeType
 
 #### Defined in
 
-[src/types.ts:228](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/types.ts#L228)
+[src/types.ts:228](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/types.ts#L228)
 
 ___
 
@@ -113,7 +113,7 @@ This library can provide gainmap compressed in these mimeTypes
 
 #### Defined in
 
-[src/types.ts:179](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/types.ts#L179)
+[src/types.ts:179](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/types.ts#L179)
 
 ___
 
@@ -147,7 +147,7 @@ if the function fails to create a canvas context
 
 #### Defined in
 
-[src/encode-utils/compress.ts:34](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/encode-utils/compress.ts#L34)
+[src/encode-utils/compress.ts:34](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/encode-utils/compress.ts#L34)
 
 ## Decoding
 
@@ -157,7 +157,7 @@ if the function fails to create a canvas context
 
 #### Defined in
 
-[src/types.ts:271](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/types.ts#L271)
+[src/types.ts:271](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/types.ts#L271)
 
 ___
 
@@ -228,7 +228,7 @@ if the WebGLRenderer fails to render the gain map
 
 #### Defined in
 
-[src/decode.ts:63](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/decode.ts#L63)
+[src/decode.ts:63](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/decode.ts#L63)
 
 ## Encoding Functions
 
@@ -302,7 +302,7 @@ encodingResult.gainMap.dispose()
 
 #### Defined in
 
-[src/encode.ts:57](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/encode.ts#L57)
+[src/encode.ts:57](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/encode.ts#L57)
 
 ___
 
@@ -368,7 +368,7 @@ if the browser does not support [createImageBitmap](https://caniuse.com/createim
 
 #### Defined in
 
-[src/encode.ts:135](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/encode.ts#L135)
+[src/encode.ts:135](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/encode.ts#L135)
 
 ___
 
@@ -390,7 +390,7 @@ ___
 
 #### Defined in
 
-[src/encode-utils/find-texture-min-max.ts:72](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/encode-utils/find-texture-min-max.ts#L72)
+[src/encode-utils/find-texture-min-max.ts:72](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/encode-utils/find-texture-min-max.ts#L72)
 
 ___
 
@@ -410,7 +410,7 @@ ___
 
 #### Defined in
 
-[src/encode-utils/get-gainmap.ts:17](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/encode-utils/get-gainmap.ts#L17)
+[src/encode-utils/get-gainmap.ts:17](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/encode-utils/get-gainmap.ts#L17)
 
 ___
 
@@ -438,7 +438,7 @@ if the WebGLRenderer fails to render the SDR image
 
 #### Defined in
 
-[src/encode-utils/get-sdr-rendition.ts:24](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/encode-utils/get-sdr-rendition.ts#L24)
+[src/encode-utils/get-sdr-rendition.ts:24](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/encode-utils/get-sdr-rendition.ts#L24)
 
 ## Encoding Parameters
 
@@ -450,7 +450,7 @@ Parameters used to Encode a GainMap
 
 #### Defined in
 
-[src/types.ts:155](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/types.ts#L155)
+[src/types.ts:155](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/types.ts#L155)
 
 ___
 
@@ -462,7 +462,7 @@ Additional parameters to encode a GainMap compressed with a mimeType
 
 #### Defined in
 
-[src/types.ts:260](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/types.ts#L260)
+[src/types.ts:260](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/types.ts#L260)
 
 ## Gainmap Specifications
 
@@ -487,7 +487,7 @@ to decode it and return an HDR image
 
 #### Defined in
 
-[src/types.ts:14](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/types.ts#L14)
+[src/types.ts:14](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/types.ts#L14)
 
 ___
 
@@ -505,7 +505,7 @@ Parameters for decoding a Gainmap
 
 #### Defined in
 
-[src/types.ts:136](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/types.ts#L136)
+[src/types.ts:136](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/types.ts#L136)
 
 ___
 
@@ -527,7 +527,7 @@ Parameters used by content Creators in order to create a GainMap
 
 #### Defined in
 
-[src/types.ts:77](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/types.ts#L77)
+[src/types.ts:77](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/types.ts#L77)
 
 ## General
 
@@ -547,7 +547,7 @@ Raw HDR image data
 
 #### Defined in
 
-[src/types.ts:195](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/types.ts#L195)
+[src/types.ts:195](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/types.ts#L195)
 
 ___
 
@@ -559,7 +559,7 @@ Accepted HDR image buffers, definitions coming from the THREE.js Library types
 
 #### Defined in
 
-[src/types.ts:187](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/types.ts#L187)
+[src/types.ts:187](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/types.ts#L187)
 
 ___
 
@@ -575,7 +575,7 @@ ___
 
 #### Defined in
 
-[src/utils/QuadRenderer.ts:30](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/utils/QuadRenderer.ts#L30)
+[src/utils/QuadRenderer.ts:30](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/utils/QuadRenderer.ts#L30)
 
 ___
 
@@ -597,4 +597,4 @@ Utility function to obtain a `DataTexture` from various input formats
 
 #### Defined in
 
-[src/utils/get-data-texture.ts:14](https://github.com/MONOGRID/gainmap-js/blob/80d6c3d/src/utils/get-data-texture.ts#L14)
+[src/utils/get-data-texture.ts:14](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/utils/get-data-texture.ts#L14)
