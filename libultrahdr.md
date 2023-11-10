@@ -66,7 +66,7 @@ if the provided file cannot be parsed or does not contain a valid Gainmap
 
 #### Defined in
 
-[src/libultrahdr/decode-jpeg-metadata.ts:52](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/libultrahdr/decode-jpeg-metadata.ts#L52)
+[src/libultrahdr/decode-jpeg-metadata.ts:52](https://github.com/MONOGRID/gainmap-js/blob/4b5d3ef/src/libultrahdr/decode-jpeg-metadata.ts#L52)
 
 ## Encoding
 
@@ -167,7 +167,7 @@ If `encodingResult.gainMap.mimeType !== 'image/jpeg'`
 
 #### Defined in
 
-[src/libultrahdr/encode-jpeg-metadata.ts:82](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/libultrahdr/encode-jpeg-metadata.ts#L82)
+[src/libultrahdr/encode-jpeg-metadata.ts:82](https://github.com/MONOGRID/gainmap-js/blob/4b5d3ef/src/libultrahdr/encode-jpeg-metadata.ts#L82)
 
 ## General
 
@@ -183,7 +183,7 @@ Instances the WASM module and returns it, only one module will be created upon m
 
 #### Defined in
 
-[src/libultrahdr/library.ts:14](https://github.com/MONOGRID/gainmap-js/blob/7de9a93/src/libultrahdr/library.ts#L14)
+[src/libultrahdr/library.ts:14](https://github.com/MONOGRID/gainmap-js/blob/4b5d3ef/src/libultrahdr/library.ts#L14)
 
 ## Other
 
