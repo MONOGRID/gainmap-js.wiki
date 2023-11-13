@@ -4,6 +4,7 @@
 
 ### Modules
 
-- [index](../wiki/index)
+- [decode](../wiki/decode)
+- [encode](../wiki/encode)
 - [libultrahdr](../wiki/libultrahdr)
 - [worker-interface](../wiki/worker-interface)

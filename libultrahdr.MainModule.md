@@ -23,9 +23,9 @@
 | :------ | :------ |
 | `_0` | `number` |
 | `_1` | `number` |
-| `_2` | `string` \| `Uint8ClampedArray` \| `ArrayBuffer` \| `Uint8Array` \| `Int8Array` |
+| `_2` | `string` \| `Uint8ClampedArray` \| `Int8Array` \| `ArrayBuffer` \| `Uint8Array` |
 | `_3` | `number` |
-| `_4` | `string` \| `Uint8ClampedArray` \| `ArrayBuffer` \| `Uint8Array` \| `Int8Array` |
+| `_4` | `string` \| `Uint8ClampedArray` \| `Int8Array` \| `ArrayBuffer` \| `Uint8Array` |
 | `_5` | `number` |
 | `_6` | `number` |
 | `_7` | `number` |
@@ -53,7 +53,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `_0` | `string` \| `Uint8ClampedArray` \| `ArrayBuffer` \| `Uint8Array` \| `Int8Array` |
+| `_0` | `string` \| `Uint8ClampedArray` \| `Int8Array` \| `ArrayBuffer` \| `Uint8Array` |
 | `_1` | `number` |
 
 #### Returns
@@ -68,7 +68,7 @@ ___
 
 ### getExceptionMessage
 
-▸ **getExceptionMessage**(`_0`): `string` \| `Uint8ClampedArray` \| `ArrayBuffer` \| `Uint8Array` \| `Int8Array`
+▸ **getExceptionMessage**(`_0`): `string` \| `Uint8ClampedArray` \| `Int8Array` \| `ArrayBuffer` \| `Uint8Array`
 
 #### Parameters
 
@@ -78,7 +78,7 @@ ___
 
 #### Returns
 
-`string` \| `Uint8ClampedArray` \| `ArrayBuffer` \| `Uint8Array` \| `Int8Array`
+`string` \| `Uint8ClampedArray` \| `Int8Array` \| `ArrayBuffer` \| `Uint8Array`
 
 #### Defined in
 
@@ -94,7 +94,7 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `_0` | `string` \| `Uint8ClampedArray` \| `ArrayBuffer` \| `Uint8Array` \| `Int8Array` |
+| `_0` | `string` \| `Uint8ClampedArray` \| `Int8Array` \| `ArrayBuffer` \| `Uint8Array` |
 | `_1` | `number` |
 
 #### Returns

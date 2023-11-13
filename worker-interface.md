@@ -30,7 +30,7 @@
 
 #### Defined in
 
-[src/worker-types.ts:26](https://github.com/MONOGRID/gainmap-js/blob/e9752a3/src/worker-types.ts#L26)
+[src/worker-types.ts:26](https://github.com/MONOGRID/gainmap-js/blob/3ad16f9/src/worker-types.ts#L26)
 
 ___
 
@@ -42,7 +42,7 @@ Transferable
 
 #### Defined in
 
-[src/worker-types.ts:16](https://github.com/MONOGRID/gainmap-js/blob/e9752a3/src/worker-types.ts#L16)
+[src/worker-types.ts:16](https://github.com/MONOGRID/gainmap-js/blob/3ad16f9/src/worker-types.ts#L16)
 
 ___
 
@@ -73,7 +73,7 @@ ___
 
 #### Defined in
 
-[src/worker-types.ts:24](https://github.com/MONOGRID/gainmap-js/blob/e9752a3/src/worker-types.ts#L24)
+[src/worker-types.ts:24](https://github.com/MONOGRID/gainmap-js/blob/3ad16f9/src/worker-types.ts#L24)
 
 ___
 
@@ -85,15 +85,15 @@ ___
 
 | Name | Type |
 | :------ | :------ |
-| `compress` | \{ `request`: \{ `payload`: [`CompressParameters`](../wiki/index#compressparameters) ; `type`: ``"compress"``  } ; `result`: `Awaited`\<[`CompressedImage`](../wiki/index#compressedimage)\> & \{ `source`: `Uint8ClampedArray`  }  } |
-| `compress.request` | \{ `payload`: [`CompressParameters`](../wiki/index#compressparameters) ; `type`: ``"compress"``  } |
-| `compress.request.payload` | [`CompressParameters`](../wiki/index#compressparameters) |
+| `compress` | \{ `request`: \{ `payload`: [`CompressParameters`](../wiki/encode#compressparameters) ; `type`: ``"compress"``  } ; `result`: `Awaited`\<[`CompressedImage`](../wiki/encode#compressedimage)\> & \{ `source`: `Uint8ClampedArray`  }  } |
+| `compress.request` | \{ `payload`: [`CompressParameters`](../wiki/encode#compressparameters) ; `type`: ``"compress"``  } |
+| `compress.request.payload` | [`CompressParameters`](../wiki/encode#compressparameters) |
 | `compress.request.type` | ``"compress"`` |
-| `compress.result` | `Awaited`\<[`CompressedImage`](../wiki/index#compressedimage)\> & \{ `source`: `Uint8ClampedArray`  } |
+| `compress.result` | `Awaited`\<[`CompressedImage`](../wiki/encode#compressedimage)\> & \{ `source`: `Uint8ClampedArray`  } |
 
 #### Defined in
 
-[src/worker-types.ts:3](https://github.com/MONOGRID/gainmap-js/blob/e9752a3/src/worker-types.ts#L3)
+[src/worker-types.ts:3](https://github.com/MONOGRID/gainmap-js/blob/3ad16f9/src/worker-types.ts#L3)
 
 ___
 
@@ -103,7 +103,7 @@ ___
 
 #### Defined in
 
-[src/worker-types.ts:18](https://github.com/MONOGRID/gainmap-js/blob/e9752a3/src/worker-types.ts#L18)
+[src/worker-types.ts:18](https://github.com/MONOGRID/gainmap-js/blob/3ad16f9/src/worker-types.ts#L18)
 
 ___
 
@@ -113,7 +113,7 @@ ___
 
 #### Defined in
 
-[src/worker-types.ts:22](https://github.com/MONOGRID/gainmap-js/blob/e9752a3/src/worker-types.ts#L22)
+[src/worker-types.ts:22](https://github.com/MONOGRID/gainmap-js/blob/3ad16f9/src/worker-types.ts#L22)
 
 ## Functions
 
@@ -135,7 +135,7 @@ Wraps a Regular worker into a `PromiseWorker`
 
 #### Defined in
 
-[src/worker-interface.ts:13](https://github.com/MONOGRID/gainmap-js/blob/e9752a3/src/worker-interface.ts#L13)
+[src/worker-interface.ts:13](https://github.com/MONOGRID/gainmap-js/blob/3ad16f9/src/worker-interface.ts#L13)
 
 ___
 
@@ -170,4 +170,4 @@ const workerInterface = getWorkerInterface(promiseWorker)
 
 #### Defined in
 
-[src/worker-interface.ts:32](https://github.com/MONOGRID/gainmap-js/blob/e9752a3/src/worker-interface.ts#L32)
+[src/worker-interface.ts:32](https://github.com/MONOGRID/gainmap-js/blob/3ad16f9/src/worker-interface.ts#L32)
