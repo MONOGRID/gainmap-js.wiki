@@ -49,7 +49,7 @@ ShaderMaterial.constructor
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:139](https://github.com/MONOGRID/gainmap-js/blob/288b1dd/src/encode/materials/SDRMaterial.ts#L139)
+[src/encode/materials/SDRMaterial.ts:139](https://github.com/MONOGRID/gainmap-js/blob/5b80936/src/encode/materials/SDRMaterial.ts#L139)
 
 ## Accessors
 
@@ -63,7 +63,7 @@ ShaderMaterial.constructor
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:185](https://github.com/MONOGRID/gainmap-js/blob/288b1dd/src/encode/materials/SDRMaterial.ts#L185)
+[src/encode/materials/SDRMaterial.ts:185](https://github.com/MONOGRID/gainmap-js/blob/5b80936/src/encode/materials/SDRMaterial.ts#L185)
 
 • `set` **brightness**(`value`): `void`
 
@@ -79,7 +79,7 @@ ShaderMaterial.constructor
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:186](https://github.com/MONOGRID/gainmap-js/blob/288b1dd/src/encode/materials/SDRMaterial.ts#L186)
+[src/encode/materials/SDRMaterial.ts:186](https://github.com/MONOGRID/gainmap-js/blob/5b80936/src/encode/materials/SDRMaterial.ts#L186)
 
 ___
 
@@ -93,7 +93,7 @@ ___
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:191](https://github.com/MONOGRID/gainmap-js/blob/288b1dd/src/encode/materials/SDRMaterial.ts#L191)
+[src/encode/materials/SDRMaterial.ts:191](https://github.com/MONOGRID/gainmap-js/blob/5b80936/src/encode/materials/SDRMaterial.ts#L191)
 
 • `set` **contrast**(`value`): `void`
 
@@ -109,7 +109,7 @@ ___
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:192](https://github.com/MONOGRID/gainmap-js/blob/288b1dd/src/encode/materials/SDRMaterial.ts#L192)
+[src/encode/materials/SDRMaterial.ts:192](https://github.com/MONOGRID/gainmap-js/blob/5b80936/src/encode/materials/SDRMaterial.ts#L192)
 
 ___
 
@@ -123,7 +123,7 @@ ___
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:203](https://github.com/MONOGRID/gainmap-js/blob/288b1dd/src/encode/materials/SDRMaterial.ts#L203)
+[src/encode/materials/SDRMaterial.ts:203](https://github.com/MONOGRID/gainmap-js/blob/5b80936/src/encode/materials/SDRMaterial.ts#L203)
 
 • `set` **exposure**(`value`): `void`
 
@@ -139,7 +139,7 @@ ___
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:204](https://github.com/MONOGRID/gainmap-js/blob/288b1dd/src/encode/materials/SDRMaterial.ts#L204)
+[src/encode/materials/SDRMaterial.ts:204](https://github.com/MONOGRID/gainmap-js/blob/5b80936/src/encode/materials/SDRMaterial.ts#L204)
 
 ___
 
@@ -153,7 +153,7 @@ ___
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:209](https://github.com/MONOGRID/gainmap-js/blob/288b1dd/src/encode/materials/SDRMaterial.ts#L209)
+[src/encode/materials/SDRMaterial.ts:209](https://github.com/MONOGRID/gainmap-js/blob/5b80936/src/encode/materials/SDRMaterial.ts#L209)
 
 • `set` **map**(`value`): `void`
 
@@ -169,7 +169,7 @@ ___
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:210](https://github.com/MONOGRID/gainmap-js/blob/288b1dd/src/encode/materials/SDRMaterial.ts#L210)
+[src/encode/materials/SDRMaterial.ts:210](https://github.com/MONOGRID/gainmap-js/blob/5b80936/src/encode/materials/SDRMaterial.ts#L210)
 
 ___
 
@@ -183,7 +183,7 @@ ___
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:197](https://github.com/MONOGRID/gainmap-js/blob/288b1dd/src/encode/materials/SDRMaterial.ts#L197)
+[src/encode/materials/SDRMaterial.ts:197](https://github.com/MONOGRID/gainmap-js/blob/5b80936/src/encode/materials/SDRMaterial.ts#L197)
 
 • `set` **saturation**(`value`): `void`
 
@@ -199,7 +199,7 @@ ___
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:198](https://github.com/MONOGRID/gainmap-js/blob/288b1dd/src/encode/materials/SDRMaterial.ts#L198)
+[src/encode/materials/SDRMaterial.ts:198](https://github.com/MONOGRID/gainmap-js/blob/5b80936/src/encode/materials/SDRMaterial.ts#L198)
 
 ___
 
@@ -213,7 +213,7 @@ ___
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:162](https://github.com/MONOGRID/gainmap-js/blob/288b1dd/src/encode/materials/SDRMaterial.ts#L162)
+[src/encode/materials/SDRMaterial.ts:162](https://github.com/MONOGRID/gainmap-js/blob/5b80936/src/encode/materials/SDRMaterial.ts#L162)
 
 • `set` **toneMapping**(`value`): `void`
 
@@ -229,4 +229,4 @@ ___
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:163](https://github.com/MONOGRID/gainmap-js/blob/288b1dd/src/encode/materials/SDRMaterial.ts#L163)
+[src/encode/materials/SDRMaterial.ts:163](https://github.com/MONOGRID/gainmap-js/blob/5b80936/src/encode/materials/SDRMaterial.ts#L163)
