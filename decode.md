@@ -38,7 +38,7 @@
 
 #### Defined in
 
-[src/decode/types.ts:27](https://github.com/MONOGRID/gainmap-js/blob/0dbf7b8/src/decode/types.ts#L27)
+[src/decode/types.ts:27](https://github.com/MONOGRID/gainmap-js/blob/6da5c20/src/decode/types.ts#L27)
 
 ___
 
@@ -109,7 +109,7 @@ if the WebGLRenderer fails to render the gain map
 
 #### Defined in
 
-[src/decode/decode.ts:63](https://github.com/MONOGRID/gainmap-js/blob/0dbf7b8/src/decode/decode.ts#L63)
+[src/decode/decode.ts:63](https://github.com/MONOGRID/gainmap-js/blob/6da5c20/src/decode/decode.ts#L63)
 
 ## Gainmap Specifications
 
@@ -134,7 +134,7 @@ to decode it and return an HDR image
 
 #### Defined in
 
-[src/core/types.ts:8](https://github.com/MONOGRID/gainmap-js/blob/0dbf7b8/src/core/types.ts#L8)
+[src/core/types.ts:8](https://github.com/MONOGRID/gainmap-js/blob/6da5c20/src/core/types.ts#L8)
 
 ___
 
@@ -152,7 +152,7 @@ Parameters for decoding a Gainmap
 
 #### Defined in
 
-[src/decode/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/0dbf7b8/src/decode/types.ts#L11)
+[src/decode/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/6da5c20/src/decode/types.ts#L11)
 
 ## General
 
@@ -168,7 +168,7 @@ Parameters for decoding a Gainmap
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:31](https://github.com/MONOGRID/gainmap-js/blob/0dbf7b8/src/core/QuadRenderer.ts#L31)
+[src/core/QuadRenderer.ts:31](https://github.com/MONOGRID/gainmap-js/blob/6da5c20/src/core/QuadRenderer.ts#L31)
 
 ## Other
 
@@ -188,4 +188,4 @@ Parameters for decoding a Gainmap
 
 #### Defined in
 
-[src/decode/extract.ts:8](https://github.com/MONOGRID/gainmap-js/blob/0dbf7b8/src/decode/extract.ts#L8)
+[src/decode/extract.ts:8](https://github.com/MONOGRID/gainmap-js/blob/6da5c20/src/decode/extract.ts#L8)
