@@ -83,13 +83,13 @@ LoaderBase\<[string, string, string]\>.constructor
 
 #### Defined in
 
-[src/decode/loaders/LoaderBase.ts:43](https://github.com/MONOGRID/gainmap-js/blob/dc96cc4/src/decode/loaders/LoaderBase.ts#L43)
+[src/decode/loaders/LoaderBase.ts:43](https://github.com/MONOGRID/gainmap-js/blob/d03fec9/src/decode/loaders/LoaderBase.ts#L43)
 
 ## Methods
 
 ### load
 
-▸ **load**(`«destructured»`, `onLoad?`, `onProgress?`, `onError?`): [`QuadRenderer`](../wiki/decode.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/decode.GainMapDecoderMaterial)\>
+▸ **load**(`urls`, `onLoad?`, `onProgress?`, `onError?`): [`QuadRenderer`](../wiki/core.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/decode.GainMapDecoderMaterial)\>
 
 Loads a gainmap using separate data
 * sdr image
@@ -100,16 +100,16 @@ useful for webp gain maps
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `«destructured»` | [`string`, `string`, `string`] |
-| `onLoad?` | (`data`: [`QuadRenderer`](../wiki/decode.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/decode.GainMapDecoderMaterial)\>) => `void` |
-| `onProgress?` | (`event`: `ProgressEvent`\<`EventTarget`\>) => `void` |
-| `onError?` | (`err`: `unknown`) => `void` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `urls` | [`string`, `string`, `string`] | An array in the form of [sdr.jpg, gainmap.jpg, metadata.json] |
+| `onLoad?` | (`data`: [`QuadRenderer`](../wiki/core.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/decode.GainMapDecoderMaterial)\>) => `void` | Load complete callback, will receive the result |
+| `onProgress?` | (`event`: `ProgressEvent`\<`EventTarget`\>) => `void` | Progress callback, will receive a ProgressEvent |
+| `onError?` | (`err`: `unknown`) => `void` | Error callback |
 
 #### Returns
 
-[`QuadRenderer`](../wiki/decode.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/decode.GainMapDecoderMaterial)\>
+[`QuadRenderer`](../wiki/core.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/decode.GainMapDecoderMaterial)\>
 
 #### Overrides
 
@@ -117,4 +117,4 @@ LoaderBase.load
 
 #### Defined in
 
-[src/decode/loaders/GainMapLoader.ts:72](https://github.com/MONOGRID/gainmap-js/blob/dc96cc4/src/decode/loaders/GainMapLoader.ts#L72)
+[src/decode/loaders/GainMapLoader.ts:69](https://github.com/MONOGRID/gainmap-js/blob/d03fec9/src/decode/loaders/GainMapLoader.ts#L69)

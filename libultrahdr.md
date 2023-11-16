@@ -20,7 +20,7 @@
 
 - [encodeJPEGMetadata](../wiki/libultrahdr#encodejpegmetadata)
 
-### General
+### WASM
 
 - [getLibrary](../wiki/libultrahdr#getlibrary)
 
@@ -28,7 +28,7 @@
 
 ### decodeJPEGMetadata
 
-▸ **decodeJPEGMetadata**(`file`): `Promise`\<\{ `errorMessage`: `any` ; `gainMap`: `any` ; `metadata`: `string` \| `Uint8ClampedArray` \| `Int8Array` \| `ArrayBuffer` \| `Uint8Array` ; `parsedMetadata`: [`GainMapMetadata`](../wiki/decode#gainmapmetadata) ; `sdr`: `any` ; `success`: `boolean`  }\>
+▸ **decodeJPEGMetadata**(`file`): `Promise`\<\{ `errorMessage`: `any` ; `gainMap`: `any` ; `metadata`: `string` \| `Uint8ClampedArray` \| `Int8Array` \| `ArrayBuffer` \| `Uint8Array` ; `parsedMetadata`: [`GainMapMetadata`](../wiki/core#gainmapmetadata) ; `sdr`: `any` ; `success`: `boolean`  }\>
 
 Decodes a JPEG file with an embedded Gainmap and XMP Metadata (aka JPEG-R)
 
@@ -40,7 +40,7 @@ Decodes a JPEG file with an embedded Gainmap and XMP Metadata (aka JPEG-R)
 
 #### Returns
 
-`Promise`\<\{ `errorMessage`: `any` ; `gainMap`: `any` ; `metadata`: `string` \| `Uint8ClampedArray` \| `Int8Array` \| `ArrayBuffer` \| `Uint8Array` ; `parsedMetadata`: [`GainMapMetadata`](../wiki/decode#gainmapmetadata) ; `sdr`: `any` ; `success`: `boolean`  }\>
+`Promise`\<\{ `errorMessage`: `any` ; `gainMap`: `any` ; `metadata`: `string` \| `Uint8ClampedArray` \| `Int8Array` \| `ArrayBuffer` \| `Uint8Array` ; `parsedMetadata`: [`GainMapMetadata`](../wiki/core#gainmapmetadata) ; `sdr`: `any` ; `success`: `boolean`  }\>
 
 The decoded data
 
@@ -62,7 +62,7 @@ if the provided file cannot be parsed or does not contain a valid Gainmap
 
 #### Defined in
 
-[src/libultrahdr/decode-jpeg-metadata.ts:52](https://github.com/MONOGRID/gainmap-js/blob/dc96cc4/src/libultrahdr/decode-jpeg-metadata.ts#L52)
+[src/libultrahdr/decode-jpeg-metadata.ts:52](https://github.com/MONOGRID/gainmap-js/blob/d03fec9/src/libultrahdr/decode-jpeg-metadata.ts#L52)
 
 ## Encoding
 
@@ -77,7 +77,7 @@ as the sdr visualization and the gainMap encoded into a MPF (Multi-Picture Forma
 
 | Name | Type |
 | :------ | :------ |
-| `encodingResult` | [`GainMapMetadata`](../wiki/decode#gainmapmetadata) & \{ `gainMap`: [`CompressedImage`](../wiki/encode#compressedimage) ; `sdr`: [`CompressedImage`](../wiki/encode#compressedimage)  } |
+| `encodingResult` | [`GainMapMetadata`](../wiki/core#gainmapmetadata) & \{ `gainMap`: [`CompressedImage`](../wiki/encode#compressedimage) ; `sdr`: [`CompressedImage`](../wiki/encode#compressedimage)  } |
 
 #### Returns
 
@@ -163,23 +163,7 @@ If `encodingResult.gainMap.mimeType !== 'image/jpeg'`
 
 #### Defined in
 
-[src/libultrahdr/encode-jpeg-metadata.ts:83](https://github.com/MONOGRID/gainmap-js/blob/dc96cc4/src/libultrahdr/encode-jpeg-metadata.ts#L83)
-
-## General
-
-### getLibrary
-
-▸ **getLibrary**(): `Promise`\<[`MainModule`](../wiki/libultrahdr.MainModule)\>
-
-Instances the WASM module and returns it, only one module will be created upon multiple calls.
-
-#### Returns
-
-`Promise`\<[`MainModule`](../wiki/libultrahdr.MainModule)\>
-
-#### Defined in
-
-[src/libultrahdr/library.ts:14](https://github.com/MONOGRID/gainmap-js/blob/dc96cc4/src/libultrahdr/library.ts#L14)
+[src/libultrahdr/encode-jpeg-metadata.ts:83](https://github.com/MONOGRID/gainmap-js/blob/d03fec9/src/libultrahdr/encode-jpeg-metadata.ts#L83)
 
 ## Other
 
@@ -240,3 +224,19 @@ ___
 #### Defined in
 
 libultrahdr-wasm/build/libultrahdr.d.ts:17
+
+## WASM
+
+### getLibrary
+
+▸ **getLibrary**(): `Promise`\<[`MainModule`](../wiki/libultrahdr.MainModule)\>
+
+Instances the WASM module and returns it, only one module will be created upon multiple calls.
+
+#### Returns
+
+`Promise`\<[`MainModule`](../wiki/libultrahdr.MainModule)\>
+
+#### Defined in
+
+[src/libultrahdr/library.ts:14](https://github.com/MONOGRID/gainmap-js/blob/d03fec9/src/libultrahdr/library.ts#L14)

@@ -2,24 +2,17 @@
 
 ## Table of contents
 
-### Functions
+### References
 
-- [extractGainmapFromJPEG](../wiki/decode#extractgainmapfromjpeg)
+- [GainMapMetadata](../wiki/decode#gainmapmetadata)
+- [QuadRenderer](../wiki/decode#quadrenderer)
+- [TextureDataTypeToBufferType](../wiki/decode#texturedatatypetobuffertype)
 
-### Decoding
+### Decoding Functions
 
 - [DecodeParameters](../wiki/decode#decodeparameters)
 - [decode](../wiki/decode#decode)
-
-### Gainmap Specifications
-
-- [GainMapMetadata](../wiki/decode#gainmapmetadata)
-- [GainmapDecodingParameters](../wiki/decode#gainmapdecodingparameters)
-
-### General
-
-- [QuadRenderer](../wiki/decode.QuadRenderer)
-- [TextureDataTypeToBufferType](../wiki/decode#texturedatatypetobuffertype)
+- [extractGainmapFromJPEG](../wiki/decode#extractgainmapfromjpeg)
 
 ### Loaders
 
@@ -30,21 +23,25 @@
 
 - [GainMapDecoderMaterial](../wiki/decode.GainMapDecoderMaterial)
 
-## Decoding
+### Specs
+
+- [GainmapDecodingParameters](../wiki/decode#gainmapdecodingparameters)
+
+## Decoding Functions
 
 ### DecodeParameters
 
-Ƭ **DecodeParameters**: \{ `gainMap`: `Texture` ; `renderer?`: `WebGLRenderer` ; `sdr`: `Texture`  } & [`GainmapDecodingParameters`](../wiki/decode#gainmapdecodingparameters) & [`GainMapMetadata`](../wiki/decode#gainmapmetadata)
+Ƭ **DecodeParameters**: \{ `gainMap`: `Texture` ; `renderer?`: `WebGLRenderer` ; `sdr`: `Texture`  } & [`GainmapDecodingParameters`](../wiki/decode#gainmapdecodingparameters) & [`GainMapMetadata`](../wiki/core#gainmapmetadata)
 
 #### Defined in
 
-[src/decode/types.ts:27](https://github.com/MONOGRID/gainmap-js/blob/dc96cc4/src/decode/types.ts#L27)
+[src/decode/types.ts:27](https://github.com/MONOGRID/gainmap-js/blob/d03fec9/src/decode/types.ts#L27)
 
 ___
 
 ### decode
 
-▸ **decode**(`params`): [`QuadRenderer`](../wiki/decode.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/decode.GainMapDecoderMaterial)\>
+▸ **decode**(`params`): [`QuadRenderer`](../wiki/core.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/decode.GainMapDecoderMaterial)\>
 
 Decodes a gain map using a WebGLRenderTarget
 
@@ -56,7 +53,7 @@ Decodes a gain map using a WebGLRenderTarget
 
 #### Returns
 
-[`QuadRenderer`](../wiki/decode.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/decode.GainMapDecoderMaterial)\>
+[`QuadRenderer`](../wiki/core.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/decode.GainMapDecoderMaterial)\>
 
 **`Example`**
 
@@ -109,40 +106,79 @@ if the WebGLRenderer fails to render the gain map
 
 #### Defined in
 
-[src/decode/decode.ts:63](https://github.com/MONOGRID/gainmap-js/blob/dc96cc4/src/decode/decode.ts#L63)
+[src/decode/decode.ts:63](https://github.com/MONOGRID/gainmap-js/blob/d03fec9/src/decode/decode.ts#L63)
 
-## Gainmap Specifications
+___
 
-### GainMapMetadata
+### extractGainmapFromJPEG
 
-Ƭ **GainMapMetadata**: `Object`
+▸ **extractGainmapFromJPEG**(`jpegFile`): `Promise`\<\{ `gainMap`: `Uint8Array` ; `metadata`: [`GainMapMetadata`](../wiki/core#gainmapmetadata) ; `sdr`: `Uint8Array`  }\>
 
-This is the Metadata stored in an encoded Gainmap which is used
-to decode it and return an HDR image
+Extracts XMP Metadata and the gain map recovery image
+from a single JPEG file.
 
-#### Type declaration
+#### Parameters
 
 | Name | Type | Description |
 | :------ | :------ | :------ |
-| `gainMapMax` | [`number`, `number`, `number`] | This is log2 of max content boost, which is the maximum allowed ratio of the linear luminance for the Target HDR rendition relative to (divided by) that of the SDR image, at a given pixel. |
-| `gainMapMin` | [`number`, `number`, `number`] | This is log2 of min content boost, which is the minimum allowed ratio of the linear luminance for the target HDR rendition relative to (divided by) that of the SDR image, at a given pixel. |
-| `gamma` | [`number`, `number`, `number`] | This is the gamma to apply to the stored map values. **`Default Value`** ```ts [1, 1, 1] ``` **`Remarks`** * Typically you can use a gamma of 1.0. * You can use a different value if your gain map has a very uneven distribution of log_recovery(x, y) values. For example, this might apply if a gain map has a lot of detail just above SDR range (represented as small log_recovery(x, y) values), and a very large map_max_log2 for the top end of the HDR rendition's desired brightness (represented by large log_recovery(x, y) values). In this case, you can use a map_gamma higher than 1.0 so that recovery(x, y) can precisely encode the detail in both the low end and high end of log_recovery(x, y). |
-| `hdrCapacityMax` | `number` | Stores the value of hdr_capacity_max. This is log2 of the maximum display boost value for which the map is applied completely. **`Remarks`** * This value also affects how much to apply the gain map based on the display boost. * Must be greater than hdrCapacityMin. * Required. Logarithmic space |
-| `hdrCapacityMin` | `number` | This is log2 of the minimum display boost value for which the map is applied at all. **`Remarks`** * This value also affects how much to apply the gain map based on the display boost. * Must be 0.0 or greater. Logarithmic space |
-| `offsetHdr` | [`number`, `number`, `number`] | This is the offset to apply to the HDR pixel values during gain map generation and application. **`Default Value`** ```ts [1/64, 1/64, 1/64] ``` |
-| `offsetSdr` | [`number`, `number`, `number`] | This is the offset to apply to the SDR pixel values during gain map generation and application **`Default Value`** ```ts [1/64, 1/64, 1/64] ``` |
+| `jpegFile` | `Uint8Array` | an `Uint8Array` containing and encoded JPEG file |
+
+#### Returns
+
+`Promise`\<\{ `gainMap`: `Uint8Array` ; `metadata`: [`GainMapMetadata`](../wiki/core#gainmapmetadata) ; `sdr`: `Uint8Array`  }\>
+
+an sdr `Uint8Array` compressed in JPEG, a gainMap `Uint8Array` compressed in JPEG and the XMP parsed XMP metadata
+
+**`Throws`**
+
+Error if XMP Metadata is not found
+
+**`Throws`**
+
+Error if Gain map image is not found
+
+**`Example`**
+
+```ts
+import { FileLoader } from 'three'
+import { extractGainmapFromJPEG } from '@monogrid/gainmap-js'
+
+const jpegFile = await new FileLoader()
+ .setResponseType('arraybuffer')
+ .loadAsync('image.jpg')
+
+const { sdr, gainMap, metadata } = extractGainmapFromJPEG(jpegFile)
+```
 
 #### Defined in
 
-[src/core/types.ts:8](https://github.com/MONOGRID/gainmap-js/blob/dc96cc4/src/core/types.ts#L8)
+[src/decode/extract.ts:23](https://github.com/MONOGRID/gainmap-js/blob/d03fec9/src/decode/extract.ts#L23)
+
+## Other
+
+### GainMapMetadata
+
+Re-exports [GainMapMetadata](../wiki/core#gainmapmetadata)
 
 ___
+
+### QuadRenderer
+
+Re-exports [QuadRenderer](../wiki/core.QuadRenderer)
+
+___
+
+### TextureDataTypeToBufferType
+
+Re-exports [TextureDataTypeToBufferType](../wiki/core#texturedatatypetobuffertype)
+
+## Specs
 
 ### GainmapDecodingParameters
 
 Ƭ **GainmapDecodingParameters**: `Object`
 
-Parameters for decoding a Gainmap
+Necessary parameters for decoding a Gainmap
 
 #### Type declaration
 
@@ -152,40 +188,4 @@ Parameters for decoding a Gainmap
 
 #### Defined in
 
-[src/decode/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/dc96cc4/src/decode/types.ts#L11)
-
-## General
-
-### TextureDataTypeToBufferType
-
-Ƭ **TextureDataTypeToBufferType**\<`TType`\>: `TType` extends typeof `UnsignedByteType` ? `Uint8ClampedArray` : `TType` extends typeof `HalfFloatType` ? `Uint16Array` : `TType` extends typeof `UnsignedIntType` ? `Uint32Array` : `TType` extends typeof `ByteType` ? `Int8Array` : `TType` extends typeof `ShortType` ? `Int16Array` : `TType` extends typeof `IntType` ? `Int32Array` : `TType` extends typeof `FloatType` ? `Float32Array` : `never`
-
-#### Type parameters
-
-| Name | Type |
-| :------ | :------ |
-| `TType` | extends `TextureDataType` |
-
-#### Defined in
-
-[src/core/QuadRenderer.ts:31](https://github.com/MONOGRID/gainmap-js/blob/dc96cc4/src/core/QuadRenderer.ts#L31)
-
-## Other
-
-### extractGainmapFromJPEG
-
-▸ **extractGainmapFromJPEG**(`jpegFile`): `Promise`\<\{ `gainMap`: `Uint8Array` ; `metadata`: [`GainMapMetadata`](../wiki/decode#gainmapmetadata) ; `sdr`: `Uint8Array`  }\>
-
-#### Parameters
-
-| Name | Type |
-| :------ | :------ |
-| `jpegFile` | `Uint8Array` |
-
-#### Returns
-
-`Promise`\<\{ `gainMap`: `Uint8Array` ; `metadata`: [`GainMapMetadata`](../wiki/decode#gainmapmetadata) ; `sdr`: `Uint8Array`  }\>
-
-#### Defined in
-
-[src/decode/extract.ts:8](https://github.com/MONOGRID/gainmap-js/blob/dc96cc4/src/decode/extract.ts#L8)
+[src/decode/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/d03fec9/src/decode/types.ts#L11)

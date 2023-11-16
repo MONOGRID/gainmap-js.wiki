@@ -83,26 +83,28 @@ LoaderBase\<string\>.constructor
 
 #### Defined in
 
-[src/decode/loaders/LoaderBase.ts:43](https://github.com/MONOGRID/gainmap-js/blob/dc96cc4/src/decode/loaders/LoaderBase.ts#L43)
+[src/decode/loaders/LoaderBase.ts:43](https://github.com/MONOGRID/gainmap-js/blob/d03fec9/src/decode/loaders/LoaderBase.ts#L43)
 
 ## Methods
 
 ### load
 
-▸ **load**(`url`, `onLoad?`, `onProgress?`, `onError?`): [`QuadRenderer`](../wiki/decode.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/decode.GainMapDecoderMaterial)\>
+▸ **load**(`url`, `onLoad?`, `onProgress?`, `onError?`): [`QuadRenderer`](../wiki/core.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/decode.GainMapDecoderMaterial)\>
+
+Loads a JPEGR Image
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `url` | `string` |
-| `onLoad?` | (`data`: [`QuadRenderer`](../wiki/decode.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/decode.GainMapDecoderMaterial)\>) => `void` |
-| `onProgress?` | (`event`: `ProgressEvent`\<`EventTarget`\>) => `void` |
-| `onError?` | (`err`: `unknown`) => `void` |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `url` | `string` | An array in the form of [sdr.jpg, gainmap.jpg, metadata.json] |
+| `onLoad?` | (`data`: [`QuadRenderer`](../wiki/core.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/decode.GainMapDecoderMaterial)\>) => `void` | Load complete callback, will receive the result |
+| `onProgress?` | (`event`: `ProgressEvent`\<`EventTarget`\>) => `void` | Progress callback, will receive a ProgressEvent |
+| `onError?` | (`err`: `unknown`) => `void` | Error callback |
 
 #### Returns
 
-[`QuadRenderer`](../wiki/decode.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/decode.GainMapDecoderMaterial)\>
+[`QuadRenderer`](../wiki/core.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/decode.GainMapDecoderMaterial)\>
 
 #### Overrides
 
@@ -110,4 +112,4 @@ LoaderBase.load
 
 #### Defined in
 
-[src/decode/loaders/JPEGRLoader.ts:65](https://github.com/MONOGRID/gainmap-js/blob/dc96cc4/src/decode/loaders/JPEGRLoader.ts#L65)
+[src/decode/loaders/JPEGRLoader.ts:66](https://github.com/MONOGRID/gainmap-js/blob/d03fec9/src/decode/loaders/JPEGRLoader.ts#L66)
