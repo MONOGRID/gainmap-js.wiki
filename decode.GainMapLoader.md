@@ -83,7 +83,7 @@ LoaderBase\<[string, string, string]\>.constructor
 
 #### Defined in
 
-[src/decode/loaders/LoaderBase.ts:43](https://github.com/MONOGRID/gainmap-js/blob/d03fec9/src/decode/loaders/LoaderBase.ts#L43)
+[src/decode/loaders/LoaderBase.ts:43](https://github.com/MONOGRID/gainmap-js/blob/869caa9/src/decode/loaders/LoaderBase.ts#L43)
 
 ## Methods
 
@@ -117,4 +117,4 @@ LoaderBase.load
 
 #### Defined in
 
-[src/decode/loaders/GainMapLoader.ts:69](https://github.com/MONOGRID/gainmap-js/blob/d03fec9/src/decode/loaders/GainMapLoader.ts#L69)
+[src/decode/loaders/GainMapLoader.ts:69](https://github.com/MONOGRID/gainmap-js/blob/869caa9/src/decode/loaders/GainMapLoader.ts#L69)
