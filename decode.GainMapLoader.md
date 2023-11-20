@@ -56,6 +56,10 @@ scene.background.minFilter = LinearFilter
 
 - [constructor](../wiki/decode.GainMapLoader#constructor)
 
+### Properties
+
+- [\_internalLoadingManager](../wiki/decode.GainMapLoader#_internalloadingmanager)
+
 ### Methods
 
 - [load](../wiki/decode.GainMapLoader#load)
@@ -83,7 +87,21 @@ LoaderBase\<[string, string, string]\>.constructor
 
 #### Defined in
 
-[src/decode/loaders/LoaderBase.ts:43](https://github.com/MONOGRID/gainmap-js/blob/b2fa558/src/decode/loaders/LoaderBase.ts#L43)
+[src/decode/loaders/LoaderBase.ts:44](https://github.com/MONOGRID/gainmap-js/blob/ca8a131/src/decode/loaders/LoaderBase.ts#L44)
+
+## Properties
+
+### \_internalLoadingManager
+
+• `Protected` **\_internalLoadingManager**: `LoadingManager`
+
+#### Inherited from
+
+LoaderBase.\_internalLoadingManager
+
+#### Defined in
+
+[src/decode/loaders/LoaderBase.ts:38](https://github.com/MONOGRID/gainmap-js/blob/ca8a131/src/decode/loaders/LoaderBase.ts#L38)
 
 ## Methods
 
@@ -117,4 +135,4 @@ LoaderBase.load
 
 #### Defined in
 
-[src/decode/loaders/GainMapLoader.ts:69](https://github.com/MONOGRID/gainmap-js/blob/b2fa558/src/decode/loaders/GainMapLoader.ts#L69)
+[src/decode/loaders/GainMapLoader.ts:69](https://github.com/MONOGRID/gainmap-js/blob/ca8a131/src/decode/loaders/GainMapLoader.ts#L69)
