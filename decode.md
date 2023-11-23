@@ -36,7 +36,7 @@
 
 #### Defined in
 
-[src/decode/types.ts:27](https://github.com/MONOGRID/gainmap-js/blob/cbb07ba/src/decode/types.ts#L27)
+[src/decode/types.ts:27](https://github.com/MONOGRID/gainmap-js/blob/8e4473d/src/decode/types.ts#L27)
 
 ___
 
@@ -99,6 +99,10 @@ const mesh = new Mesh(
 )
 scene.add(mesh)
 renderer.render(scene, new PerspectiveCamera())
+
+// result must be manually disposed
+// when you are done using it
+result.dispose()
 ```
 
 **`Throws`**
@@ -107,7 +111,7 @@ if the WebGLRenderer fails to render the gain map
 
 #### Defined in
 
-[src/decode/decode.ts:63](https://github.com/MONOGRID/gainmap-js/blob/cbb07ba/src/decode/decode.ts#L63)
+[src/decode/decode.ts:66](https://github.com/MONOGRID/gainmap-js/blob/8e4473d/src/decode/decode.ts#L66)
 
 ___
 
@@ -153,7 +157,7 @@ const { sdr, gainMap, metadata } = extractGainmapFromJPEG(jpegFile)
 
 #### Defined in
 
-[src/decode/extract.ts:23](https://github.com/MONOGRID/gainmap-js/blob/cbb07ba/src/decode/extract.ts#L23)
+[src/decode/extract.ts:25](https://github.com/MONOGRID/gainmap-js/blob/8e4473d/src/decode/extract.ts#L25)
 
 ## Other
 
@@ -195,4 +199,4 @@ Necessary parameters for decoding a Gainmap
 
 #### Defined in
 
-[src/decode/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/cbb07ba/src/decode/types.ts#L11)
+[src/decode/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/8e4473d/src/decode/types.ts#L11)

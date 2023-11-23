@@ -7,7 +7,7 @@ A Three.js Loader for a JPEG with embedded gainmap metadata.
 **`Example`**
 
 ```ts
-import { JPEGRLoader } from '@monogrid/gainmap-js'
+import { HDRJPGLoader } from '@monogrid/gainmap-js'
 import {
   EquirectangularReflectionMapping,
   LinearFilter,
@@ -21,9 +21,9 @@ import {
 
 const renderer = new WebGLRenderer()
 
-const loader = new JPEGRLoader(renderer)
+const loader = new HDRJPGLoader(renderer)
 
-const result = loader.load('gainmap.jpeg')
+const result = await loader.loadAsync('gainmap.jpeg')
 // `result` can be used to populate a Texture
 
 const scene = new Scene()
@@ -42,6 +42,10 @@ renderer.render(scene, new PerspectiveCamera())
 scene.background = result.toDataTexture()
 scene.background.mapping = EquirectangularReflectionMapping
 scene.background.minFilter = LinearFilter
+
+// result must be manually disposed
+// when you are done using it
+result.dispose()
 ```
 
 ## Hierarchy
@@ -55,10 +59,6 @@ scene.background.minFilter = LinearFilter
 ### Constructors
 
 - [constructor](../wiki/decode.JPEGRLoader#constructor)
-
-### Properties
-
-- [\_internalLoadingManager](../wiki/decode.JPEGRLoader#_internalloadingmanager)
 
 ### Methods
 
@@ -87,21 +87,7 @@ LoaderBase\<string\>.constructor
 
 #### Defined in
 
-[src/decode/loaders/LoaderBase.ts:44](https://github.com/MONOGRID/gainmap-js/blob/cbb07ba/src/decode/loaders/LoaderBase.ts#L44)
-
-## Properties
-
-### \_internalLoadingManager
-
-• `Protected` **\_internalLoadingManager**: `LoadingManager`
-
-#### Inherited from
-
-LoaderBase.\_internalLoadingManager
-
-#### Defined in
-
-[src/decode/loaders/LoaderBase.ts:38](https://github.com/MONOGRID/gainmap-js/blob/cbb07ba/src/decode/loaders/LoaderBase.ts#L38)
+[src/decode/loaders/LoaderBase.ts:33](https://github.com/MONOGRID/gainmap-js/blob/8e4473d/src/decode/loaders/LoaderBase.ts#L33)
 
 ## Methods
 
@@ -109,7 +95,8 @@ LoaderBase.\_internalLoadingManager
 
 ▸ **load**(`url`, `onLoad?`, `onProgress?`, `onError?`): [`QuadRenderer`](../wiki/core.QuadRenderer)\<``1016``, [`GainMapDecoderMaterial`](../wiki/decode.GainMapDecoderMaterial)\>
 
-Loads a JPEGR Image
+Loads a JPEG containing gain map metadata
+Renders a normal SDR image if gainmap data is not found
 
 #### Parameters
 
@@ -130,4 +117,4 @@ LoaderBase.load
 
 #### Defined in
 
-[src/decode/loaders/HDRJPGLoader.ts:66](https://github.com/MONOGRID/gainmap-js/blob/cbb07ba/src/decode/loaders/HDRJPGLoader.ts#L66)
+[src/decode/loaders/HDRJPGLoader.ts:73](https://github.com/MONOGRID/gainmap-js/blob/8e4473d/src/decode/loaders/HDRJPGLoader.ts#L73)

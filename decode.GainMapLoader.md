@@ -23,7 +23,7 @@ const renderer = new WebGLRenderer()
 
 const loader = new GainMapLoader(renderer)
 
-const result = loader.load(['sdr.jpeg', 'gainmap.jpeg', 'metadata.json'])
+const result = await loader.loadAsync(['sdr.jpeg', 'gainmap.jpeg', 'metadata.json'])
 // `result` can be used to populate a Texture
 
 const scene = new Scene()
@@ -42,6 +42,10 @@ renderer.render(scene, new PerspectiveCamera())
 scene.background = result.toDataTexture()
 scene.background.mapping = EquirectangularReflectionMapping
 scene.background.minFilter = LinearFilter
+
+// result must be manually disposed
+// when you are done using it
+result.dispose()
 ```
 
 ## Hierarchy
@@ -55,10 +59,6 @@ scene.background.minFilter = LinearFilter
 ### Constructors
 
 - [constructor](../wiki/decode.GainMapLoader#constructor)
-
-### Properties
-
-- [\_internalLoadingManager](../wiki/decode.GainMapLoader#_internalloadingmanager)
 
 ### Methods
 
@@ -87,21 +87,7 @@ LoaderBase\<[string, string, string]\>.constructor
 
 #### Defined in
 
-[src/decode/loaders/LoaderBase.ts:44](https://github.com/MONOGRID/gainmap-js/blob/cbb07ba/src/decode/loaders/LoaderBase.ts#L44)
-
-## Properties
-
-### \_internalLoadingManager
-
-• `Protected` **\_internalLoadingManager**: `LoadingManager`
-
-#### Inherited from
-
-LoaderBase.\_internalLoadingManager
-
-#### Defined in
-
-[src/decode/loaders/LoaderBase.ts:38](https://github.com/MONOGRID/gainmap-js/blob/cbb07ba/src/decode/loaders/LoaderBase.ts#L38)
+[src/decode/loaders/LoaderBase.ts:33](https://github.com/MONOGRID/gainmap-js/blob/8e4473d/src/decode/loaders/LoaderBase.ts#L33)
 
 ## Methods
 
@@ -135,4 +121,4 @@ LoaderBase.load
 
 #### Defined in
 
-[src/decode/loaders/GainMapLoader.ts:69](https://github.com/MONOGRID/gainmap-js/blob/cbb07ba/src/decode/loaders/GainMapLoader.ts#L69)
+[src/decode/loaders/GainMapLoader.ts:73](https://github.com/MONOGRID/gainmap-js/blob/8e4473d/src/decode/loaders/GainMapLoader.ts#L73)
