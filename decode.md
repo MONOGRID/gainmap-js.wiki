@@ -38,7 +38,7 @@
 
 #### Defined in
 
-[src/decode/types.ts:27](https://github.com/MONOGRID/gainmap-js/blob/147d278/src/decode/types.ts#L27)
+[src/decode/types.ts:27](https://github.com/MONOGRID/gainmap-js/blob/7e377c4/src/decode/types.ts#L27)
 
 ___
 
@@ -113,7 +113,7 @@ if the WebGLRenderer fails to render the gain map
 
 #### Defined in
 
-[src/decode/decode.ts:66](https://github.com/MONOGRID/gainmap-js/blob/147d278/src/decode/decode.ts#L66)
+[src/decode/decode.ts:66](https://github.com/MONOGRID/gainmap-js/blob/7e377c4/src/decode/decode.ts#L66)
 
 ___
 
@@ -159,7 +159,7 @@ const { sdr, gainMap, metadata } = extractGainmapFromJPEG(jpegFile)
 
 #### Defined in
 
-[src/decode/extract.ts:25](https://github.com/MONOGRID/gainmap-js/blob/147d278/src/decode/extract.ts#L25)
+[src/decode/extract.ts:25](https://github.com/MONOGRID/gainmap-js/blob/7e377c4/src/decode/extract.ts#L25)
 
 ## Other
 
@@ -213,4 +213,4 @@ Necessary parameters for decoding a Gainmap
 
 #### Defined in
 
-[src/decode/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/147d278/src/decode/types.ts#L11)
+[src/decode/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/7e377c4/src/decode/types.ts#L11)
