@@ -63,6 +63,7 @@ result.dispose()
 ### Methods
 
 - [load](../wiki/decode.GainMapLoader#load)
+- [setRenderTargetOptions](../wiki/decode.GainMapLoader#setrendertargetoptions)
 
 ## Constructors
 
@@ -87,7 +88,7 @@ LoaderBase\<[string, string, string]\>.constructor
 
 #### Defined in
 
-[src/decode/loaders/LoaderBase.ts:33](https://github.com/MONOGRID/gainmap-js/blob/43cab7a/src/decode/loaders/LoaderBase.ts#L33)
+[src/decode/loaders/LoaderBase.ts:34](https://github.com/MONOGRID/gainmap-js/blob/147d278/src/decode/loaders/LoaderBase.ts#L34)
 
 ## Methods
 
@@ -121,4 +122,30 @@ LoaderBase.load
 
 #### Defined in
 
-[src/decode/loaders/GainMapLoader.ts:73](https://github.com/MONOGRID/gainmap-js/blob/43cab7a/src/decode/loaders/GainMapLoader.ts#L73)
+[src/decode/loaders/GainMapLoader.ts:73](https://github.com/MONOGRID/gainmap-js/blob/147d278/src/decode/loaders/GainMapLoader.ts#L73)
+
+___
+
+### setRenderTargetOptions
+
+▸ **setRenderTargetOptions**(`options`): [`GainMapLoader`](../wiki/decode.GainMapLoader)
+
+Specify the renderTarget options to use when rendering the gain map
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `options` | [`QuadRendererTextureOptions`](../wiki/core#quadrenderertextureoptions) |
+
+#### Returns
+
+[`GainMapLoader`](../wiki/decode.GainMapLoader)
+
+#### Inherited from
+
+LoaderBase.setRenderTargetOptions
+
+#### Defined in
+
+[src/decode/loaders/LoaderBase.ts:46](https://github.com/MONOGRID/gainmap-js/blob/147d278/src/decode/loaders/LoaderBase.ts#L46)

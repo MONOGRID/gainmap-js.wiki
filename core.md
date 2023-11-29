@@ -2,6 +2,11 @@
 
 ## Table of contents
 
+### Type Aliases
+
+- [QuadRendererOptions](../wiki/core#quadrendereroptions)
+- [QuadRendererTextureOptions](../wiki/core#quadrenderertextureoptions)
+
 ### Core
 
 - [QuadRenderer](../wiki/core.QuadRenderer)
@@ -14,6 +19,45 @@
 
 - [TextureDataTypeToBufferType](../wiki/core#texturedatatypetobuffertype)
 - [getDataTexture](../wiki/core#getdatatexture)
+
+## Other
+
+### QuadRendererOptions
+
+Ƭ **QuadRendererOptions**\<`TType`, `TMaterial`\>: `Object`
+
+#### Type parameters
+
+| Name | Type |
+| :------ | :------ |
+| `TType` | extends `TextureDataType` |
+| `TMaterial` | extends `Material` |
+
+#### Type declaration
+
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `colorSpace` | `ColorSpace` | ColorSpace of the renderTarget |
+| `height` | `number` | height of the renderTarget |
+| `material` | `TMaterial` | material to use for rendering |
+| `renderTargetOptions?` | [`QuadRendererTextureOptions`](../wiki/core#quadrenderertextureoptions) | Additional renderTarget options |
+| `renderer?` | `WebGLRenderer` | Renderer instance to use |
+| `type` | `TType` | TextureDataType of the renderTarget |
+| `width` | `number` | Width of the render target |
+
+#### Defined in
+
+[src/core/QuadRenderer.ts:47](https://github.com/MONOGRID/gainmap-js/blob/147d278/src/core/QuadRenderer.ts#L47)
+
+___
+
+### QuadRendererTextureOptions
+
+Ƭ **QuadRendererTextureOptions**: `Omit`\<`RenderTargetOptions`, ``"type"`` \| ``"format"`` \| ``"colorSpace"`` \| ``"encoding"`` \| ``"depthTexture"`` \| ``"stencilBuffer"`` \| ``"depthBuffer"`` \| ``"internalFormat"``\> & \{ `anisotropy?`: `number` ; `mapping?`: `Mapping`  }
+
+#### Defined in
+
+[src/core/types.ts:71](https://github.com/MONOGRID/gainmap-js/blob/147d278/src/core/types.ts#L71)
 
 ## Specs
 
@@ -38,7 +82,7 @@ to decode it and return an HDR image
 
 #### Defined in
 
-[src/core/types.ts:8](https://github.com/MONOGRID/gainmap-js/blob/43cab7a/src/core/types.ts#L8)
+[src/core/types.ts:10](https://github.com/MONOGRID/gainmap-js/blob/147d278/src/core/types.ts#L10)
 
 ## Utility
 
@@ -56,7 +100,7 @@ Utility Type that translates `three` texture types to their TypedArray counterpa
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:35](https://github.com/MONOGRID/gainmap-js/blob/43cab7a/src/core/QuadRenderer.ts#L35)
+[src/core/QuadRenderer.ts:37](https://github.com/MONOGRID/gainmap-js/blob/147d278/src/core/QuadRenderer.ts#L37)
 
 ___
 
@@ -78,4 +122,4 @@ Utility function to obtain a `DataTexture` from various input formats
 
 #### Defined in
 
-[src/core/get-data-texture.ts:14](https://github.com/MONOGRID/gainmap-js/blob/43cab7a/src/core/get-data-texture.ts#L14)
+[src/core/get-data-texture.ts:14](https://github.com/MONOGRID/gainmap-js/blob/147d278/src/core/get-data-texture.ts#L14)

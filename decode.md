@@ -7,6 +7,8 @@
 - [GainMapMetadata](../wiki/decode#gainmapmetadata)
 - [HDRJPGLoader](../wiki/decode#hdrjpgloader)
 - [QuadRenderer](../wiki/decode#quadrenderer)
+- [QuadRendererOptions](../wiki/decode#quadrendereroptions)
+- [QuadRendererTextureOptions](../wiki/decode#quadrenderertextureoptions)
 - [TextureDataTypeToBufferType](../wiki/decode#texturedatatypetobuffertype)
 
 ### Decoding Functions
@@ -32,11 +34,11 @@
 
 ### DecodeParameters
 
-Ƭ **DecodeParameters**: \{ `gainMap`: `Texture` ; `renderer?`: `WebGLRenderer` ; `sdr`: `Texture`  } & [`GainmapDecodingParameters`](../wiki/decode#gainmapdecodingparameters) & [`GainMapMetadata`](../wiki/core#gainmapmetadata)
+Ƭ **DecodeParameters**: \{ `gainMap`: `Texture` ; `renderTargetOptions?`: [`QuadRendererTextureOptions`](../wiki/core#quadrenderertextureoptions) ; `renderer?`: `WebGLRenderer` ; `sdr`: `Texture`  } & [`GainmapDecodingParameters`](../wiki/decode#gainmapdecodingparameters) & [`GainMapMetadata`](../wiki/core#gainmapmetadata)
 
 #### Defined in
 
-[src/decode/types.ts:27](https://github.com/MONOGRID/gainmap-js/blob/43cab7a/src/decode/types.ts#L27)
+[src/decode/types.ts:27](https://github.com/MONOGRID/gainmap-js/blob/147d278/src/decode/types.ts#L27)
 
 ___
 
@@ -111,7 +113,7 @@ if the WebGLRenderer fails to render the gain map
 
 #### Defined in
 
-[src/decode/decode.ts:66](https://github.com/MONOGRID/gainmap-js/blob/43cab7a/src/decode/decode.ts#L66)
+[src/decode/decode.ts:66](https://github.com/MONOGRID/gainmap-js/blob/147d278/src/decode/decode.ts#L66)
 
 ___
 
@@ -157,7 +159,7 @@ const { sdr, gainMap, metadata } = extractGainmapFromJPEG(jpegFile)
 
 #### Defined in
 
-[src/decode/extract.ts:25](https://github.com/MONOGRID/gainmap-js/blob/43cab7a/src/decode/extract.ts#L25)
+[src/decode/extract.ts:25](https://github.com/MONOGRID/gainmap-js/blob/147d278/src/decode/extract.ts#L25)
 
 ## Other
 
@@ -176,6 +178,18 @@ ___
 ### QuadRenderer
 
 Re-exports [QuadRenderer](../wiki/core.QuadRenderer)
+
+___
+
+### QuadRendererOptions
+
+Re-exports [QuadRendererOptions](../wiki/core#quadrendereroptions)
+
+___
+
+### QuadRendererTextureOptions
+
+Re-exports [QuadRendererTextureOptions](../wiki/core#quadrenderertextureoptions)
 
 ___
 
@@ -199,4 +213,4 @@ Necessary parameters for decoding a Gainmap
 
 #### Defined in
 
-[src/decode/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/43cab7a/src/decode/types.ts#L11)
+[src/decode/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/147d278/src/decode/types.ts#L11)
