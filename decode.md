@@ -11,6 +11,18 @@
 - [QuadRendererTextureOptions](../wiki/decode#quadrenderertextureoptions)
 - [TextureDataTypeToBufferType](../wiki/decode#texturedatatypetobuffertype)
 
+### Classes
+
+- [MPFExtractor](../wiki/decode.MPFExtractor)
+
+### Type Aliases
+
+- [MPFExtractorOptions](../wiki/decode#mpfextractoroptions)
+
+### Functions
+
+- [extractXMP](../wiki/decode#extractxmp)
+
 ### Decoding Functions
 
 - [DecodeParameters](../wiki/decode#decodeparameters)
@@ -38,7 +50,7 @@
 
 #### Defined in
 
-[src/decode/types.ts:27](https://github.com/MONOGRID/gainmap-js/blob/7e377c4/src/decode/types.ts#L27)
+[src/decode/types.ts:27](https://github.com/MONOGRID/gainmap-js/blob/24e3887/src/decode/types.ts#L27)
 
 ___
 
@@ -113,7 +125,7 @@ if the WebGLRenderer fails to render the gain map
 
 #### Defined in
 
-[src/decode/decode.ts:66](https://github.com/MONOGRID/gainmap-js/blob/7e377c4/src/decode/decode.ts#L66)
+[src/decode/decode.ts:66](https://github.com/MONOGRID/gainmap-js/blob/24e3887/src/decode/decode.ts#L66)
 
 ___
 
@@ -159,7 +171,7 @@ const { sdr, gainMap, metadata } = extractGainmapFromJPEG(jpegFile)
 
 #### Defined in
 
-[src/decode/extract.ts:25](https://github.com/MONOGRID/gainmap-js/blob/7e377c4/src/decode/extract.ts#L25)
+[src/decode/extract.ts:25](https://github.com/MONOGRID/gainmap-js/blob/24e3887/src/decode/extract.ts#L25)
 
 ## Other
 
@@ -197,6 +209,44 @@ ___
 
 Re-exports [TextureDataTypeToBufferType](../wiki/core#texturedatatypetobuffertype)
 
+___
+
+### MPFExtractorOptions
+
+Ƭ **MPFExtractorOptions**: `Object`
+
+#### Type declaration
+
+| Name | Type |
+| :------ | :------ |
+| `debug` | `boolean` |
+| `extractFII` | `boolean` |
+| `extractNonFII` | `boolean` |
+
+#### Defined in
+
+[src/decode/utils/MPFExtractor.ts:1](https://github.com/MONOGRID/gainmap-js/blob/24e3887/src/decode/utils/MPFExtractor.ts#L1)
+
+___
+
+### extractXMP
+
+▸ **extractXMP**(`input`): `undefined` \| [`GainMapMetadata`](../wiki/core#gainmapmetadata)
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `input` | `Uint8Array` |
+
+#### Returns
+
+`undefined` \| [`GainMapMetadata`](../wiki/core#gainmapmetadata)
+
+#### Defined in
+
+[src/decode/utils/extractXMP.ts:31](https://github.com/MONOGRID/gainmap-js/blob/24e3887/src/decode/utils/extractXMP.ts#L31)
+
 ## Specs
 
 ### GainmapDecodingParameters
@@ -213,4 +263,4 @@ Necessary parameters for decoding a Gainmap
 
 #### Defined in
 
-[src/decode/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/7e377c4/src/decode/types.ts#L11)
+[src/decode/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/24e3887/src/decode/types.ts#L11)
