@@ -42,6 +42,8 @@ Utility class used for rendering a texture with a material
 
 • **new QuadRenderer**\<`TType`, `TMaterial`\>(`options`): [`QuadRenderer`](../wiki/core.QuadRenderer)\<`TType`, `TMaterial`\>
 
+Constructs a new QuadRenderer
+
 #### Type parameters
 
 | Name | Type |
@@ -51,9 +53,9 @@ Utility class used for rendering a texture with a material
 
 #### Parameters
 
-| Name | Type |
-| :------ | :------ |
-| `options` | [`QuadRendererOptions`](../wiki/core#quadrendereroptions)\<`TType`, `TMaterial`\> |
+| Name | Type | Description |
+| :------ | :------ | :------ |
+| `options` | [`QuadRendererOptions`](../wiki/core#quadrendereroptions)\<`TType`, `TMaterial`\> | Parameters for this QuadRenderer |
 
 #### Returns
 
@@ -61,7 +63,7 @@ Utility class used for rendering a texture with a material
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:164](https://github.com/MONOGRID/gainmap-js/blob/08f7b9c/src/core/QuadRenderer.ts#L164)
+[src/core/QuadRenderer.ts:164](https://github.com/MONOGRID/gainmap-js/blob/afeee2a/src/core/QuadRenderer.ts#L164)
 
 ## Accessors
 
@@ -75,7 +77,7 @@ Utility class used for rendering a texture with a material
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:407](https://github.com/MONOGRID/gainmap-js/blob/08f7b9c/src/core/QuadRenderer.ts#L407)
+[src/core/QuadRenderer.ts:407](https://github.com/MONOGRID/gainmap-js/blob/afeee2a/src/core/QuadRenderer.ts#L407)
 
 ___
 
@@ -91,7 +93,7 @@ Height of the texture
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:377](https://github.com/MONOGRID/gainmap-js/blob/08f7b9c/src/core/QuadRenderer.ts#L377)
+[src/core/QuadRenderer.ts:377](https://github.com/MONOGRID/gainmap-js/blob/afeee2a/src/core/QuadRenderer.ts#L377)
 
 • `set` **height**(`value`): `void`
 
@@ -107,7 +109,7 @@ Height of the texture
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:378](https://github.com/MONOGRID/gainmap-js/blob/08f7b9c/src/core/QuadRenderer.ts#L378)
+[src/core/QuadRenderer.ts:378](https://github.com/MONOGRID/gainmap-js/blob/afeee2a/src/core/QuadRenderer.ts#L378)
 
 ___
 
@@ -123,7 +125,7 @@ The `Material` used.
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:402](https://github.com/MONOGRID/gainmap-js/blob/08f7b9c/src/core/QuadRenderer.ts#L402)
+[src/core/QuadRenderer.ts:402](https://github.com/MONOGRID/gainmap-js/blob/afeee2a/src/core/QuadRenderer.ts#L402)
 
 ___
 
@@ -139,7 +141,7 @@ The `WebGLRenderTarget` used.
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:391](https://github.com/MONOGRID/gainmap-js/blob/08f7b9c/src/core/QuadRenderer.ts#L391)
+[src/core/QuadRenderer.ts:391](https://github.com/MONOGRID/gainmap-js/blob/afeee2a/src/core/QuadRenderer.ts#L391)
 
 • `set` **renderTarget**(`value`): `void`
 
@@ -155,7 +157,7 @@ The `WebGLRenderTarget` used.
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:392](https://github.com/MONOGRID/gainmap-js/blob/08f7b9c/src/core/QuadRenderer.ts#L392)
+[src/core/QuadRenderer.ts:392](https://github.com/MONOGRID/gainmap-js/blob/afeee2a/src/core/QuadRenderer.ts#L392)
 
 ___
 
@@ -171,7 +173,7 @@ The renderer used
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:386](https://github.com/MONOGRID/gainmap-js/blob/08f7b9c/src/core/QuadRenderer.ts#L386)
+[src/core/QuadRenderer.ts:386](https://github.com/MONOGRID/gainmap-js/blob/afeee2a/src/core/QuadRenderer.ts#L386)
 
 ___
 
@@ -185,7 +187,7 @@ ___
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:406](https://github.com/MONOGRID/gainmap-js/blob/08f7b9c/src/core/QuadRenderer.ts#L406)
+[src/core/QuadRenderer.ts:406](https://github.com/MONOGRID/gainmap-js/blob/afeee2a/src/core/QuadRenderer.ts#L406)
 
 ___
 
@@ -201,7 +203,7 @@ Width of the texture
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:368](https://github.com/MONOGRID/gainmap-js/blob/08f7b9c/src/core/QuadRenderer.ts#L368)
+[src/core/QuadRenderer.ts:368](https://github.com/MONOGRID/gainmap-js/blob/afeee2a/src/core/QuadRenderer.ts#L368)
 
 • `set` **width**(`value`): `void`
 
@@ -217,7 +219,7 @@ Width of the texture
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:369](https://github.com/MONOGRID/gainmap-js/blob/08f7b9c/src/core/QuadRenderer.ts#L369)
+[src/core/QuadRenderer.ts:369](https://github.com/MONOGRID/gainmap-js/blob/afeee2a/src/core/QuadRenderer.ts#L369)
 
 ## Methods
 
@@ -263,7 +265,7 @@ result.dispose(true)
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:343](https://github.com/MONOGRID/gainmap-js/blob/08f7b9c/src/core/QuadRenderer.ts#L343)
+[src/core/QuadRenderer.ts:343](https://github.com/MONOGRID/gainmap-js/blob/afeee2a/src/core/QuadRenderer.ts#L343)
 
 ___
 
@@ -279,7 +281,7 @@ If using a disposable renderer, it will dispose it.
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:305](https://github.com/MONOGRID/gainmap-js/blob/08f7b9c/src/core/QuadRenderer.ts#L305)
+[src/core/QuadRenderer.ts:305](https://github.com/MONOGRID/gainmap-js/blob/afeee2a/src/core/QuadRenderer.ts#L305)
 
 ___
 
@@ -295,7 +297,7 @@ Renders the input texture using the specified material
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:247](https://github.com/MONOGRID/gainmap-js/blob/08f7b9c/src/core/QuadRenderer.ts#L247)
+[src/core/QuadRenderer.ts:247](https://github.com/MONOGRID/gainmap-js/blob/afeee2a/src/core/QuadRenderer.ts#L247)
 
 ___
 
@@ -317,7 +319,7 @@ Error if the browser cannot read pixels from this RenderTarget type.
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:264](https://github.com/MONOGRID/gainmap-js/blob/08f7b9c/src/core/QuadRenderer.ts#L264)
+[src/core/QuadRenderer.ts:264](https://github.com/MONOGRID/gainmap-js/blob/afeee2a/src/core/QuadRenderer.ts#L264)
 
 ___
 
@@ -344,7 +346,7 @@ options
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:278](https://github.com/MONOGRID/gainmap-js/blob/08f7b9c/src/core/QuadRenderer.ts#L278)
+[src/core/QuadRenderer.ts:278](https://github.com/MONOGRID/gainmap-js/blob/afeee2a/src/core/QuadRenderer.ts#L278)
 
 ___
 
@@ -360,4 +362,4 @@ Instantiates a temporary renderer
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:234](https://github.com/MONOGRID/gainmap-js/blob/08f7b9c/src/core/QuadRenderer.ts#L234)
+[src/core/QuadRenderer.ts:234](https://github.com/MONOGRID/gainmap-js/blob/afeee2a/src/core/QuadRenderer.ts#L234)
