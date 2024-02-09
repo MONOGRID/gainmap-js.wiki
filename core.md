@@ -47,7 +47,7 @@
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:47](https://github.com/MONOGRID/gainmap-js/blob/b06ac91/src/core/QuadRenderer.ts#L47)
+[src/core/QuadRenderer.ts:47](https://github.com/MONOGRID/gainmap-js/blob/efd52c3/src/core/QuadRenderer.ts#L47)
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-[src/core/types.ts:71](https://github.com/MONOGRID/gainmap-js/blob/b06ac91/src/core/types.ts#L71)
+[src/core/types.ts:71](https://github.com/MONOGRID/gainmap-js/blob/efd52c3/src/core/types.ts#L71)
 
 ## Specs
 
@@ -82,7 +82,7 @@ to decode it and return an HDR image
 
 #### Defined in
 
-[src/core/types.ts:10](https://github.com/MONOGRID/gainmap-js/blob/b06ac91/src/core/types.ts#L10)
+[src/core/types.ts:10](https://github.com/MONOGRID/gainmap-js/blob/efd52c3/src/core/types.ts#L10)
 
 ## Utility
 
@@ -100,7 +100,7 @@ Utility Type that translates `three` texture types to their TypedArray counterpa
 
 #### Defined in
 
-[src/core/QuadRenderer.ts:37](https://github.com/MONOGRID/gainmap-js/blob/b06ac91/src/core/QuadRenderer.ts#L37)
+[src/core/QuadRenderer.ts:37](https://github.com/MONOGRID/gainmap-js/blob/efd52c3/src/core/QuadRenderer.ts#L37)
 
 ___
 
@@ -122,4 +122,4 @@ Utility function to obtain a `DataTexture` from various input formats
 
 #### Defined in
 
-[src/core/get-data-texture.ts:14](https://github.com/MONOGRID/gainmap-js/blob/b06ac91/src/core/get-data-texture.ts#L14)
+[src/core/get-data-texture.ts:14](https://github.com/MONOGRID/gainmap-js/blob/efd52c3/src/core/get-data-texture.ts#L14)
