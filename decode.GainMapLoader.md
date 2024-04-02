@@ -64,18 +64,19 @@ result.dispose()
 
 - [load](../wiki/decode.GainMapLoader#load)
 - [setRenderTargetOptions](../wiki/decode.GainMapLoader#setrendertargetoptions)
+- [setRenderer](../wiki/decode.GainMapLoader#setrenderer)
 
 ## Constructors
 
 ### constructor
 
-• **new GainMapLoader**(`renderer`, `manager?`): [`GainMapLoader`](../wiki/decode.GainMapLoader)
+• **new GainMapLoader**(`renderer?`, `manager?`): [`GainMapLoader`](../wiki/decode.GainMapLoader)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `renderer` | `WebGLRenderer` |
+| `renderer?` | `WebGLRenderer` |
 | `manager?` | `LoadingManager` |
 
 #### Returns
@@ -88,7 +89,7 @@ LoaderBase\<[string, string, string]\>.constructor
 
 #### Defined in
 
-[src/decode/loaders/LoaderBase.ts:34](https://github.com/MONOGRID/gainmap-js/blob/85a1f4e/src/decode/loaders/LoaderBase.ts#L34)
+[src/decode/loaders/LoaderBase.ts:34](https://github.com/MONOGRID/gainmap-js/blob/18ad0ec/src/decode/loaders/LoaderBase.ts#L34)
 
 ## Methods
 
@@ -122,7 +123,7 @@ LoaderBase.load
 
 #### Defined in
 
-[src/decode/loaders/GainMapLoader.ts:73](https://github.com/MONOGRID/gainmap-js/blob/85a1f4e/src/decode/loaders/GainMapLoader.ts#L73)
+[src/decode/loaders/GainMapLoader.ts:73](https://github.com/MONOGRID/gainmap-js/blob/18ad0ec/src/decode/loaders/GainMapLoader.ts#L73)
 
 ___
 
@@ -148,4 +149,30 @@ LoaderBase.setRenderTargetOptions
 
 #### Defined in
 
-[src/decode/loaders/LoaderBase.ts:46](https://github.com/MONOGRID/gainmap-js/blob/85a1f4e/src/decode/loaders/LoaderBase.ts#L46)
+[src/decode/loaders/LoaderBase.ts:57](https://github.com/MONOGRID/gainmap-js/blob/18ad0ec/src/decode/loaders/LoaderBase.ts#L57)
+
+___
+
+### setRenderer
+
+▸ **setRenderer**(`renderer`): [`GainMapLoader`](../wiki/decode.GainMapLoader)
+
+Specify the renderer to use when rendering the gain map
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `renderer` | `WebGLRenderer` |
+
+#### Returns
+
+[`GainMapLoader`](../wiki/decode.GainMapLoader)
+
+#### Inherited from
+
+LoaderBase.setRenderer
+
+#### Defined in
+
+[src/decode/loaders/LoaderBase.ts:46](https://github.com/MONOGRID/gainmap-js/blob/18ad0ec/src/decode/loaders/LoaderBase.ts#L46)

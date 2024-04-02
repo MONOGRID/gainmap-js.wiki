@@ -64,18 +64,19 @@ result.dispose()
 
 - [load](../wiki/decode.JPEGRLoader#load)
 - [setRenderTargetOptions](../wiki/decode.JPEGRLoader#setrendertargetoptions)
+- [setRenderer](../wiki/decode.JPEGRLoader#setrenderer)
 
 ## Constructors
 
 ### constructor
 
-• **new JPEGRLoader**(`renderer`, `manager?`): [`JPEGRLoader`](../wiki/decode.JPEGRLoader)
+• **new JPEGRLoader**(`renderer?`, `manager?`): [`JPEGRLoader`](../wiki/decode.JPEGRLoader)
 
 #### Parameters
 
 | Name | Type |
 | :------ | :------ |
-| `renderer` | `WebGLRenderer` |
+| `renderer?` | `WebGLRenderer` |
 | `manager?` | `LoadingManager` |
 
 #### Returns
@@ -88,7 +89,7 @@ LoaderBase\<string\>.constructor
 
 #### Defined in
 
-[src/decode/loaders/LoaderBase.ts:34](https://github.com/MONOGRID/gainmap-js/blob/85a1f4e/src/decode/loaders/LoaderBase.ts#L34)
+[src/decode/loaders/LoaderBase.ts:34](https://github.com/MONOGRID/gainmap-js/blob/18ad0ec/src/decode/loaders/LoaderBase.ts#L34)
 
 ## Methods
 
@@ -118,7 +119,7 @@ LoaderBase.load
 
 #### Defined in
 
-[src/decode/loaders/HDRJPGLoader.ts:73](https://github.com/MONOGRID/gainmap-js/blob/85a1f4e/src/decode/loaders/HDRJPGLoader.ts#L73)
+[src/decode/loaders/HDRJPGLoader.ts:73](https://github.com/MONOGRID/gainmap-js/blob/18ad0ec/src/decode/loaders/HDRJPGLoader.ts#L73)
 
 ___
 
@@ -144,4 +145,30 @@ LoaderBase.setRenderTargetOptions
 
 #### Defined in
 
-[src/decode/loaders/LoaderBase.ts:46](https://github.com/MONOGRID/gainmap-js/blob/85a1f4e/src/decode/loaders/LoaderBase.ts#L46)
+[src/decode/loaders/LoaderBase.ts:57](https://github.com/MONOGRID/gainmap-js/blob/18ad0ec/src/decode/loaders/LoaderBase.ts#L57)
+
+___
+
+### setRenderer
+
+▸ **setRenderer**(`renderer`): [`JPEGRLoader`](../wiki/decode.JPEGRLoader)
+
+Specify the renderer to use when rendering the gain map
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `renderer` | `WebGLRenderer` |
+
+#### Returns
+
+[`JPEGRLoader`](../wiki/decode.JPEGRLoader)
+
+#### Inherited from
+
+LoaderBase.setRenderer
+
+#### Defined in
+
+[src/decode/loaders/LoaderBase.ts:46](https://github.com/MONOGRID/gainmap-js/blob/18ad0ec/src/decode/loaders/LoaderBase.ts#L46)
