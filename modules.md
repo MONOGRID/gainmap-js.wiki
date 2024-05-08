@@ -1,8 +1,6 @@
 # @monogrid/gainmap-js
 
-## Table of contents
-
-### Modules
+## Modules
 
 - [core](../wiki/core)
 - [decode](../wiki/decode)
