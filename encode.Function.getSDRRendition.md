@@ -20,7 +20,7 @@ The HDR image to be rendered
 
 (optional) Tone mapping to be applied to the SDR Rendition
 
-• **renderTargetOptions?**: [`QuadRendererTextureOptions`](../wiki/core.Type.QuadRendererTextureOptions)
+• **renderTargetOptions?**: [`QuadRendererTextureOptions`](../wiki/core.TypeAlias.QuadRendererTextureOptions)
 
 (optional) Options to use when creating the output renderTarget
 
@@ -32,6 +32,6 @@ The HDR image to be rendered
 
 if the WebGLRenderer fails to render the SDR image
 
-## Source
+## Defined in
 
-[src/encode/get-sdr-rendition.ts:25](https://github.com/MONOGRID/gainmap-js/blob/c82cc167d369b1fc7ec6cf4e30a7e110cf41ce6c/src/encode/get-sdr-rendition.ts#L25)
+[src/encode/get-sdr-rendition.ts:25](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/encode/get-sdr-rendition.ts#L25)

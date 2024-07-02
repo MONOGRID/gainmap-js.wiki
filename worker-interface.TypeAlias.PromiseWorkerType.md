@@ -1,6 +1,6 @@
 [@monogrid/gainmap-js](../wiki/modules) / [worker-interface](../wiki/worker-interface) / PromiseWorkerType
 
-# Type alias: PromiseWorkerType
+# Type Alias: PromiseWorkerType
 
 > **PromiseWorkerType**: `object`
 
@@ -14,12 +14,12 @@
 
 • **message**: `any`
 
-• **transferables?**: [`Transferable`](../wiki/worker-interface.Type.Transferable)[]
+• **transferables?**: [`Transferable`](../wiki/worker-interface.TypeAlias.Transferable)[]
 
 #### Returns
 
 `Promise`\<`any`\>
 
-## Source
+## Defined in
 
-[src/worker-types.ts:26](https://github.com/MONOGRID/gainmap-js/blob/c82cc167d369b1fc7ec6cf4e30a7e110cf41ce6c/src/worker-types.ts#L26)
+[src/worker-types.ts:26](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/worker-types.ts#L26)

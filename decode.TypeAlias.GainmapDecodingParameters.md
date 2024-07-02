@@ -1,6 +1,6 @@
 [@monogrid/gainmap-js](../wiki/modules) / [decode](../wiki/decode) / GainmapDecodingParameters
 
-# Type alias: GainmapDecodingParameters
+# Type Alias: GainmapDecodingParameters
 
 > **GainmapDecodingParameters**: `object`
 
@@ -21,6 +21,6 @@ such as ambient light conditions, or how many bright pixels are on the screen.
 
 Non Logarithmic space
 
-## Source
+## Defined in
 
-[src/decode/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/c82cc167d369b1fc7ec6cf4e30a7e110cf41ce6c/src/decode/types.ts#L11)
+[src/decode/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/decode/types.ts#L11)

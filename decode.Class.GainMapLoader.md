@@ -72,9 +72,9 @@ result.dispose()
 
 `LoaderBase<[string, string, string]>.constructor`
 
-#### Source
+#### Defined in
 
-[src/decode/loaders/LoaderBase.ts:34](https://github.com/MONOGRID/gainmap-js/blob/c82cc167d369b1fc7ec6cf4e30a7e110cf41ce6c/src/decode/loaders/LoaderBase.ts#L34)
+[src/decode/loaders/LoaderBase.ts:34](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/decode/loaders/LoaderBase.ts#L34)
 
 ## Methods
 
@@ -115,9 +115,9 @@ Error callback
 
 `LoaderBase.load`
 
-#### Source
+#### Defined in
 
-[src/decode/loaders/GainMapLoader.ts:73](https://github.com/MONOGRID/gainmap-js/blob/c82cc167d369b1fc7ec6cf4e30a7e110cf41ce6c/src/decode/loaders/GainMapLoader.ts#L73)
+[src/decode/loaders/GainMapLoader.ts:73](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/decode/loaders/GainMapLoader.ts#L73)
 
 ***
 
@@ -129,7 +129,7 @@ Specify the renderTarget options to use when rendering the gain map
 
 #### Parameters
 
-• **options**: [`QuadRendererTextureOptions`](../wiki/core.Type.QuadRendererTextureOptions)
+• **options**: [`QuadRendererTextureOptions`](../wiki/core.TypeAlias.QuadRendererTextureOptions)
 
 #### Returns
 
@@ -139,9 +139,9 @@ Specify the renderTarget options to use when rendering the gain map
 
 `LoaderBase.setRenderTargetOptions`
 
-#### Source
+#### Defined in
 
-[src/decode/loaders/LoaderBase.ts:57](https://github.com/MONOGRID/gainmap-js/blob/c82cc167d369b1fc7ec6cf4e30a7e110cf41ce6c/src/decode/loaders/LoaderBase.ts#L57)
+[src/decode/loaders/LoaderBase.ts:57](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/decode/loaders/LoaderBase.ts#L57)
 
 ***
 
@@ -163,6 +163,6 @@ Specify the renderer to use when rendering the gain map
 
 `LoaderBase.setRenderer`
 
-#### Source
+#### Defined in
 
-[src/decode/loaders/LoaderBase.ts:46](https://github.com/MONOGRID/gainmap-js/blob/c82cc167d369b1fc7ec6cf4e30a7e110cf41ce6c/src/decode/loaders/LoaderBase.ts#L46)
+[src/decode/loaders/LoaderBase.ts:46](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/decode/loaders/LoaderBase.ts#L46)

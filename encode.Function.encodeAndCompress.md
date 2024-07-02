@@ -10,7 +10,7 @@ Uses [encode](../wiki/encode.Function.encode) internally, then pipes the results
 
 ## Parameters
 
-• **params**: [`EncodingParametersWithCompression`](../wiki/encode.Type.EncodingParametersWithCompression)
+• **params**: [`EncodingParametersWithCompression`](../wiki/encode.TypeAlias.EncodingParametersWithCompression)
 
 Encoding Parameters
 
@@ -20,7 +20,7 @@ Encoding Parameters
 
 ### gainMap
 
-> **gainMap**: [`CompressedImage`](../wiki/encode.Type.CompressedImage)
+> **gainMap**: [`CompressedImage`](../wiki/encode.TypeAlias.CompressedImage)
 
 ### gainMapMax
 
@@ -61,11 +61,11 @@ This is the gamma to apply to the stored map values.
 
 ### getMetadata()
 
-> **getMetadata**: () => [`GainMapMetadata`](../wiki/core.Type.GainMapMetadata)
+> **getMetadata**: () => [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata)
 
 #### Returns
 
-[`GainMapMetadata`](../wiki/core.Type.GainMapMetadata)
+[`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata)
 
 ### hdr
 
@@ -132,7 +132,7 @@ This is the offset to apply to the SDR pixel values during gain map generation a
 
 ### sdr
 
-> **sdr**: [`CompressedImage`](../wiki/encode.Type.CompressedImage)
+> **sdr**: [`CompressedImage`](../wiki/encode.TypeAlias.CompressedImage)
 
 ## Remarks
 
@@ -176,6 +176,6 @@ const jpeg = await encodeJPEGMetadata({
 
 if the browser does not support [createImageBitmap](https://caniuse.com/createimagebitmap)
 
-## Source
+## Defined in
 
-[src/encode/encode-and-compress.ts:50](https://github.com/MONOGRID/gainmap-js/blob/c82cc167d369b1fc7ec6cf4e30a7e110cf41ce6c/src/encode/encode-and-compress.ts#L50)
+[src/encode/encode-and-compress.ts:50](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/encode/encode-and-compress.ts#L50)

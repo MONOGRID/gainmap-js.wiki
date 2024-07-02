@@ -4,9 +4,6 @@
 
 > **extractGainmapFromJPEG**(`jpegFile`): `Promise`\<`object`\>
 
-Extracts XMP Metadata and the gain map recovery image
-from a single JPEG file.
-
 ## Parameters
 
 • **jpegFile**: `Uint8Array`
@@ -25,33 +22,12 @@ an sdr `Uint8Array` compressed in JPEG, a gainMap `Uint8Array` compressed in JPE
 
 ### metadata
 
-> **metadata**: [`GainMapMetadata`](../wiki/core.Type.GainMapMetadata)
+> **metadata**: [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata)
 
 ### sdr
 
 > **sdr**: `Uint8Array`
 
-## Throws
+## Defined in
 
-Error if XMP Metadata is not found
-
-## Throws
-
-Error if Gain map image is not found
-
-## Example
-
-```ts
-import { FileLoader } from 'three'
-import { extractGainmapFromJPEG } from '@monogrid/gainmap-js'
-
-const jpegFile = await new FileLoader()
- .setResponseType('arraybuffer')
- .loadAsync('image.jpg')
-
-const { sdr, gainMap, metadata } = extractGainmapFromJPEG(jpegFile)
-```
-
-## Source
-
-[src/decode/extract.ts:25](https://github.com/MONOGRID/gainmap-js/blob/c82cc167d369b1fc7ec6cf4e30a7e110cf41ce6c/src/decode/extract.ts#L25)
+[src/decode/extract.ts:25](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/decode/extract.ts#L25)

@@ -6,12 +6,12 @@
 
 ### Type Aliases
 
-- [PromiseWorkerType](../wiki/worker-interface.Type.PromiseWorkerType)
-- [Transferable](../wiki/worker-interface.Type.Transferable)
-- [WithTransferListFunction](../wiki/worker-interface.Type.WithTransferListFunction)
-- [WorkerInterface](../wiki/worker-interface.Type.WorkerInterface)
-- [WorkerInterfaceImplementation](../wiki/worker-interface.Type.WorkerInterfaceImplementation)
-- [WorkerRequest](../wiki/worker-interface.Type.WorkerRequest)
+- [PromiseWorkerType](../wiki/worker-interface.TypeAlias.PromiseWorkerType)
+- [Transferable](../wiki/worker-interface.TypeAlias.Transferable)
+- [WithTransferListFunction](../wiki/worker-interface.TypeAlias.WithTransferListFunction)
+- [WorkerInterface](../wiki/worker-interface.TypeAlias.WorkerInterface)
+- [WorkerInterfaceImplementation](../wiki/worker-interface.TypeAlias.WorkerInterfaceImplementation)
+- [WorkerRequest](../wiki/worker-interface.TypeAlias.WorkerRequest)
 
 ### Functions
 

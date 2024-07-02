@@ -6,10 +6,10 @@
 
 ### Compression
 
-- [CompressOptions](../wiki/encode.Type.CompressOptions)
-- [CompressParameters](../wiki/encode.Type.CompressParameters)
-- [CompressedImage](../wiki/encode.Type.CompressedImage)
-- [CompressionMimeType](../wiki/encode.Type.CompressionMimeType)
+- [CompressOptions](../wiki/encode.TypeAlias.CompressOptions)
+- [CompressParameters](../wiki/encode.TypeAlias.CompressParameters)
+- [CompressedImage](../wiki/encode.TypeAlias.CompressedImage)
+- [CompressionMimeType](../wiki/encode.TypeAlias.CompressionMimeType)
 - [compress](../wiki/encode.Function.compress)
 
 ### Encoding Functions
@@ -21,8 +21,8 @@
 
 ### Encoding Parameters
 
-- [EncodingParametersBase](../wiki/encode.Type.EncodingParametersBase)
-- [EncodingParametersWithCompression](../wiki/encode.Type.EncodingParametersWithCompression)
+- [EncodingParametersBase](../wiki/encode.TypeAlias.EncodingParametersBase)
+- [EncodingParametersWithCompression](../wiki/encode.TypeAlias.EncodingParametersWithCompression)
 
 ### Materials
 
@@ -31,27 +31,27 @@
 
 ### Other
 
-- [GainMapMetadata](../wiki/encode/Home#gainmapmetadata)
-- [QuadRendererTextureOptions](../wiki/encode/Home#quadrenderertextureoptions)
+- [GainMapMetadata](../wiki/encode#gainmapmetadata)
+- [QuadRendererTextureOptions](../wiki/encode#quadrenderertextureoptions)
 
 ### Specs
 
-- [GainmapEncodingParameters](../wiki/encode.Type.GainmapEncodingParameters)
+- [GainmapEncodingParameters](../wiki/encode.TypeAlias.GainmapEncodingParameters)
 
 ### Utility
 
-- [HDRRawImage](../wiki/encode.Type.HDRRawImage)
-- [HDRRawImageBuffer](../wiki/encode.Type.HDRRawImageBuffer)
+- [HDRRawImage](../wiki/encode.TypeAlias.HDRRawImage)
+- [HDRRawImageBuffer](../wiki/encode.TypeAlias.HDRRawImageBuffer)
 - [findTextureMinMax](../wiki/encode.Function.findTextureMinMax)
 
 ## Other
 
 ### GainMapMetadata
 
-Re-exports [GainMapMetadata](../wiki/core.Type.GainMapMetadata)
+Re-exports [GainMapMetadata](../wiki/core.TypeAlias.GainMapMetadata)
 
 ***
 
 ### QuadRendererTextureOptions
 
-Re-exports [QuadRendererTextureOptions](../wiki/core.Type.QuadRendererTextureOptions)
+Re-exports [QuadRendererTextureOptions](../wiki/core.TypeAlias.QuadRendererTextureOptions)

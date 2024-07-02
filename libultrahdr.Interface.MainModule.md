@@ -14,11 +14,11 @@
 
 • **\_1**: `number`
 
-• **\_2**: `string` \| `Uint8ClampedArray` \| `Int8Array` \| `ArrayBuffer` \| `Uint8Array`
+• **\_2**: `string` \| `Uint8ClampedArray` \| `Int8Array` \| `Uint8Array` \| `ArrayBuffer`
 
 • **\_3**: `number`
 
-• **\_4**: `string` \| `Uint8ClampedArray` \| `Int8Array` \| `ArrayBuffer` \| `Uint8Array`
+• **\_4**: `string` \| `Uint8ClampedArray` \| `Int8Array` \| `Uint8Array` \| `ArrayBuffer`
 
 • **\_5**: `number`
 
@@ -40,7 +40,7 @@
 
 `any`
 
-#### Source
+#### Defined in
 
 libultrahdr-wasm/build/libultrahdr.d.ts:29
 
@@ -48,19 +48,19 @@ libultrahdr-wasm/build/libultrahdr.d.ts:29
 
 ### extractJpegR()
 
-> **extractJpegR**(`_0`, `_1`): [`UltraHDRUnpacked`](../wiki/libultrahdr.Type.UltraHDRUnpacked)
+> **extractJpegR**(`_0`, `_1`): [`UltraHDRUnpacked`](../wiki/libultrahdr.TypeAlias.UltraHDRUnpacked)
 
 #### Parameters
 
-• **\_0**: `string` \| `Uint8ClampedArray` \| `Int8Array` \| `ArrayBuffer` \| `Uint8Array`
+• **\_0**: `string` \| `Uint8ClampedArray` \| `Int8Array` \| `Uint8Array` \| `ArrayBuffer`
 
 • **\_1**: `number`
 
 #### Returns
 
-[`UltraHDRUnpacked`](../wiki/libultrahdr.Type.UltraHDRUnpacked)
+[`UltraHDRUnpacked`](../wiki/libultrahdr.TypeAlias.UltraHDRUnpacked)
 
-#### Source
+#### Defined in
 
 libultrahdr-wasm/build/libultrahdr.d.ts:28
 
@@ -68,7 +68,7 @@ libultrahdr-wasm/build/libultrahdr.d.ts:28
 
 ### getExceptionMessage()
 
-> **getExceptionMessage**(`_0`): `string` \| `Uint8ClampedArray` \| `Int8Array` \| `ArrayBuffer` \| `Uint8Array`
+> **getExceptionMessage**(`_0`): `string` \| `Uint8ClampedArray` \| `Int8Array` \| `Uint8Array` \| `ArrayBuffer`
 
 #### Parameters
 
@@ -76,9 +76,9 @@ libultrahdr-wasm/build/libultrahdr.d.ts:28
 
 #### Returns
 
-`string` \| `Uint8ClampedArray` \| `Int8Array` \| `ArrayBuffer` \| `Uint8Array`
+`string` \| `Uint8ClampedArray` \| `Int8Array` \| `Uint8Array` \| `ArrayBuffer`
 
-#### Source
+#### Defined in
 
 libultrahdr-wasm/build/libultrahdr.d.ts:26
 
@@ -86,18 +86,18 @@ libultrahdr-wasm/build/libultrahdr.d.ts:26
 
 ### getJPEGRInfo()
 
-> **getJPEGRInfo**(`_0`, `_1`): [`JPEGRInfo`](../wiki/libultrahdr.Type.JPEGRInfo)
+> **getJPEGRInfo**(`_0`, `_1`): [`JPEGRInfo`](../wiki/libultrahdr.TypeAlias.JPEGRInfo)
 
 #### Parameters
 
-• **\_0**: `string` \| `Uint8ClampedArray` \| `Int8Array` \| `ArrayBuffer` \| `Uint8Array`
+• **\_0**: `string` \| `Uint8ClampedArray` \| `Int8Array` \| `Uint8Array` \| `ArrayBuffer`
 
 • **\_1**: `number`
 
 #### Returns
 
-[`JPEGRInfo`](../wiki/libultrahdr.Type.JPEGRInfo)
+[`JPEGRInfo`](../wiki/libultrahdr.TypeAlias.JPEGRInfo)
 
-#### Source
+#### Defined in
 
 libultrahdr-wasm/build/libultrahdr.d.ts:27

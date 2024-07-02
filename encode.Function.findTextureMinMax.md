@@ -8,7 +8,7 @@
 
 • **image**: `DataTexture` \| `EXR` \| `RGBE` \| `LogLuv`
 
-• **mode**: `"min"` \| `"max"`= `'max'`
+• **mode**: `"min"` \| `"max"` = `'max'`
 
 • **renderer?**: `WebGLRenderer`
 
@@ -16,6 +16,6 @@
 
 `number`[]
 
-## Source
+## Defined in
 
-[src/encode/find-texture-min-max.ts:77](https://github.com/MONOGRID/gainmap-js/blob/c82cc167d369b1fc7ec6cf4e30a7e110cf41ce6c/src/encode/find-texture-min-max.ts#L77)
+[src/encode/find-texture-min-max.ts:77](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/encode/find-texture-min-max.ts#L77)

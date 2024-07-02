@@ -15,9 +15,9 @@
 ### Other
 
 - [MainModule](../wiki/libultrahdr.Interface.MainModule)
-- [JPEGRInfo](../wiki/libultrahdr.Type.JPEGRInfo)
-- [UltraHDRMetadata](../wiki/libultrahdr.Type.UltraHDRMetadata)
-- [UltraHDRUnpacked](../wiki/libultrahdr.Type.UltraHDRUnpacked)
+- [JPEGRInfo](../wiki/libultrahdr.TypeAlias.JPEGRInfo)
+- [UltraHDRMetadata](../wiki/libultrahdr.TypeAlias.UltraHDRMetadata)
+- [UltraHDRUnpacked](../wiki/libultrahdr.TypeAlias.UltraHDRUnpacked)
 
 ### WASM
 

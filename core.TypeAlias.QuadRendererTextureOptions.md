@@ -1,6 +1,6 @@
 [@monogrid/gainmap-js](../wiki/modules) / [core](../wiki/core) / QuadRendererTextureOptions
 
-# Type alias: QuadRendererTextureOptions
+# Type Alias: QuadRendererTextureOptions
 
 > **QuadRendererTextureOptions**: `Omit`\<`RenderTargetOptions`, `"type"` \| `"format"` \| `"colorSpace"` \| `"encoding"` \| `"depthTexture"` \| `"stencilBuffer"` \| `"depthBuffer"` \| `"internalFormat"`\> & `object`
 
@@ -22,10 +22,8 @@
 
 #### Default Value
 
-```ts
-{@link UVMapping}
-```
+Mapping
 
-## Source
+## Defined in
 
-[src/core/types.ts:71](https://github.com/MONOGRID/gainmap-js/blob/c82cc167d369b1fc7ec6cf4e30a7e110cf41ce6c/src/core/types.ts#L71)
+[src/core/types.ts:71](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/core/types.ts#L71)

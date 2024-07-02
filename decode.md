@@ -6,7 +6,7 @@
 
 ### Decoding Functions
 
-- [DecodeParameters](../wiki/decode.Type.DecodeParameters)
+- [DecodeParameters](../wiki/decode.TypeAlias.DecodeParameters)
 - [decode](../wiki/decode.Function.decode)
 - [extractGainmapFromJPEG](../wiki/decode.Function.extractGainmapFromJPEG)
 
@@ -21,25 +21,25 @@
 
 ### Other
 
-- [GainMapMetadata](../wiki/decode/Home#gainmapmetadata)
-- [HDRJPGLoader](../wiki/decode/Home#hdrjpgloader)
-- [QuadRenderer](../wiki/decode/Home#quadrenderer)
-- [QuadRendererOptions](../wiki/decode/Home#quadrendereroptions)
-- [QuadRendererTextureOptions](../wiki/decode/Home#quadrenderertextureoptions)
-- [TextureDataTypeToBufferType](../wiki/decode/Home#texturedatatypetobuffertype)
+- [GainMapMetadata](../wiki/decode#gainmapmetadata)
+- [HDRJPGLoader](../wiki/decode#hdrjpgloader)
+- [QuadRenderer](../wiki/decode#quadrenderer)
+- [QuadRendererOptions](../wiki/decode#quadrendereroptions)
+- [QuadRendererTextureOptions](../wiki/decode#quadrenderertextureoptions)
+- [TextureDataTypeToBufferType](../wiki/decode#texturedatatypetobuffertype)
 - [MPFExtractor](../wiki/decode.Class.MPFExtractor)
-- [MPFExtractorOptions](../wiki/decode.Type.MPFExtractorOptions)
+- [MPFExtractorOptions](../wiki/decode.TypeAlias.MPFExtractorOptions)
 - [extractXMP](../wiki/decode.Function.extractXMP)
 
 ### Specs
 
-- [GainmapDecodingParameters](../wiki/decode.Type.GainmapDecodingParameters)
+- [GainmapDecodingParameters](../wiki/decode.TypeAlias.GainmapDecodingParameters)
 
 ## Other
 
 ### GainMapMetadata
 
-Re-exports [GainMapMetadata](../wiki/core.Type.GainMapMetadata)
+Re-exports [GainMapMetadata](../wiki/core.TypeAlias.GainMapMetadata)
 
 ***
 
@@ -57,16 +57,16 @@ Re-exports [QuadRenderer](../wiki/core.Class.QuadRenderer)
 
 ### QuadRendererOptions
 
-Re-exports [QuadRendererOptions](../wiki/core.Type.QuadRendererOptions)
+Re-exports [QuadRendererOptions](../wiki/core.TypeAlias.QuadRendererOptions)
 
 ***
 
 ### QuadRendererTextureOptions
 
-Re-exports [QuadRendererTextureOptions](../wiki/core.Type.QuadRendererTextureOptions)
+Re-exports [QuadRendererTextureOptions](../wiki/core.TypeAlias.QuadRendererTextureOptions)
 
 ***
 
 ### TextureDataTypeToBufferType
 
-Re-exports [TextureDataTypeToBufferType](../wiki/core.Type.TextureDataTypeToBufferType)
+Re-exports [TextureDataTypeToBufferType](../wiki/core.TypeAlias.TextureDataTypeToBufferType)

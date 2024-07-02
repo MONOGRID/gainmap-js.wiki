@@ -10,14 +10,14 @@
 
 ### Other
 
-- [QuadRendererOptions](../wiki/core.Type.QuadRendererOptions)
-- [QuadRendererTextureOptions](../wiki/core.Type.QuadRendererTextureOptions)
+- [QuadRendererOptions](../wiki/core.TypeAlias.QuadRendererOptions)
+- [QuadRendererTextureOptions](../wiki/core.TypeAlias.QuadRendererTextureOptions)
 
 ### Specs
 
-- [GainMapMetadata](../wiki/core.Type.GainMapMetadata)
+- [GainMapMetadata](../wiki/core.TypeAlias.GainMapMetadata)
 
 ### Utility
 
-- [TextureDataTypeToBufferType](../wiki/core.Type.TextureDataTypeToBufferType)
+- [TextureDataTypeToBufferType](../wiki/core.TypeAlias.TextureDataTypeToBufferType)
 - [getDataTexture](../wiki/core.Function.getDataTexture)

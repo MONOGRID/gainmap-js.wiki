@@ -1,6 +1,6 @@
 [@monogrid/gainmap-js](../wiki/modules) / [libultrahdr](../wiki/libultrahdr) / UltraHDRMetadata
 
-# Type alias: UltraHDRMetadata
+# Type Alias: UltraHDRMetadata
 
 > **UltraHDRMetadata**: `object`
 
@@ -38,6 +38,6 @@
 
 > **version**: `ArrayBuffer` \| `Uint8Array` \| `Uint8ClampedArray` \| `Int8Array` \| `string`
 
-## Source
+## Defined in
 
 libultrahdr-wasm/build/libultrahdr.d.ts:6

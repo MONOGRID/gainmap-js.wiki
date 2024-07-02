@@ -2,9 +2,7 @@
 
 # Function: getPromiseWorker()
 
-> **getPromiseWorker**(`worker`): [`PromiseWorkerType`](../wiki/worker-interface.Type.PromiseWorkerType)
-
-Wraps a Regular worker into a `PromiseWorker`
+> **getPromiseWorker**(`worker`): [`PromiseWorkerType`](../wiki/worker-interface.TypeAlias.PromiseWorkerType)
 
 ## Parameters
 
@@ -12,8 +10,8 @@ Wraps a Regular worker into a `PromiseWorker`
 
 ## Returns
 
-[`PromiseWorkerType`](../wiki/worker-interface.Type.PromiseWorkerType)
+[`PromiseWorkerType`](../wiki/worker-interface.TypeAlias.PromiseWorkerType)
 
-## Source
+## Defined in
 
-[src/worker-interface.ts:13](https://github.com/MONOGRID/gainmap-js/blob/c82cc167d369b1fc7ec6cf4e30a7e110cf41ce6c/src/worker-interface.ts#L13)
+[src/worker-interface.ts:13](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/worker-interface.ts#L13)

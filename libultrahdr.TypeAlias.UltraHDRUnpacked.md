@@ -1,6 +1,6 @@
 [@monogrid/gainmap-js](../wiki/modules) / [libultrahdr](../wiki/libultrahdr) / UltraHDRUnpacked
 
-# Type alias: UltraHDRUnpacked
+# Type Alias: UltraHDRUnpacked
 
 > **UltraHDRUnpacked**: `object`
 
@@ -26,6 +26,6 @@
 
 > **success**: `boolean`
 
-## Source
+## Defined in
 
 libultrahdr-wasm/build/libultrahdr.d.ts:17

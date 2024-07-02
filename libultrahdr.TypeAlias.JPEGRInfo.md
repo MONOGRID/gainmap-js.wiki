@@ -1,6 +1,6 @@
 [@monogrid/gainmap-js](../wiki/modules) / [libultrahdr](../wiki/libultrahdr) / JPEGRInfo
 
-# Type alias: JPEGRInfo
+# Type Alias: JPEGRInfo
 
 > **JPEGRInfo**: `object`
 
@@ -14,6 +14,6 @@
 
 > **width**: `number`
 
-## Source
+## Defined in
 
 libultrahdr-wasm/build/libultrahdr.d.ts:1
