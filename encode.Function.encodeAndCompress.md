@@ -178,4 +178,4 @@ if the browser does not support [createImageBitmap](https://caniuse.com/createim
 
 ## Defined in
 
-[src/encode/encode-and-compress.ts:50](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/encode/encode-and-compress.ts#L50)
+[src/encode/encode-and-compress.ts:50](https://github.com/MONOGRID/gainmap-js/blob/ec183d8716573123923f246d3f13d400c4e17667/src/encode/encode-and-compress.ts#L50)

@@ -10,4 +10,4 @@
 
 ## Defined in
 
-[src/libultrahdr/library.ts:14](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/libultrahdr/library.ts#L14)
+[src/libultrahdr/library.ts:14](https://github.com/MONOGRID/gainmap-js/blob/ec183d8716573123923f246d3f13d400c4e17667/src/libultrahdr/library.ts#L14)

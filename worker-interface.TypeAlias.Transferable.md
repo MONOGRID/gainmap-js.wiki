@@ -8,4 +8,4 @@ Transferable
 
 ## Defined in
 
-[src/worker-types.ts:16](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/worker-types.ts#L16)
+[src/worker-types.ts:16](https://github.com/MONOGRID/gainmap-js/blob/ec183d8716573123923f246d3f13d400c4e17667/src/worker-types.ts#L16)

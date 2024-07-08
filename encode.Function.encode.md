@@ -36,4 +36,4 @@ Encoding Parameters
 
 ## Defined in
 
-[src/encode/encode.ts:60](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/encode/encode.ts#L60)
+[src/encode/encode.ts:60](https://github.com/MONOGRID/gainmap-js/blob/ec183d8716573123923f246d3f13d400c4e17667/src/encode/encode.ts#L60)

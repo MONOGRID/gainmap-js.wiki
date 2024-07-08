@@ -56,4 +56,4 @@ Width of the render target
 
 ## Defined in
 
-[src/core/QuadRenderer.ts:48](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/core/QuadRenderer.ts#L48)
+[src/core/QuadRenderer.ts:48](https://github.com/MONOGRID/gainmap-js/blob/ec183d8716573123923f246d3f13d400c4e17667/src/core/QuadRenderer.ts#L48)

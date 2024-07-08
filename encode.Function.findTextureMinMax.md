@@ -18,4 +18,4 @@
 
 ## Defined in
 
-[src/encode/find-texture-min-max.ts:77](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/encode/find-texture-min-max.ts#L77)
+[src/encode/find-texture-min-max.ts:77](https://github.com/MONOGRID/gainmap-js/blob/ec183d8716573123923f246d3f13d400c4e17667/src/encode/find-texture-min-max.ts#L77)

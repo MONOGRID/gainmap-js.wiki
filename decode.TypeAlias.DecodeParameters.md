@@ -32,4 +32,4 @@ An Texture containing the SDR Rendition
 
 ## Defined in
 
-[src/decode/types.ts:27](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/decode/types.ts#L27)
+[src/decode/types.ts:27](https://github.com/MONOGRID/gainmap-js/blob/ec183d8716573123923f246d3f13d400c4e17667/src/decode/types.ts#L27)

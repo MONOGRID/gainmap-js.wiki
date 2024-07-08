@@ -30,4 +30,4 @@ an sdr `Uint8Array` compressed in JPEG, a gainMap `Uint8Array` compressed in JPE
 
 ## Defined in
 
-[src/decode/extract.ts:25](https://github.com/MONOGRID/gainmap-js/blob/c0b6363a5df04ab8aee0475c51153bddf67482ba/src/decode/extract.ts#L25)
+[src/decode/extract.ts:25](https://github.com/MONOGRID/gainmap-js/blob/ec183d8716573123923f246d3f13d400c4e17667/src/decode/extract.ts#L25)
