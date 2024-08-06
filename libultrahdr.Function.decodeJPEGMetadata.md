@@ -4,6 +4,8 @@
 
 > **decodeJPEGMetadata**(`file`): `Promise`\<`object`\>
 
+Decodes a JPEG file with an embedded Gainmap and XMP Metadata (aka JPEG-R)
+
 ## Parameters
 
 • **file**: `Uint8Array`
@@ -42,6 +44,24 @@ Parsed metadata
 
 > **success**: `boolean`
 
+## Deprecated
+
+## Example
+
+```ts
+import { decodeJPEGMetadata } from '@monogrid/gainmap-js/libultrahdr'
+
+// fetch a JPEG image containing a gainmap as ArrayBuffer
+const gainmap = new Uint8Array(await (await fetch('gainmap.jpeg')).arrayBuffer())
+
+// extract data from the JPEG
+const { gainMap, sdr, parsedMetadata } = await decodeJPEGMetadata(gainmap)
+```
+
+## Throws
+
+if the provided file cannot be parsed or does not contain a valid Gainmap
+
 ## Defined in
 
-[src/libultrahdr/decode-jpeg-metadata.ts:54](https://github.com/MONOGRID/gainmap-js/blob/0dab13e3d39b4f2d3232fa1871d8a5f6cfca8655/src/libultrahdr/decode-jpeg-metadata.ts#L54)
+[src/libultrahdr/decode-jpeg-metadata.ts:54](https://github.com/MONOGRID/gainmap-js/blob/f0845df80967eaab128a2fd9b7c0dd103f6797ff/src/libultrahdr/decode-jpeg-metadata.ts#L54)

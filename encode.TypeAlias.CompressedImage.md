@@ -26,4 +26,4 @@ Data structure representing a compressed image with a mimeType
 
 ## Defined in
 
-[src/encode/types.ts:150](https://github.com/MONOGRID/gainmap-js/blob/0dab13e3d39b4f2d3232fa1871d8a5f6cfca8655/src/encode/types.ts#L150)
+[src/encode/types.ts:150](https://github.com/MONOGRID/gainmap-js/blob/f0845df80967eaab128a2fd9b7c0dd103f6797ff/src/encode/types.ts#L150)

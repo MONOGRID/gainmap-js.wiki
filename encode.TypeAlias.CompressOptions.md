@@ -28,4 +28,4 @@ Encoding quality [0-1]
 
 ## Defined in
 
-[src/encode/types.ts:129](https://github.com/MONOGRID/gainmap-js/blob/0dab13e3d39b4f2d3232fa1871d8a5f6cfca8655/src/encode/types.ts#L129)
+[src/encode/types.ts:129](https://github.com/MONOGRID/gainmap-js/blob/f0845df80967eaab128a2fd9b7c0dd103f6797ff/src/encode/types.ts#L129)

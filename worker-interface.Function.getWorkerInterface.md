@@ -4,6 +4,8 @@
 
 > **getWorkerInterface**(`worker`): [`WorkerInterfaceImplementation`](../wiki/worker-interface.TypeAlias.WorkerInterfaceImplementation)
 
+Returns an interface where methods of the worker can be called by the host site
+
 ## Parameters
 
 • **worker**: [`PromiseWorkerType`](../wiki/worker-interface.TypeAlias.PromiseWorkerType)
@@ -12,6 +14,19 @@
 
 [`WorkerInterfaceImplementation`](../wiki/worker-interface.TypeAlias.WorkerInterfaceImplementation)
 
+## Example
+
+```ts
+// this assumes a vite-like bundler understands the `?worker` import
+import GainMapWorker from '@monogrid/gainmap-js/worker?worker'
+import { getPromiseWorker, getWorkerInterface } from '@monogrid/gainmap-js/worker-interface'
+
+// turn our Worker into a PromiseWorker
+const promiseWorker = getPromiseWorker(new GainMapWorker())
+// get the interface
+const workerInterface = getWorkerInterface(promiseWorker)
+```
+
 ## Defined in
 
-[src/worker-interface.ts:33](https://github.com/MONOGRID/gainmap-js/blob/0dab13e3d39b4f2d3232fa1871d8a5f6cfca8655/src/worker-interface.ts#L33)
+[src/worker-interface.ts:33](https://github.com/MONOGRID/gainmap-js/blob/f0845df80967eaab128a2fd9b7c0dd103f6797ff/src/worker-interface.ts#L33)
