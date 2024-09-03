@@ -14,4 +14,4 @@
 
 ## Defined in
 
-[src/encode/get-gainmap.ts:17](https://github.com/MONOGRID/gainmap-js/blob/f0845df80967eaab128a2fd9b7c0dd103f6797ff/src/encode/get-gainmap.ts#L17)
+[src/encode/get-gainmap.ts:17](https://github.com/MONOGRID/gainmap-js/blob/466917b6b04cdb679f3f7049001334a7d8946a4a/src/encode/get-gainmap.ts#L17)

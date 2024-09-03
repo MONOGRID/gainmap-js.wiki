@@ -8,4 +8,4 @@ This library can provide gainmap compressed in these mimeTypes
 
 ## Defined in
 
-[src/encode/types.ts:101](https://github.com/MONOGRID/gainmap-js/blob/f0845df80967eaab128a2fd9b7c0dd103f6797ff/src/encode/types.ts#L101)
+[src/encode/types.ts:100](https://github.com/MONOGRID/gainmap-js/blob/466917b6b04cdb679f3f7049001334a7d8946a4a/src/encode/types.ts#L100)

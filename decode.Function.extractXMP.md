@@ -14,4 +14,4 @@
 
 ## Defined in
 
-[src/decode/utils/extractXMP.ts:31](https://github.com/MONOGRID/gainmap-js/blob/f0845df80967eaab128a2fd9b7c0dd103f6797ff/src/decode/utils/extractXMP.ts#L31)
+[src/decode/utils/extractXMP.ts:31](https://github.com/MONOGRID/gainmap-js/blob/466917b6b04cdb679f3f7049001334a7d8946a4a/src/decode/utils/extractXMP.ts#L31)

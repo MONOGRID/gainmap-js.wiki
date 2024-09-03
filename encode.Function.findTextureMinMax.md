@@ -6,7 +6,7 @@
 
 ## Parameters
 
-• **image**: `DataTexture` \| `EXR` \| `RGBE` \| `LogLuv`
+• **image**: `DataTexture` \| `EXR` \| `RGBE`
 
 • **mode**: `"min"` \| `"max"` = `'max'`
 
@@ -18,4 +18,4 @@
 
 ## Defined in
 
-[src/encode/find-texture-min-max.ts:77](https://github.com/MONOGRID/gainmap-js/blob/f0845df80967eaab128a2fd9b7c0dd103f6797ff/src/encode/find-texture-min-max.ts#L77)
+[src/encode/find-texture-min-max.ts:76](https://github.com/MONOGRID/gainmap-js/blob/466917b6b04cdb679f3f7049001334a7d8946a4a/src/encode/find-texture-min-max.ts#L76)

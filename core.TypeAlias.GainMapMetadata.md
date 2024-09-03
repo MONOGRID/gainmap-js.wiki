@@ -99,4 +99,4 @@ This is the offset to apply to the SDR pixel values during gain map generation a
 
 ## Defined in
 
-[src/core/types.ts:10](https://github.com/MONOGRID/gainmap-js/blob/f0845df80967eaab128a2fd9b7c0dd103f6797ff/src/core/types.ts#L10)
+[src/core/types.ts:10](https://github.com/MONOGRID/gainmap-js/blob/466917b6b04cdb679f3f7049001334a7d8946a4a/src/core/types.ts#L10)

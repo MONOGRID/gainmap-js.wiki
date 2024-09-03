@@ -54,4 +54,4 @@ const { sdr, gainMap, metadata } = extractGainmapFromJPEG(jpegFile)
 
 ## Defined in
 
-[src/decode/extract.ts:25](https://github.com/MONOGRID/gainmap-js/blob/f0845df80967eaab128a2fd9b7c0dd103f6797ff/src/decode/extract.ts#L25)
+[src/decode/extract.ts:25](https://github.com/MONOGRID/gainmap-js/blob/466917b6b04cdb679f3f7049001334a7d8946a4a/src/decode/extract.ts#L25)

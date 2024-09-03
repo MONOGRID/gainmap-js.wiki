@@ -28,4 +28,4 @@ if the function fails to create a canvas context
 
 ## Defined in
 
-[src/encode/compress.ts:40](https://github.com/MONOGRID/gainmap-js/blob/f0845df80967eaab128a2fd9b7c0dd103f6797ff/src/encode/compress.ts#L40)
+[src/encode/compress.ts:40](https://github.com/MONOGRID/gainmap-js/blob/466917b6b04cdb679f3f7049001334a7d8946a4a/src/encode/compress.ts#L40)

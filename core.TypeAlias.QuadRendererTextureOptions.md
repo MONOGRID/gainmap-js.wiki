@@ -26,4 +26,4 @@ Mapping
 
 ## Defined in
 
-[src/core/types.ts:71](https://github.com/MONOGRID/gainmap-js/blob/f0845df80967eaab128a2fd9b7c0dd103f6797ff/src/core/types.ts#L71)
+[src/core/types.ts:71](https://github.com/MONOGRID/gainmap-js/blob/466917b6b04cdb679f3f7049001334a7d8946a4a/src/core/types.ts#L71)

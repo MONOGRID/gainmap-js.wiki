@@ -64,4 +64,4 @@ if the provided file cannot be parsed or does not contain a valid Gainmap
 
 ## Defined in
 
-[src/libultrahdr/decode-jpeg-metadata.ts:54](https://github.com/MONOGRID/gainmap-js/blob/f0845df80967eaab128a2fd9b7c0dd103f6797ff/src/libultrahdr/decode-jpeg-metadata.ts#L54)
+[src/libultrahdr/decode-jpeg-metadata.ts:54](https://github.com/MONOGRID/gainmap-js/blob/466917b6b04cdb679f3f7049001334a7d8946a4a/src/libultrahdr/decode-jpeg-metadata.ts#L54)

@@ -10,7 +10,7 @@ Parameters used to Encode a GainMap
 
 ### image
 
-> **image**: `EXR` \| `RGBE` \| `LogLuv` \| `DataTexture`
+> **image**: `EXR` \| `RGBE` \| `DataTexture`
 
 Input image for encoding, must be an HDR image
 
@@ -42,4 +42,4 @@ Optional tone mapping to apply to the SDR Rendition
 
 ## Defined in
 
-[src/encode/types.ts:73](https://github.com/MONOGRID/gainmap-js/blob/f0845df80967eaab128a2fd9b7c0dd103f6797ff/src/encode/types.ts#L73)
+[src/encode/types.ts:72](https://github.com/MONOGRID/gainmap-js/blob/466917b6b04cdb679f3f7049001334a7d8946a4a/src/encode/types.ts#L72)

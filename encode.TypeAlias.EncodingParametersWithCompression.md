@@ -16,4 +16,4 @@ Encodes the Gainmap using a Web Worker
 
 ## Defined in
 
-[src/encode/types.ts:182](https://github.com/MONOGRID/gainmap-js/blob/f0845df80967eaab128a2fd9b7c0dd103f6797ff/src/encode/types.ts#L182)
+[src/encode/types.ts:181](https://github.com/MONOGRID/gainmap-js/blob/466917b6b04cdb679f3f7049001334a7d8946a4a/src/encode/types.ts#L181)
