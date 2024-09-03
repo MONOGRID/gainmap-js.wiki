@@ -22,4 +22,4 @@ Raw HDR image data
 
 ## Defined in
 
-[src/encode/types.ts:116](https://github.com/MONOGRID/gainmap-js/blob/466917b6b04cdb679f3f7049001334a7d8946a4a/src/encode/types.ts#L116)
+[src/encode/types.ts:116](https://github.com/MONOGRID/gainmap-js/blob/ac7fbf99e59ac037474fa3419eee8e70caaf5b37/src/encode/types.ts#L116)
