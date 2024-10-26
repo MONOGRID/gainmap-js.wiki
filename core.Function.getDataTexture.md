@@ -16,4 +16,4 @@ Utility function to obtain a `DataTexture` from various input formats
 
 ## Defined in
 
-[src/core/get-data-texture.ts:13](https://github.com/MONOGRID/gainmap-js/blob/ac7fbf99e59ac037474fa3419eee8e70caaf5b37/src/core/get-data-texture.ts#L13)
+[src/core/get-data-texture.ts:13](https://github.com/MONOGRID/gainmap-js/blob/236702281a6a175178dc1d79915c7c55a9592606/src/core/get-data-texture.ts#L13)
