@@ -69,4 +69,4 @@ if the WebGLRenderer fails to render the gain map
 
 ## Defined in
 
-[src/decode/decode.ts:66](https://github.com/MONOGRID/gainmap-js/blob/c73fd7a5070af36b0303395c81b8566d620620ee/src/decode/decode.ts#L66)
+[src/decode/decode.ts:66](https://github.com/MONOGRID/gainmap-js/blob/76048719b1a101d7b84a418e94b323eeeca46e53/src/decode/decode.ts#L66)

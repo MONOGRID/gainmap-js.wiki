@@ -34,4 +34,4 @@ if the WebGLRenderer fails to render the SDR image
 
 ## Defined in
 
-[src/encode/get-sdr-rendition.ts:25](https://github.com/MONOGRID/gainmap-js/blob/c73fd7a5070af36b0303395c81b8566d620620ee/src/encode/get-sdr-rendition.ts#L25)
+[src/encode/get-sdr-rendition.ts:25](https://github.com/MONOGRID/gainmap-js/blob/76048719b1a101d7b84a418e94b323eeeca46e53/src/encode/get-sdr-rendition.ts#L25)
