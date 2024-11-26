@@ -6,4 +6,4 @@
 
 ## Defined in
 
-[src/worker-types.ts:18](https://github.com/MONOGRID/gainmap-js/blob/236702281a6a175178dc1d79915c7c55a9592606/src/worker-types.ts#L18)
+[src/worker-types.ts:18](https://github.com/MONOGRID/gainmap-js/blob/4d550f2814951cf66557e7a57ef3ffeca4aa13d0/src/worker-types.ts#L18)

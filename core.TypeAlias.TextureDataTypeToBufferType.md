@@ -12,4 +12,4 @@ Utility Type that translates `three` texture types to their TypedArray counterpa
 
 ## Defined in
 
-[src/core/QuadRenderer.ts:38](https://github.com/MONOGRID/gainmap-js/blob/236702281a6a175178dc1d79915c7c55a9592606/src/core/QuadRenderer.ts#L38)
+[src/core/QuadRenderer.ts:38](https://github.com/MONOGRID/gainmap-js/blob/4d550f2814951cf66557e7a57ef3ffeca4aa13d0/src/core/QuadRenderer.ts#L38)
