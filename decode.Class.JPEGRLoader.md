@@ -74,7 +74,7 @@ result.dispose()
 
 #### Defined in
 
-[src/decode/loaders/LoaderBase.ts:34](https://github.com/MONOGRID/gainmap-js/blob/4d550f2814951cf66557e7a57ef3ffeca4aa13d0/src/decode/loaders/LoaderBase.ts#L34)
+[src/decode/loaders/LoaderBase.ts:34](https://github.com/MONOGRID/gainmap-js/blob/c73fd7a5070af36b0303395c81b8566d620620ee/src/decode/loaders/LoaderBase.ts#L34)
 
 ## Methods
 
@@ -113,7 +113,7 @@ Error callback
 
 #### Defined in
 
-[src/decode/loaders/HDRJPGLoader.ts:73](https://github.com/MONOGRID/gainmap-js/blob/4d550f2814951cf66557e7a57ef3ffeca4aa13d0/src/decode/loaders/HDRJPGLoader.ts#L73)
+[src/decode/loaders/HDRJPGLoader.ts:73](https://github.com/MONOGRID/gainmap-js/blob/c73fd7a5070af36b0303395c81b8566d620620ee/src/decode/loaders/HDRJPGLoader.ts#L73)
 
 ***
 
@@ -137,7 +137,7 @@ Specify the renderTarget options to use when rendering the gain map
 
 #### Defined in
 
-[src/decode/loaders/LoaderBase.ts:57](https://github.com/MONOGRID/gainmap-js/blob/4d550f2814951cf66557e7a57ef3ffeca4aa13d0/src/decode/loaders/LoaderBase.ts#L57)
+[src/decode/loaders/LoaderBase.ts:57](https://github.com/MONOGRID/gainmap-js/blob/c73fd7a5070af36b0303395c81b8566d620620ee/src/decode/loaders/LoaderBase.ts#L57)
 
 ***
 
@@ -161,4 +161,4 @@ Specify the renderer to use when rendering the gain map
 
 #### Defined in
 
-[src/decode/loaders/LoaderBase.ts:46](https://github.com/MONOGRID/gainmap-js/blob/4d550f2814951cf66557e7a57ef3ffeca4aa13d0/src/decode/loaders/LoaderBase.ts#L46)
+[src/decode/loaders/LoaderBase.ts:46](https://github.com/MONOGRID/gainmap-js/blob/c73fd7a5070af36b0303395c81b8566d620620ee/src/decode/loaders/LoaderBase.ts#L46)

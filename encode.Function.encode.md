@@ -86,4 +86,4 @@ encodingResult.gainMap.dispose()
 
 ## Defined in
 
-[src/encode/encode.ts:60](https://github.com/MONOGRID/gainmap-js/blob/4d550f2814951cf66557e7a57ef3ffeca4aa13d0/src/encode/encode.ts#L60)
+[src/encode/encode.ts:60](https://github.com/MONOGRID/gainmap-js/blob/c73fd7a5070af36b0303395c81b8566d620620ee/src/encode/encode.ts#L60)
