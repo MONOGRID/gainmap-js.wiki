@@ -34,8 +34,6 @@ The decoded data
 
 > **parsedMetadata**: [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata)
 
-Parsed metadata
-
 ### ~~sdr~~
 
 > **sdr**: `any`
@@ -64,4 +62,4 @@ if the provided file cannot be parsed or does not contain a valid Gainmap
 
 ## Defined in
 
-[src/libultrahdr/decode-jpeg-metadata.ts:54](https://github.com/MONOGRID/gainmap-js/blob/76048719b1a101d7b84a418e94b323eeeca46e53/src/libultrahdr/decode-jpeg-metadata.ts#L54)
+[src/libultrahdr/decode-jpeg-metadata.ts:24](https://github.com/MONOGRID/gainmap-js/blob/93bf1c26b8332025ac57043c210d95e37c4dd83e/src/libultrahdr/decode-jpeg-metadata.ts#L24)

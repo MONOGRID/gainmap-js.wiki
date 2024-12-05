@@ -28,7 +28,7 @@ Kudos to: Phil Harvey (exiftool), Jaume Sanchez (android-lens-blur-depth-extract
 
 #### Defined in
 
-[src/decode/utils/MPFExtractor.ts:31](https://github.com/MONOGRID/gainmap-js/blob/76048719b1a101d7b84a418e94b323eeeca46e53/src/decode/utils/MPFExtractor.ts#L31)
+[src/decode/utils/MPFExtractor.ts:31](https://github.com/MONOGRID/gainmap-js/blob/93bf1c26b8332025ac57043c210d95e37c4dd83e/src/decode/utils/MPFExtractor.ts#L31)
 
 ## Properties
 
@@ -38,7 +38,7 @@ Kudos to: Phil Harvey (exiftool), Jaume Sanchez (android-lens-blur-depth-extract
 
 #### Defined in
 
-[src/decode/utils/MPFExtractor.ts:29](https://github.com/MONOGRID/gainmap-js/blob/76048719b1a101d7b84a418e94b323eeeca46e53/src/decode/utils/MPFExtractor.ts#L29)
+[src/decode/utils/MPFExtractor.ts:29](https://github.com/MONOGRID/gainmap-js/blob/93bf1c26b8332025ac57043c210d95e37c4dd83e/src/decode/utils/MPFExtractor.ts#L29)
 
 ## Methods
 
@@ -56,4 +56,4 @@ Kudos to: Phil Harvey (exiftool), Jaume Sanchez (android-lens-blur-depth-extract
 
 #### Defined in
 
-[src/decode/utils/MPFExtractor.ts:39](https://github.com/MONOGRID/gainmap-js/blob/76048719b1a101d7b84a418e94b323eeeca46e53/src/decode/utils/MPFExtractor.ts#L39)
+[src/decode/utils/MPFExtractor.ts:39](https://github.com/MONOGRID/gainmap-js/blob/93bf1c26b8332025ac57043c210d95e37c4dd83e/src/decode/utils/MPFExtractor.ts#L39)

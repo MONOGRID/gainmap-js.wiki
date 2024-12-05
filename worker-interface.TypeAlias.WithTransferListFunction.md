@@ -20,4 +20,4 @@
 
 ## Defined in
 
-[src/worker-types.ts:24](https://github.com/MONOGRID/gainmap-js/blob/76048719b1a101d7b84a418e94b323eeeca46e53/src/worker-types.ts#L24)
+[src/worker-types.ts:24](https://github.com/MONOGRID/gainmap-js/blob/93bf1c26b8332025ac57043c210d95e37c4dd83e/src/worker-types.ts#L24)
