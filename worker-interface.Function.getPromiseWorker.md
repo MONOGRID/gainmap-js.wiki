@@ -16,4 +16,4 @@ Wraps a Regular worker into a `PromiseWorker`
 
 ## Defined in
 
-[src/worker-interface.ts:13](https://github.com/MONOGRID/gainmap-js/blob/b6a607d1be3e7e86524e059c9eb61c8ee2a9e6f7/src/worker-interface.ts#L13)
+[src/worker-interface.ts:13](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/worker-interface.ts#L13)

@@ -12,4 +12,4 @@ Instances the WASM module and returns it, only one module will be created upon m
 
 ## Defined in
 
-[src/libultrahdr/library.ts:14](https://github.com/MONOGRID/gainmap-js/blob/b6a607d1be3e7e86524e059c9eb61c8ee2a9e6f7/src/libultrahdr/library.ts#L14)
+[src/libultrahdr/library.ts:14](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/libultrahdr/library.ts#L14)

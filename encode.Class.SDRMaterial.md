@@ -32,7 +32,7 @@ A Material used to adjust the SDR representation of an HDR image
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:139](https://github.com/MONOGRID/gainmap-js/blob/b6a607d1be3e7e86524e059c9eb61c8ee2a9e6f7/src/encode/materials/SDRMaterial.ts#L139)
+[src/encode/materials/SDRMaterial.ts:139](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/encode/materials/SDRMaterial.ts#L139)
 
 ## Accessors
 
@@ -52,7 +52,7 @@ A Material used to adjust the SDR representation of an HDR image
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:193](https://github.com/MONOGRID/gainmap-js/blob/b6a607d1be3e7e86524e059c9eb61c8ee2a9e6f7/src/encode/materials/SDRMaterial.ts#L193)
+[src/encode/materials/SDRMaterial.ts:193](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/encode/materials/SDRMaterial.ts#L193)
 
 ***
 
@@ -72,7 +72,7 @@ A Material used to adjust the SDR representation of an HDR image
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:199](https://github.com/MONOGRID/gainmap-js/blob/b6a607d1be3e7e86524e059c9eb61c8ee2a9e6f7/src/encode/materials/SDRMaterial.ts#L199)
+[src/encode/materials/SDRMaterial.ts:199](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/encode/materials/SDRMaterial.ts#L199)
 
 ***
 
@@ -92,7 +92,7 @@ A Material used to adjust the SDR representation of an HDR image
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:211](https://github.com/MONOGRID/gainmap-js/blob/b6a607d1be3e7e86524e059c9eb61c8ee2a9e6f7/src/encode/materials/SDRMaterial.ts#L211)
+[src/encode/materials/SDRMaterial.ts:211](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/encode/materials/SDRMaterial.ts#L211)
 
 ***
 
@@ -112,7 +112,7 @@ A Material used to adjust the SDR representation of an HDR image
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:217](https://github.com/MONOGRID/gainmap-js/blob/b6a607d1be3e7e86524e059c9eb61c8ee2a9e6f7/src/encode/materials/SDRMaterial.ts#L217)
+[src/encode/materials/SDRMaterial.ts:217](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/encode/materials/SDRMaterial.ts#L217)
 
 ***
 
@@ -132,7 +132,7 @@ A Material used to adjust the SDR representation of an HDR image
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:205](https://github.com/MONOGRID/gainmap-js/blob/b6a607d1be3e7e86524e059c9eb61c8ee2a9e6f7/src/encode/materials/SDRMaterial.ts#L205)
+[src/encode/materials/SDRMaterial.ts:205](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/encode/materials/SDRMaterial.ts#L205)
 
 ***
 
@@ -152,4 +152,4 @@ A Material used to adjust the SDR representation of an HDR image
 
 #### Defined in
 
-[src/encode/materials/SDRMaterial.ts:162](https://github.com/MONOGRID/gainmap-js/blob/b6a607d1be3e7e86524e059c9eb61c8ee2a9e6f7/src/encode/materials/SDRMaterial.ts#L162)
+[src/encode/materials/SDRMaterial.ts:162](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/encode/materials/SDRMaterial.ts#L162)

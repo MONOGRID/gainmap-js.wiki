@@ -95,4 +95,4 @@ If `encodingResult.gainMap.mimeType !== 'image/jpeg'`
 
 ## Defined in
 
-[src/libultrahdr/encode-jpeg-metadata.ts:83](https://github.com/MONOGRID/gainmap-js/blob/b6a607d1be3e7e86524e059c9eb61c8ee2a9e6f7/src/libultrahdr/encode-jpeg-metadata.ts#L83)
+[src/libultrahdr/encode-jpeg-metadata.ts:83](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/libultrahdr/encode-jpeg-metadata.ts#L83)
