@@ -2,22 +2,20 @@
 
 # core
 
-## Index
-
-### Core
+## Core
 
 - [QuadRenderer](../wiki/core.Class.QuadRenderer)
 
-### Other
+## Other
 
 - [QuadRendererOptions](../wiki/core.TypeAlias.QuadRendererOptions)
 - [QuadRendererTextureOptions](../wiki/core.TypeAlias.QuadRendererTextureOptions)
 
-### Specs
+## Specs
 
 - [GainMapMetadata](../wiki/core.TypeAlias.GainMapMetadata)
 
-### Utility
+## Utility
 
 - [TextureDataTypeToBufferType](../wiki/core.TypeAlias.TextureDataTypeToBufferType)
 - [getDataTexture](../wiki/core.Function.getDataTexture)

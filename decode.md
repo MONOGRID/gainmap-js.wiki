@@ -2,38 +2,20 @@
 
 # decode
 
-## Index
-
-### Decoding Functions
+## Decoding Functions
 
 - [DecodeParameters](../wiki/decode.TypeAlias.DecodeParameters)
 - [decode](../wiki/decode.Function.decode)
 - [extractGainmapFromJPEG](../wiki/decode.Function.extractGainmapFromJPEG)
 
-### Loaders
+## Loaders
 
 - [GainMapLoader](../wiki/decode.Class.GainMapLoader)
-- [JPEGRLoader](../wiki/decode.Class.JPEGRLoader)
+- [HDRJPGLoader](../wiki/decode.Class.HDRJPGLoader)
 
-### Materials
+## Materials
 
 - [GainMapDecoderMaterial](../wiki/decode.Class.GainMapDecoderMaterial)
-
-### Other
-
-- [GainMapMetadata](../wiki/decode#gainmapmetadata)
-- [HDRJPGLoader](../wiki/decode#hdrjpgloader)
-- [QuadRenderer](../wiki/decode#quadrenderer)
-- [QuadRendererOptions](../wiki/decode#quadrendereroptions)
-- [QuadRendererTextureOptions](../wiki/decode#quadrenderertextureoptions)
-- [TextureDataTypeToBufferType](../wiki/decode#texturedatatypetobuffertype)
-- [MPFExtractor](../wiki/decode.Class.MPFExtractor)
-- [MPFExtractorOptions](../wiki/decode.TypeAlias.MPFExtractorOptions)
-- [extractXMP](../wiki/decode.Function.extractXMP)
-
-### Specs
-
-- [GainmapDecodingParameters](../wiki/decode.TypeAlias.GainmapDecodingParameters)
 
 ## Other
 
@@ -43,9 +25,9 @@ Re-exports [GainMapMetadata](../wiki/core.TypeAlias.GainMapMetadata)
 
 ***
 
-### HDRJPGLoader
+### JPEGRLoader
 
-Renames and re-exports [JPEGRLoader](../wiki/decode.Class.JPEGRLoader)
+Renames and re-exports [HDRJPGLoader](../wiki/decode.Class.HDRJPGLoader)
 
 ***
 
@@ -70,3 +52,7 @@ Re-exports [QuadRendererTextureOptions](../wiki/core.TypeAlias.QuadRendererTextu
 ### TextureDataTypeToBufferType
 
 Re-exports [TextureDataTypeToBufferType](../wiki/core.TypeAlias.TextureDataTypeToBufferType)
+
+## Specs
+
+- [GainmapDecodingParameters](../wiki/decode.TypeAlias.GainmapDecodingParameters)

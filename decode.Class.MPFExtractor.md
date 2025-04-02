@@ -2,6 +2,8 @@
 
 # Class: MPFExtractor
 
+Defined in: [src/decode/utils/MPFExtractor.ts:28](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/decode/utils/MPFExtractor.ts#L28)
+
 MPF Extractor (Multi Picture Format Extractor)
 By Henrik S Nilsson 2019
 
@@ -14,21 +16,21 @@ Kudos to: Phil Harvey (exiftool), Jaume Sanchez (android-lens-blur-depth-extract
 
 ## Constructors
 
-### new MPFExtractor()
+### Constructor
 
-> **new MPFExtractor**(`options`?): [`MPFExtractor`](../wiki/decode.Class.MPFExtractor)
+> **new MPFExtractor**(`options`?): `MPFExtractor`
+
+Defined in: [src/decode/utils/MPFExtractor.ts:31](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/decode/utils/MPFExtractor.ts#L31)
 
 #### Parameters
 
-• **options?**: `Partial`\<[`MPFExtractorOptions`](../wiki/decode.TypeAlias.MPFExtractorOptions)\>
+##### options?
+
+`Partial`\<[`MPFExtractorOptions`](../wiki/decode.TypeAlias.MPFExtractorOptions)\>
 
 #### Returns
 
-[`MPFExtractor`](../wiki/decode.Class.MPFExtractor)
-
-#### Defined in
-
-[src/decode/utils/MPFExtractor.ts:31](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/decode/utils/MPFExtractor.ts#L31)
+`MPFExtractor`
 
 ## Properties
 
@@ -36,9 +38,7 @@ Kudos to: Phil Harvey (exiftool), Jaume Sanchez (android-lens-blur-depth-extract
 
 > **options**: [`MPFExtractorOptions`](../wiki/decode.TypeAlias.MPFExtractorOptions)
 
-#### Defined in
-
-[src/decode/utils/MPFExtractor.ts:29](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/decode/utils/MPFExtractor.ts#L29)
+Defined in: [src/decode/utils/MPFExtractor.ts:29](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/decode/utils/MPFExtractor.ts#L29)
 
 ## Methods
 
@@ -46,14 +46,14 @@ Kudos to: Phil Harvey (exiftool), Jaume Sanchez (android-lens-blur-depth-extract
 
 > **extract**(`imageArrayBuffer`): `Promise`\<`Blob`[]\>
 
+Defined in: [src/decode/utils/MPFExtractor.ts:39](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/decode/utils/MPFExtractor.ts#L39)
+
 #### Parameters
 
-• **imageArrayBuffer**: `Uint8Array`
+##### imageArrayBuffer
+
+`Uint8Array`
 
 #### Returns
 
 `Promise`\<`Blob`[]\>
-
-#### Defined in
-
-[src/decode/utils/MPFExtractor.ts:39](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/decode/utils/MPFExtractor.ts#L39)

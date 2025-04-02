@@ -4,11 +4,15 @@
 
 > **encode**(`params`): `object`
 
+Defined in: [src/encode/encode.ts:60](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/encode.ts#L60)
+
 Encodes a Gainmap starting from an HDR file.
 
 ## Parameters
 
-• **params**: [`EncodingParametersBase`](../wiki/encode.TypeAlias.EncodingParametersBase)
+### params
+
+[`EncodingParametersBase`](../wiki/encode.TypeAlias.EncodingParametersBase)
 
 Encoding Parameters
 
@@ -83,7 +87,3 @@ encodingResult.gainMap.render()
 encodingResult.sdr.dispose()
 encodingResult.gainMap.dispose()
 ```
-
-## Defined in
-
-[src/encode/encode.ts:60](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/encode/encode.ts#L60)

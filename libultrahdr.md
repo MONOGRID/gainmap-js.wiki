@@ -2,23 +2,21 @@
 
 # libultrahdr
 
-## Index
+## Decoding
 
-### Decoding
+- [~~decodeJPEGMetadata~~](../wiki/libultrahdr.Function.decodeJPEGMetadata)
 
-- [decodeJPEGMetadata](../wiki/libultrahdr.Function.decodeJPEGMetadata)
-
-### Encoding
+## Encoding
 
 - [encodeJPEGMetadata](../wiki/libultrahdr.Function.encodeJPEGMetadata)
 
-### Other
+## Other
 
 - [MainModule](../wiki/libultrahdr.Interface.MainModule)
 - [JPEGRInfo](../wiki/libultrahdr.TypeAlias.JPEGRInfo)
 - [UltraHDRMetadata](../wiki/libultrahdr.TypeAlias.UltraHDRMetadata)
 - [UltraHDRUnpacked](../wiki/libultrahdr.TypeAlias.UltraHDRUnpacked)
 
-### WASM
+## WASM
 
 - [getLibrary](../wiki/libultrahdr.Function.getLibrary)

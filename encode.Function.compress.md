@@ -4,11 +4,15 @@
 
 > **compress**(`params`): `Promise`\<[`CompressedImage`](../wiki/encode.TypeAlias.CompressedImage)\>
 
+Defined in: [src/encode/compress.ts:40](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/compress.ts#L40)
+
 Converts a RAW RGBA image buffer into the provided `mimeType` using the provided `quality`
 
 ## Parameters
 
-• **params**: [`CompressParameters`](../wiki/encode.TypeAlias.CompressParameters)
+### params
+
+[`CompressParameters`](../wiki/encode.TypeAlias.CompressParameters)
 
 ## Returns
 
@@ -25,7 +29,3 @@ if the provided source image cannot be decoded
 ## Throws
 
 if the function fails to create a canvas context
-
-## Defined in
-
-[src/encode/compress.ts:40](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/encode/compress.ts#L40)

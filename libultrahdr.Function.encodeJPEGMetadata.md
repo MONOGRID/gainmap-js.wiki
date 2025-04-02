@@ -2,18 +2,22 @@
 
 # Function: encodeJPEGMetadata()
 
-> **encodeJPEGMetadata**(`encodingResult`): `Promise`\<`Uint8Array`\>
+> **encodeJPEGMetadata**(`encodingResult`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
+
+Defined in: [src/libultrahdr/encode-jpeg-metadata.ts:83](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/libultrahdr/encode-jpeg-metadata.ts#L83)
 
 Encapsulates a Gainmap into a single JPEG file (aka: JPEG-R) with the base map
 as the sdr visualization and the gainMap encoded into a MPF (Multi-Picture Format) tag.
 
 ## Parameters
 
-• **encodingResult**: [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata) & `object`
+### encodingResult
+
+[`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata) & `object`
 
 ## Returns
 
-`Promise`\<`Uint8Array`\>
+`Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
 an Uint8Array representing a JPEG-R file
 
@@ -92,7 +96,3 @@ If `encodingResult.sdr.mimeType !== 'image/jpeg'`
 ## Throws
 
 If `encodingResult.gainMap.mimeType !== 'image/jpeg'`
-
-## Defined in
-
-[src/libultrahdr/encode-jpeg-metadata.ts:83](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/libultrahdr/encode-jpeg-metadata.ts#L83)

@@ -2,45 +2,25 @@
 
 # Function: ~~decodeJPEGMetadata()~~
 
-> **decodeJPEGMetadata**(`file`): `Promise`\<`object`\>
+> **decodeJPEGMetadata**(`file`): `Promise`\<\{ `errorMessage`: `any`; `gainMap`: `any`; `metadata`: `string` \| `ArrayBuffer` \| `Int8Array`\<`ArrayBufferLike`\> \| `Uint8Array`\<`ArrayBufferLike`\> \| `Uint8ClampedArray`\<`ArrayBufferLike`\>; `parsedMetadata`: [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata); `sdr`: `any`; `success`: `boolean`; \}\>
+
+Defined in: [src/libultrahdr/decode-jpeg-metadata.ts:24](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/libultrahdr/decode-jpeg-metadata.ts#L24)
 
 Decodes a JPEG file with an embedded Gainmap and XMP Metadata (aka JPEG-R)
 
 ## Parameters
 
-• **file**: `Uint8Array`
+### file
+
+`Uint8Array`
 
 A Jpeg file Uint8Array.
 
 ## Returns
 
-`Promise`\<`object`\>
+`Promise`\<\{ `errorMessage`: `any`; `gainMap`: `any`; `metadata`: `string` \| `ArrayBuffer` \| `Int8Array`\<`ArrayBufferLike`\> \| `Uint8Array`\<`ArrayBufferLike`\> \| `Uint8ClampedArray`\<`ArrayBufferLike`\>; `parsedMetadata`: [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata); `sdr`: `any`; `success`: `boolean`; \}\>
 
 The decoded data
-
-### ~~errorMessage~~
-
-> **errorMessage**: `any`
-
-### ~~gainMap~~
-
-> **gainMap**: `any`
-
-### ~~metadata~~
-
-> **metadata**: `string` \| `Uint8ClampedArray` \| `Int8Array` \| `Uint8Array` \| `ArrayBuffer`
-
-### ~~parsedMetadata~~
-
-> **parsedMetadata**: [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata)
-
-### ~~sdr~~
-
-> **sdr**: `any`
-
-### ~~success~~
-
-> **success**: `boolean`
 
 ## Deprecated
 
@@ -59,7 +39,3 @@ const { gainMap, sdr, parsedMetadata } = await decodeJPEGMetadata(gainmap)
 ## Throws
 
 if the provided file cannot be parsed or does not contain a valid Gainmap
-
-## Defined in
-
-[src/libultrahdr/decode-jpeg-metadata.ts:24](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/libultrahdr/decode-jpeg-metadata.ts#L24)

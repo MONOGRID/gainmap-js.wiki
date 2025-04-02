@@ -2,17 +2,21 @@
 
 # Function: decode()
 
-> **decode**(`params`): [`QuadRenderer`](../wiki/core.Class.QuadRenderer)\<`1016`, [`GainMapDecoderMaterial`](../wiki/decode.Class.GainMapDecoderMaterial)\>
+> **decode**(`params`): [`QuadRenderer`](../wiki/core.Class.QuadRenderer)\<`1016`\>
+
+Defined in: [src/decode/decode.ts:66](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/decode/decode.ts#L66)
 
 Decodes a gain map using a WebGLRenderTarget
 
 ## Parameters
 
-• **params**: [`DecodeParameters`](../wiki/decode.TypeAlias.DecodeParameters)
+### params
+
+[`DecodeParameters`](../wiki/decode.TypeAlias.DecodeParameters)
 
 ## Returns
 
-[`QuadRenderer`](../wiki/core.Class.QuadRenderer)\<`1016`, [`GainMapDecoderMaterial`](../wiki/decode.Class.GainMapDecoderMaterial)\>
+[`QuadRenderer`](../wiki/core.Class.QuadRenderer)\<`1016`\>
 
 ## Example
 
@@ -66,7 +70,3 @@ result.dispose()
 ## Throws
 
 if the WebGLRenderer fails to render the gain map
-
-## Defined in
-
-[src/decode/decode.ts:66](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/decode/decode.ts#L66)

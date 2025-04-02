@@ -2,8 +2,6 @@
 
 # Type Alias: WorkerInterfaceImplementation
 
-> **WorkerInterfaceImplementation**: `{ [k in keyof WorkerInterface]: Function }`
+> **WorkerInterfaceImplementation** = `{ [k in keyof WorkerInterface]: (payload: WorkerInterface[k]["request"]["payload"]) => Promise<WorkerInterface[k]["result"]> }`
 
-## Defined in
-
-[src/worker-types.ts:18](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/worker-types.ts#L18)
+Defined in: [src/worker-types.ts:18](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/worker-types.ts#L18)

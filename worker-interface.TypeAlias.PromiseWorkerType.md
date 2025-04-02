@@ -2,24 +2,28 @@
 
 # Type Alias: PromiseWorkerType
 
-> **PromiseWorkerType**: `object`
+> **PromiseWorkerType** = `object`
 
-## Type declaration
+Defined in: [src/worker-types.ts:26](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/worker-types.ts#L26)
+
+## Properties
 
 ### postMessage()
 
 > **postMessage**: (`message`, `transferables`?) => `Promise`\<`any`\>
 
+Defined in: [src/worker-types.ts:28](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/worker-types.ts#L28)
+
 #### Parameters
 
-• **message**: `any`
+##### message
 
-• **transferables?**: [`Transferable`](../wiki/worker-interface.TypeAlias.Transferable)[]
+`any`
+
+##### transferables?
+
+[`Transferable`](../wiki/worker-interface.TypeAlias.Transferable)[]
 
 #### Returns
 
 `Promise`\<`any`\>
-
-## Defined in
-
-[src/worker-types.ts:26](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/worker-types.ts#L26)

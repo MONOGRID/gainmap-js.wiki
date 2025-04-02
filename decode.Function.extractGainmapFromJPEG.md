@@ -2,34 +2,26 @@
 
 # Function: extractGainmapFromJPEG()
 
-> **extractGainmapFromJPEG**(`jpegFile`): `Promise`\<`object`\>
+> **extractGainmapFromJPEG**(`jpegFile`): `Promise`\<\{ `gainMap`: `Uint8Array`\<`ArrayBuffer`\>; `metadata`: [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata); `sdr`: `Uint8Array`\<`ArrayBuffer`\>; \}\>
+
+Defined in: [src/decode/extract.ts:25](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/decode/extract.ts#L25)
 
 Extracts XMP Metadata and the gain map recovery image
 from a single JPEG file.
 
 ## Parameters
 
-• **jpegFile**: `Uint8Array`
+### jpegFile
+
+`Uint8Array`
 
 an `Uint8Array` containing and encoded JPEG file
 
 ## Returns
 
-`Promise`\<`object`\>
+`Promise`\<\{ `gainMap`: `Uint8Array`\<`ArrayBuffer`\>; `metadata`: [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata); `sdr`: `Uint8Array`\<`ArrayBuffer`\>; \}\>
 
 an sdr `Uint8Array` compressed in JPEG, a gainMap `Uint8Array` compressed in JPEG and the XMP parsed XMP metadata
-
-### gainMap
-
-> **gainMap**: `Uint8Array`
-
-### metadata
-
-> **metadata**: [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata)
-
-### sdr
-
-> **sdr**: `Uint8Array`
 
 ## Throws
 
@@ -51,7 +43,3 @@ const jpegFile = await new FileLoader()
 
 const { sdr, gainMap, metadata } = extractGainmapFromJPEG(jpegFile)
 ```
-
-## Defined in
-
-[src/decode/extract.ts:25](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/decode/extract.ts#L25)

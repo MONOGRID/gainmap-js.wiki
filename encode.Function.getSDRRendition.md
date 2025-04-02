@@ -2,36 +2,42 @@
 
 # Function: getSDRRendition()
 
-> **getSDRRendition**(`hdrTexture`, `renderer`?, `toneMapping`?, `renderTargetOptions`?): [`QuadRenderer`](../wiki/core.Class.QuadRenderer)\<`1009`, [`SDRMaterial`](../wiki/encode.Class.SDRMaterial)\>
+> **getSDRRendition**(`hdrTexture`, `renderer`?, `toneMapping`?, `renderTargetOptions`?): [`QuadRenderer`](../wiki/core.Class.QuadRenderer)\<`1009`\>
+
+Defined in: [src/encode/get-sdr-rendition.ts:25](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/get-sdr-rendition.ts#L25)
 
 Renders an SDR Representation of an HDR Image
 
 ## Parameters
 
-• **hdrTexture**: `DataTexture`
+### hdrTexture
+
+`DataTexture`
 
 The HDR image to be rendered
 
-• **renderer?**: `WebGLRenderer`
+### renderer?
+
+`WebGLRenderer`
 
 (optional) WebGLRenderer to use during the rendering, a disposable renderer will be create and destroyed if this is not provided.
 
-• **toneMapping?**: `ToneMapping`
+### toneMapping?
+
+`ToneMapping`
 
 (optional) Tone mapping to be applied to the SDR Rendition
 
-• **renderTargetOptions?**: [`QuadRendererTextureOptions`](../wiki/core.TypeAlias.QuadRendererTextureOptions)
+### renderTargetOptions?
+
+[`QuadRendererTextureOptions`](../wiki/core.TypeAlias.QuadRendererTextureOptions)
 
 (optional) Options to use when creating the output renderTarget
 
 ## Returns
 
-[`QuadRenderer`](../wiki/core.Class.QuadRenderer)\<`1009`, [`SDRMaterial`](../wiki/encode.Class.SDRMaterial)\>
+[`QuadRenderer`](../wiki/core.Class.QuadRenderer)\<`1009`\>
 
 ## Throws
 
 if the WebGLRenderer fails to render the SDR image
-
-## Defined in
-
-[src/encode/get-sdr-rendition.ts:25](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/encode/get-sdr-rendition.ts#L25)

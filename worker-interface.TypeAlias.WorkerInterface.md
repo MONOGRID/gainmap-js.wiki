@@ -2,36 +2,36 @@
 
 # Type Alias: WorkerInterface
 
-> **WorkerInterface**: `object`
+> **WorkerInterface** = `object`
 
-## Type declaration
+Defined in: [src/worker-types.ts:3](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/worker-types.ts#L3)
+
+## Properties
 
 ### compress
 
 > **compress**: `object`
 
-### compress.request
+Defined in: [src/worker-types.ts:4](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/worker-types.ts#L4)
+
+#### request
 
 > **request**: `object`
 
-### compress.request.payload
+##### request.payload
 
 > **payload**: [`CompressParameters`](../wiki/encode.TypeAlias.CompressParameters)
 
-### compress.request.type
+##### request.type
 
 > **type**: `"compress"`
 
-### compress.result
+#### result
 
 > **result**: `Awaited`\<[`CompressedImage`](../wiki/encode.TypeAlias.CompressedImage)\> & `object`
 
-#### Type declaration
+##### Type declaration
 
-##### source
+###### source
 
 > **source**: `Uint8ClampedArray`
-
-## Defined in
-
-[src/worker-types.ts:3](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/worker-types.ts#L3)

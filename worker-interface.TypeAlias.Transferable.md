@@ -2,10 +2,8 @@
 
 # Type Alias: Transferable
 
-> **Transferable**: `ArrayBufferLike` \| `ImageBitmap`
+> **Transferable** = `ArrayBufferLike` \| `ImageBitmap`
+
+Defined in: [src/worker-types.ts:16](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/worker-types.ts#L16)
 
 Transferable
-
-## Defined in
-
-[src/worker-types.ts:16](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/worker-types.ts#L16)

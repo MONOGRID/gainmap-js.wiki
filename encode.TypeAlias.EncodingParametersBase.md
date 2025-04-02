@@ -2,7 +2,9 @@
 
 # Type Alias: EncodingParametersBase
 
-> **EncodingParametersBase**: [`GainmapEncodingParameters`](../wiki/encode.TypeAlias.GainmapEncodingParameters) & `object`
+> **EncodingParametersBase** = [`GainmapEncodingParameters`](../wiki/encode.TypeAlias.GainmapEncodingParameters) & `object`
+
+Defined in: [src/encode/types.ts:72](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/types.ts#L72)
 
 Parameters used to Encode a GainMap
 
@@ -14,12 +16,6 @@ Parameters used to Encode a GainMap
 
 Input image for encoding, must be an HDR image
 
-### renderTargetOptions?
-
-> `optional` **renderTargetOptions**: [`QuadRendererTextureOptions`](../wiki/core.TypeAlias.QuadRendererTextureOptions)
-
-Options to use when creating the output renderTarget
-
 ### renderer?
 
 > `optional` **renderer**: `WebGLRenderer`
@@ -30,6 +26,12 @@ Optional WebGLRenderer
 
 will be created and destroyed on demand if not provided.
 
+### renderTargetOptions?
+
+> `optional` **renderTargetOptions**: [`QuadRendererTextureOptions`](../wiki/core.TypeAlias.QuadRendererTextureOptions)
+
+Options to use when creating the output renderTarget
+
 ### toneMapping?
 
 > `optional` **toneMapping**: `ToneMapping`
@@ -39,7 +41,3 @@ Optional tone mapping to apply to the SDR Rendition
 #### Default Value
 
 `ACESFilmicToneMapping`
-
-## Defined in
-
-[src/encode/types.ts:72](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/encode/types.ts#L72)

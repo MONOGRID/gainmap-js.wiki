@@ -2,6 +2,8 @@
 
 # Class: GainMapLoader
 
+Defined in: [src/decode/loaders/GainMapLoader.ts:58](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/decode/loaders/GainMapLoader.ts#L58)
+
 A Three.js Loader for the gain map format.
 
 ## Example
@@ -50,37 +52,41 @@ result.dispose()
 
 ## Extends
 
-- `LoaderBase`\<[`string`, `string`, `string`]\>
+- `LoaderBase`\<\[`string`, `string`, `string`\]\>
 
 ## Constructors
 
-### new GainMapLoader()
+### Constructor
 
-> **new GainMapLoader**(`renderer`?, `manager`?): [`GainMapLoader`](../wiki/decode.Class.GainMapLoader)
+> **new GainMapLoader**(`renderer`?, `manager`?): `GainMapLoader`
+
+Defined in: [src/decode/loaders/LoaderBase.ts:34](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/decode/loaders/LoaderBase.ts#L34)
 
 #### Parameters
 
-• **renderer?**: `WebGLRenderer`
+##### renderer?
 
-• **manager?**: `LoadingManager`
+`WebGLRenderer`
+
+##### manager?
+
+`LoadingManager`
 
 #### Returns
 
-[`GainMapLoader`](../wiki/decode.Class.GainMapLoader)
+`GainMapLoader`
 
 #### Inherited from
 
 `LoaderBase<[string, string, string]>.constructor`
-
-#### Defined in
-
-[src/decode/loaders/LoaderBase.ts:34](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/decode/loaders/LoaderBase.ts#L34)
 
 ## Methods
 
 ### load()
 
 > **load**(`urls`, `onLoad`?, `onProgress`?, `onError`?): [`QuadRenderer`](../wiki/core.Class.QuadRenderer)\<`1016`, [`GainMapDecoderMaterial`](../wiki/decode.Class.GainMapDecoderMaterial)\>
+
+Defined in: [src/decode/loaders/GainMapLoader.ts:73](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/decode/loaders/GainMapLoader.ts#L73)
 
 Loads a gainmap using separate data
 * sdr image
@@ -91,19 +97,27 @@ useful for webp gain maps
 
 #### Parameters
 
-• **urls**: [`string`, `string`, `string`]
+##### urls
+
+\[`string`, `string`, `string`\]
 
 An array in the form of [sdr.jpg, gainmap.jpg, metadata.json]
 
-• **onLoad?**
+##### onLoad?
+
+(`data`) => `void`
 
 Load complete callback, will receive the result
 
-• **onProgress?**
+##### onProgress?
 
-Progress callback, will receive a ProgressEvent
+(`event`) => `void`
 
-• **onError?**
+Progress callback, will receive a `ProgressEvent`
+
+##### onError?
+
+(`err`) => `void`
 
 Error callback
 
@@ -115,54 +129,50 @@ Error callback
 
 `LoaderBase.load`
 
-#### Defined in
-
-[src/decode/loaders/GainMapLoader.ts:73](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/decode/loaders/GainMapLoader.ts#L73)
-
-***
-
-### setRenderTargetOptions()
-
-> **setRenderTargetOptions**(`options`): [`GainMapLoader`](../wiki/decode.Class.GainMapLoader)
-
-Specify the renderTarget options to use when rendering the gain map
-
-#### Parameters
-
-• **options**: [`QuadRendererTextureOptions`](../wiki/core.TypeAlias.QuadRendererTextureOptions)
-
-#### Returns
-
-[`GainMapLoader`](../wiki/decode.Class.GainMapLoader)
-
-#### Inherited from
-
-`LoaderBase.setRenderTargetOptions`
-
-#### Defined in
-
-[src/decode/loaders/LoaderBase.ts:57](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/decode/loaders/LoaderBase.ts#L57)
-
 ***
 
 ### setRenderer()
 
-> **setRenderer**(`renderer`): [`GainMapLoader`](../wiki/decode.Class.GainMapLoader)
+> **setRenderer**(`renderer`): `GainMapLoader`
+
+Defined in: [src/decode/loaders/LoaderBase.ts:46](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/decode/loaders/LoaderBase.ts#L46)
 
 Specify the renderer to use when rendering the gain map
 
 #### Parameters
 
-• **renderer**: `WebGLRenderer`
+##### renderer
+
+`WebGLRenderer`
 
 #### Returns
 
-[`GainMapLoader`](../wiki/decode.Class.GainMapLoader)
+`GainMapLoader`
 
 #### Inherited from
 
 `LoaderBase.setRenderer`
 
-#### Defined in
+***
 
-[src/decode/loaders/LoaderBase.ts:46](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/decode/loaders/LoaderBase.ts#L46)
+### setRenderTargetOptions()
+
+> **setRenderTargetOptions**(`options`): `GainMapLoader`
+
+Defined in: [src/decode/loaders/LoaderBase.ts:57](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/decode/loaders/LoaderBase.ts#L57)
+
+Specify the renderTarget options to use when rendering the gain map
+
+#### Parameters
+
+##### options
+
+[`QuadRendererTextureOptions`](../wiki/core.TypeAlias.QuadRendererTextureOptions)
+
+#### Returns
+
+`GainMapLoader`
+
+#### Inherited from
+
+`LoaderBase.setRenderTargetOptions`

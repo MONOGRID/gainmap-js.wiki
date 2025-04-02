@@ -2,22 +2,26 @@
 
 # Type Alias: WithTransferListFunction()
 
-> **WithTransferListFunction**: \<`T`\>(`payload`, `transferList`) => `T`
+> **WithTransferListFunction** = \<`T`\>(`payload`, `transferList`) => `T`
+
+Defined in: [src/worker-types.ts:24](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/worker-types.ts#L24)
 
 ## Type Parameters
 
-• **T**
+### T
+
+`T`
 
 ## Parameters
 
-• **payload**: `T`
+### payload
 
-• **transferList**: [`Transferable`](../wiki/worker-interface.TypeAlias.Transferable)[]
+`T`
+
+### transferList
+
+[`Transferable`](../wiki/worker-interface.TypeAlias.Transferable)[]
 
 ## Returns
 
 `T`
-
-## Defined in
-
-[src/worker-types.ts:24](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/worker-types.ts#L24)

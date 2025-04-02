@@ -4,11 +4,15 @@
 
 > **getWorkerInterface**(`worker`): [`WorkerInterfaceImplementation`](../wiki/worker-interface.TypeAlias.WorkerInterfaceImplementation)
 
+Defined in: [src/worker-interface.ts:33](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/worker-interface.ts#L33)
+
 Returns an interface where methods of the worker can be called by the host site
 
 ## Parameters
 
-• **worker**: [`PromiseWorkerType`](../wiki/worker-interface.TypeAlias.PromiseWorkerType)
+### worker
+
+[`PromiseWorkerType`](../wiki/worker-interface.TypeAlias.PromiseWorkerType)
 
 ## Returns
 
@@ -26,7 +30,3 @@ const promiseWorker = getPromiseWorker(new GainMapWorker())
 // get the interface
 const workerInterface = getWorkerInterface(promiseWorker)
 ```
-
-## Defined in
-
-[src/worker-interface.ts:33](https://github.com/MONOGRID/gainmap-js/blob/b81d71a8fd48726885d12887debb6f45e530414e/src/worker-interface.ts#L33)
