@@ -4,7 +4,7 @@
 
 > **getPromiseWorker**(`worker`): [`PromiseWorkerType`](../wiki/worker-interface.TypeAlias.PromiseWorkerType)
 
-Defined in: [src/worker-interface.ts:13](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/worker-interface.ts#L13)
+Defined in: [src/worker-interface.ts:13](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/worker-interface.ts#L13)
 
 Wraps a Regular worker into a `PromiseWorker`
 

@@ -2,7 +2,7 @@
 
 # Class: GainMapEncoderMaterial
 
-Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:46](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/materials/GainMapEncoderMaterial.ts#L46)
+Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:46](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/encode/materials/GainMapEncoderMaterial.ts#L46)
 
 A Material which is able to encode a gainmap
 
@@ -16,7 +16,7 @@ A Material which is able to encode a gainmap
 
 > **new GainMapEncoderMaterial**(`params`): `GainMapEncoderMaterial`
 
-Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:56](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/materials/GainMapEncoderMaterial.ts#L56)
+Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:56](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/encode/materials/GainMapEncoderMaterial.ts#L56)
 
 #### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:56](https://github.c
 
 > **get** **gainMapMax**(): \[`number`, `number`, `number`\]
 
-Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:151](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/materials/GainMapEncoderMaterial.ts#L151)
+Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:151](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/encode/materials/GainMapEncoderMaterial.ts#L151)
 
 ##### See
 
@@ -62,7 +62,7 @@ Logarithmic space
 
 > **get** **gainMapMin**(): \[`number`, `number`, `number`\]
 
-Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:146](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/materials/GainMapEncoderMaterial.ts#L146)
+Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:146](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/encode/materials/GainMapEncoderMaterial.ts#L146)
 
 ##### See
 
@@ -84,7 +84,7 @@ Logarithmic space
 
 > **get** **gamma**(): \[`number`, `number`, `number`\]
 
-Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:98](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/materials/GainMapEncoderMaterial.ts#L98)
+Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:98](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/encode/materials/GainMapEncoderMaterial.ts#L98)
 
 ##### See
 
@@ -98,7 +98,7 @@ Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:98](https://github.c
 
 > **set** **gamma**(`value`): `void`
 
-Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:99](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/materials/GainMapEncoderMaterial.ts#L99)
+Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:99](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/encode/materials/GainMapEncoderMaterial.ts#L99)
 
 ##### Parameters
 
@@ -118,7 +118,7 @@ Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:99](https://github.c
 
 > **get** **hdrCapacityMax**(): `number`
 
-Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:162](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/materials/GainMapEncoderMaterial.ts#L162)
+Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:162](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/encode/materials/GainMapEncoderMaterial.ts#L162)
 
 ##### See
 
@@ -140,7 +140,7 @@ Logarithmic space
 
 > **get** **hdrCapacityMin**(): `number`
 
-Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:157](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/materials/GainMapEncoderMaterial.ts#L157)
+Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:157](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/encode/materials/GainMapEncoderMaterial.ts#L157)
 
 ##### See
 
@@ -162,7 +162,7 @@ Logarithmic space
 
 > **get** **maxContentBoost**(): `number`
 
-Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:136](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/materials/GainMapEncoderMaterial.ts#L136)
+Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:136](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/encode/materials/GainMapEncoderMaterial.ts#L136)
 
 ##### See
 
@@ -180,7 +180,7 @@ Non logarithmic space
 
 > **set** **maxContentBoost**(`value`): `void`
 
-Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:137](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/materials/GainMapEncoderMaterial.ts#L137)
+Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:137](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/encode/materials/GainMapEncoderMaterial.ts#L137)
 
 ##### Parameters
 
@@ -200,7 +200,7 @@ Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:137](https://github.
 
 > **get** **minContentBoost**(): `number`
 
-Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:126](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/materials/GainMapEncoderMaterial.ts#L126)
+Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:126](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/encode/materials/GainMapEncoderMaterial.ts#L126)
 
 ##### See
 
@@ -218,7 +218,7 @@ Non logarithmic space
 
 > **set** **minContentBoost**(`value`): `void`
 
-Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:127](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/materials/GainMapEncoderMaterial.ts#L127)
+Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:127](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/encode/materials/GainMapEncoderMaterial.ts#L127)
 
 ##### Parameters
 
@@ -238,7 +238,7 @@ Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:127](https://github.
 
 > **get** **offsetHdr**(): \[`number`, `number`, `number`\]
 
-Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:107](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/materials/GainMapEncoderMaterial.ts#L107)
+Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:107](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/encode/materials/GainMapEncoderMaterial.ts#L107)
 
 ##### See
 
@@ -252,7 +252,7 @@ Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:107](https://github.
 
 > **set** **offsetHdr**(`value`): `void`
 
-Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:108](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/materials/GainMapEncoderMaterial.ts#L108)
+Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:108](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/encode/materials/GainMapEncoderMaterial.ts#L108)
 
 ##### Parameters
 
@@ -272,7 +272,7 @@ Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:108](https://github.
 
 > **get** **offsetSdr**(): \[`number`, `number`, `number`\]
 
-Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:116](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/materials/GainMapEncoderMaterial.ts#L116)
+Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:116](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/encode/materials/GainMapEncoderMaterial.ts#L116)
 
 ##### See
 
@@ -286,7 +286,7 @@ Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:116](https://github.
 
 > **set** **offsetSdr**(`value`): `void`
 
-Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:117](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/materials/GainMapEncoderMaterial.ts#L117)
+Defined in: [src/encode/materials/GainMapEncoderMaterial.ts:117](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/encode/materials/GainMapEncoderMaterial.ts#L117)
 
 ##### Parameters
 

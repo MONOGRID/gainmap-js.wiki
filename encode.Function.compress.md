@@ -4,7 +4,7 @@
 
 > **compress**(`params`): `Promise`\<[`CompressedImage`](../wiki/encode.TypeAlias.CompressedImage)\>
 
-Defined in: [src/encode/compress.ts:40](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/encode/compress.ts#L40)
+Defined in: [src/encode/compress.ts:40](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/encode/compress.ts#L40)
 
 Converts a RAW RGBA image buffer into the provided `mimeType` using the provided `quality`
 

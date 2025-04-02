@@ -4,4 +4,4 @@
 
 > **WorkerInterfaceImplementation** = `{ [k in keyof WorkerInterface]: (payload: WorkerInterface[k]["request"]["payload"]) => Promise<WorkerInterface[k]["result"]> }`
 
-Defined in: [src/worker-types.ts:18](https://github.com/MONOGRID/gainmap-js/blob/bccbb11c9f2359e0b075996835736d73f7a3946c/src/worker-types.ts#L18)
+Defined in: [src/worker-types.ts:18](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/worker-types.ts#L18)
