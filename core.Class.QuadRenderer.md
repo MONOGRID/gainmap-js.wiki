@@ -2,7 +2,7 @@
 
 # Class: QuadRenderer\<TType, TMaterial\>
 
-Defined in: [src/core/QuadRenderer.ts:147](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/core/QuadRenderer.ts#L147)
+Defined in: [src/core/QuadRenderer.ts:147](https://github.com/MONOGRID/gainmap-js/blob/fe719b9781d867b5f9487c0a13ba8eea6fac0335/src/core/QuadRenderer.ts#L147)
 
 Utility class used for rendering a texture with a material
 
@@ -22,7 +22,7 @@ Utility class used for rendering a texture with a material
 
 > **new QuadRenderer**\<`TType`, `TMaterial`\>(`options`): `QuadRenderer`\<`TType`, `TMaterial`\>
 
-Defined in: [src/core/QuadRenderer.ts:165](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/core/QuadRenderer.ts#L165)
+Defined in: [src/core/QuadRenderer.ts:165](https://github.com/MONOGRID/gainmap-js/blob/fe719b9781d867b5f9487c0a13ba8eea6fac0335/src/core/QuadRenderer.ts#L165)
 
 Constructs a new QuadRenderer
 
@@ -46,7 +46,7 @@ Parameters for this QuadRenderer
 
 > **get** **colorSpace**(): `ColorSpace`
 
-Defined in: [src/core/QuadRenderer.ts:408](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/core/QuadRenderer.ts#L408)
+Defined in: [src/core/QuadRenderer.ts:408](https://github.com/MONOGRID/gainmap-js/blob/fe719b9781d867b5f9487c0a13ba8eea6fac0335/src/core/QuadRenderer.ts#L408)
 
 ##### Returns
 
@@ -60,7 +60,7 @@ Defined in: [src/core/QuadRenderer.ts:408](https://github.com/MONOGRID/gainmap-j
 
 > **get** **height**(): `number`
 
-Defined in: [src/core/QuadRenderer.ts:378](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/core/QuadRenderer.ts#L378)
+Defined in: [src/core/QuadRenderer.ts:378](https://github.com/MONOGRID/gainmap-js/blob/fe719b9781d867b5f9487c0a13ba8eea6fac0335/src/core/QuadRenderer.ts#L378)
 
 Height of the texture
 
@@ -72,7 +72,7 @@ Height of the texture
 
 > **set** **height**(`value`): `void`
 
-Defined in: [src/core/QuadRenderer.ts:379](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/core/QuadRenderer.ts#L379)
+Defined in: [src/core/QuadRenderer.ts:379](https://github.com/MONOGRID/gainmap-js/blob/fe719b9781d867b5f9487c0a13ba8eea6fac0335/src/core/QuadRenderer.ts#L379)
 
 ##### Parameters
 
@@ -92,7 +92,7 @@ Defined in: [src/core/QuadRenderer.ts:379](https://github.com/MONOGRID/gainmap-j
 
 > **get** **material**(): `TMaterial`
 
-Defined in: [src/core/QuadRenderer.ts:403](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/core/QuadRenderer.ts#L403)
+Defined in: [src/core/QuadRenderer.ts:403](https://github.com/MONOGRID/gainmap-js/blob/fe719b9781d867b5f9487c0a13ba8eea6fac0335/src/core/QuadRenderer.ts#L403)
 
 The `Material` used.
 
@@ -108,7 +108,7 @@ The `Material` used.
 
 > **get** **renderer**(): `WebGLRenderer`
 
-Defined in: [src/core/QuadRenderer.ts:387](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/core/QuadRenderer.ts#L387)
+Defined in: [src/core/QuadRenderer.ts:387](https://github.com/MONOGRID/gainmap-js/blob/fe719b9781d867b5f9487c0a13ba8eea6fac0335/src/core/QuadRenderer.ts#L387)
 
 The renderer used
 
@@ -124,7 +124,7 @@ The renderer used
 
 > **get** **renderTarget**(): `WebGLRenderTarget`\<`Texture`\>
 
-Defined in: [src/core/QuadRenderer.ts:392](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/core/QuadRenderer.ts#L392)
+Defined in: [src/core/QuadRenderer.ts:392](https://github.com/MONOGRID/gainmap-js/blob/fe719b9781d867b5f9487c0a13ba8eea6fac0335/src/core/QuadRenderer.ts#L392)
 
 The `WebGLRenderTarget` used.
 
@@ -136,7 +136,7 @@ The `WebGLRenderTarget` used.
 
 > **set** **renderTarget**(`value`): `void`
 
-Defined in: [src/core/QuadRenderer.ts:393](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/core/QuadRenderer.ts#L393)
+Defined in: [src/core/QuadRenderer.ts:393](https://github.com/MONOGRID/gainmap-js/blob/fe719b9781d867b5f9487c0a13ba8eea6fac0335/src/core/QuadRenderer.ts#L393)
 
 ##### Parameters
 
@@ -156,7 +156,7 @@ Defined in: [src/core/QuadRenderer.ts:393](https://github.com/MONOGRID/gainmap-j
 
 > **get** **type**(): `TType`
 
-Defined in: [src/core/QuadRenderer.ts:407](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/core/QuadRenderer.ts#L407)
+Defined in: [src/core/QuadRenderer.ts:407](https://github.com/MONOGRID/gainmap-js/blob/fe719b9781d867b5f9487c0a13ba8eea6fac0335/src/core/QuadRenderer.ts#L407)
 
 ##### Returns
 
@@ -170,7 +170,7 @@ Defined in: [src/core/QuadRenderer.ts:407](https://github.com/MONOGRID/gainmap-j
 
 > **get** **width**(): `number`
 
-Defined in: [src/core/QuadRenderer.ts:369](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/core/QuadRenderer.ts#L369)
+Defined in: [src/core/QuadRenderer.ts:369](https://github.com/MONOGRID/gainmap-js/blob/fe719b9781d867b5f9487c0a13ba8eea6fac0335/src/core/QuadRenderer.ts#L369)
 
 Width of the texture
 
@@ -182,7 +182,7 @@ Width of the texture
 
 > **set** **width**(`value`): `void`
 
-Defined in: [src/core/QuadRenderer.ts:370](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/core/QuadRenderer.ts#L370)
+Defined in: [src/core/QuadRenderer.ts:370](https://github.com/MONOGRID/gainmap-js/blob/fe719b9781d867b5f9487c0a13ba8eea6fac0335/src/core/QuadRenderer.ts#L370)
 
 ##### Parameters
 
@@ -200,7 +200,7 @@ Defined in: [src/core/QuadRenderer.ts:370](https://github.com/MONOGRID/gainmap-j
 
 > **dispose**(`disposeRenderTarget`?): `void`
 
-Defined in: [src/core/QuadRenderer.ts:344](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/core/QuadRenderer.ts#L344)
+Defined in: [src/core/QuadRenderer.ts:344](https://github.com/MONOGRID/gainmap-js/blob/fe719b9781d867b5f9487c0a13ba8eea6fac0335/src/core/QuadRenderer.ts#L344)
 
 Will dispose of **all** assets used by this renderer.
 
@@ -246,7 +246,7 @@ result.dispose(true)
 
 > **disposeOnDemandRenderer**(): `void`
 
-Defined in: [src/core/QuadRenderer.ts:306](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/core/QuadRenderer.ts#L306)
+Defined in: [src/core/QuadRenderer.ts:306](https://github.com/MONOGRID/gainmap-js/blob/fe719b9781d867b5f9487c0a13ba8eea6fac0335/src/core/QuadRenderer.ts#L306)
 
 If using a disposable renderer, it will dispose it.
 
@@ -260,7 +260,7 @@ If using a disposable renderer, it will dispose it.
 
 > **render**(): `void`
 
-Defined in: [src/core/QuadRenderer.ts:248](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/core/QuadRenderer.ts#L248)
+Defined in: [src/core/QuadRenderer.ts:248](https://github.com/MONOGRID/gainmap-js/blob/fe719b9781d867b5f9487c0a13ba8eea6fac0335/src/core/QuadRenderer.ts#L248)
 
 Renders the input texture using the specified material
 
@@ -274,7 +274,7 @@ Renders the input texture using the specified material
 
 > **toArray**(): [`TextureDataTypeToBufferType`](../wiki/core.TypeAlias.TextureDataTypeToBufferType)\<`TType`\>
 
-Defined in: [src/core/QuadRenderer.ts:265](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/core/QuadRenderer.ts#L265)
+Defined in: [src/core/QuadRenderer.ts:265](https://github.com/MONOGRID/gainmap-js/blob/fe719b9781d867b5f9487c0a13ba8eea6fac0335/src/core/QuadRenderer.ts#L265)
 
 Obtains a Buffer containing the rendered texture.
 
@@ -294,7 +294,7 @@ Error if the browser cannot read pixels from this RenderTarget type.
 
 > **toDataTexture**(`options`?): `DataTexture`
 
-Defined in: [src/core/QuadRenderer.ts:279](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/core/QuadRenderer.ts#L279)
+Defined in: [src/core/QuadRenderer.ts:279](https://github.com/MONOGRID/gainmap-js/blob/fe719b9781d867b5f9487c0a13ba8eea6fac0335/src/core/QuadRenderer.ts#L279)
 
 Performs a readPixel operation in the renderTarget
 and returns a DataTexture containing the read data
@@ -317,7 +317,7 @@ options
 
 > `static` **instantiateRenderer**(): `WebGLRenderer`
 
-Defined in: [src/core/QuadRenderer.ts:235](https://github.com/MONOGRID/gainmap-js/blob/501e7811b45689090569ce87498b6885f458b7cc/src/core/QuadRenderer.ts#L235)
+Defined in: [src/core/QuadRenderer.ts:235](https://github.com/MONOGRID/gainmap-js/blob/fe719b9781d867b5f9487c0a13ba8eea6fac0335/src/core/QuadRenderer.ts#L235)
 
 Instantiates a temporary renderer
 
