@@ -2,7 +2,7 @@
 
 # Class: MPFExtractor
 
-Defined in: [src/decode/utils/MPFExtractor.ts:28](https://github.com/MONOGRID/gainmap-js/blob/bb90582b8da73be52fe502c56fafb9333fc51cb0/src/decode/utils/MPFExtractor.ts#L28)
+Defined in: [src/decode/utils/MPFExtractor.ts:28](https://github.com/MONOGRID/gainmap-js/blob/efe9079becfba3be19b0ffecfc0e12627277bbbc/src/decode/utils/MPFExtractor.ts#L28)
 
 MPF Extractor (Multi Picture Format Extractor)
 By Henrik S Nilsson 2019
@@ -18,9 +18,9 @@ Kudos to: Phil Harvey (exiftool), Jaume Sanchez (android-lens-blur-depth-extract
 
 ### Constructor
 
-> **new MPFExtractor**(`options`?): `MPFExtractor`
+> **new MPFExtractor**(`options?`): `MPFExtractor`
 
-Defined in: [src/decode/utils/MPFExtractor.ts:31](https://github.com/MONOGRID/gainmap-js/blob/bb90582b8da73be52fe502c56fafb9333fc51cb0/src/decode/utils/MPFExtractor.ts#L31)
+Defined in: [src/decode/utils/MPFExtractor.ts:31](https://github.com/MONOGRID/gainmap-js/blob/efe9079becfba3be19b0ffecfc0e12627277bbbc/src/decode/utils/MPFExtractor.ts#L31)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [src/decode/utils/MPFExtractor.ts:31](https://github.com/MONOGRID/ga
 
 > **options**: [`MPFExtractorOptions`](../wiki/decode.TypeAlias.MPFExtractorOptions)
 
-Defined in: [src/decode/utils/MPFExtractor.ts:29](https://github.com/MONOGRID/gainmap-js/blob/bb90582b8da73be52fe502c56fafb9333fc51cb0/src/decode/utils/MPFExtractor.ts#L29)
+Defined in: [src/decode/utils/MPFExtractor.ts:29](https://github.com/MONOGRID/gainmap-js/blob/efe9079becfba3be19b0ffecfc0e12627277bbbc/src/decode/utils/MPFExtractor.ts#L29)
 
 ## Methods
 
@@ -46,13 +46,13 @@ Defined in: [src/decode/utils/MPFExtractor.ts:29](https://github.com/MONOGRID/ga
 
 > **extract**(`imageArrayBuffer`): `Promise`\<`Blob`[]\>
 
-Defined in: [src/decode/utils/MPFExtractor.ts:39](https://github.com/MONOGRID/gainmap-js/blob/bb90582b8da73be52fe502c56fafb9333fc51cb0/src/decode/utils/MPFExtractor.ts#L39)
+Defined in: [src/decode/utils/MPFExtractor.ts:39](https://github.com/MONOGRID/gainmap-js/blob/efe9079becfba3be19b0ffecfc0e12627277bbbc/src/decode/utils/MPFExtractor.ts#L39)
 
 #### Parameters
 
 ##### imageArrayBuffer
 
-`Uint8Array`
+`Uint8Array`\<`ArrayBuffer`\>
 
 #### Returns
 

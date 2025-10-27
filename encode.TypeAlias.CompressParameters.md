@@ -4,4 +4,4 @@
 
 > **CompressParameters** = [`CompressOptions`](../wiki/encode.TypeAlias.CompressOptions) & \{ `source`: `ImageData`; \} \| \{ `source`: `Uint8Array` \| `Uint8ClampedArray`; `sourceMimeType`: `string`; \}
 
-Defined in: [src/encode/types.ts:160](https://github.com/MONOGRID/gainmap-js/blob/bb90582b8da73be52fe502c56fafb9333fc51cb0/src/encode/types.ts#L160)
+Defined in: [src/encode/types.ts:160](https://github.com/MONOGRID/gainmap-js/blob/efe9079becfba3be19b0ffecfc0e12627277bbbc/src/encode/types.ts#L160)

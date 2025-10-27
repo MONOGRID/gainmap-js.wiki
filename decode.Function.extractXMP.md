@@ -2,9 +2,9 @@
 
 # Function: extractXMP()
 
-> **extractXMP**(`input`): `undefined` \| [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata)
+> **extractXMP**(`input`): [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata) \| `undefined`
 
-Defined in: [src/decode/utils/extractXMP.ts:23](https://github.com/MONOGRID/gainmap-js/blob/bb90582b8da73be52fe502c56fafb9333fc51cb0/src/decode/utils/extractXMP.ts#L23)
+Defined in: [src/decode/utils/extractXMP.ts:23](https://github.com/MONOGRID/gainmap-js/blob/efe9079becfba3be19b0ffecfc0e12627277bbbc/src/decode/utils/extractXMP.ts#L23)
 
 ## Parameters
 
@@ -14,4 +14,4 @@ Defined in: [src/decode/utils/extractXMP.ts:23](https://github.com/MONOGRID/gain
 
 ## Returns
 
-`undefined` \| [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata)
+[`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata) \| `undefined`

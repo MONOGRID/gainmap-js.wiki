@@ -4,7 +4,7 @@
 
 > **GainmapDecodingParameters** = `object`
 
-Defined in: [src/decode/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/bb90582b8da73be52fe502c56fafb9333fc51cb0/src/decode/types.ts#L11)
+Defined in: [src/decode/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/efe9079becfba3be19b0ffecfc0e12627277bbbc/src/decode/types.ts#L11)
 
 Necessary parameters for decoding a Gainmap
 
@@ -14,7 +14,7 @@ Necessary parameters for decoding a Gainmap
 
 > **maxDisplayBoost**: `number`
 
-Defined in: [src/decode/types.ts:21](https://github.com/MONOGRID/gainmap-js/blob/bb90582b8da73be52fe502c56fafb9333fc51cb0/src/decode/types.ts#L21)
+Defined in: [src/decode/types.ts:21](https://github.com/MONOGRID/gainmap-js/blob/efe9079becfba3be19b0ffecfc0e12627277bbbc/src/decode/types.ts#L21)
 
 The maximum available boost supported by a display, at a given point in time.
 

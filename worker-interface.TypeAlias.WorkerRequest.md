@@ -4,4 +4,4 @@
 
 > **WorkerRequest** = [`WorkerInterface`](../wiki/worker-interface.TypeAlias.WorkerInterface)\[keyof [`WorkerInterface`](../wiki/worker-interface.TypeAlias.WorkerInterface)\]\[`"request"`\]
 
-Defined in: [src/worker-types.ts:22](https://github.com/MONOGRID/gainmap-js/blob/bb90582b8da73be52fe502c56fafb9333fc51cb0/src/worker-types.ts#L22)
+Defined in: [src/worker-types.ts:22](https://github.com/MONOGRID/gainmap-js/blob/efe9079becfba3be19b0ffecfc0e12627277bbbc/src/worker-types.ts#L22)
