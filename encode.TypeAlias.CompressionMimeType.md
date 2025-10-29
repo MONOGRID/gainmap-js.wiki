@@ -4,6 +4,6 @@
 
 > **CompressionMimeType** = `"image/png"` \| `"image/jpeg"` \| `"image/webp"`
 
-Defined in: [src/encode/types.ts:100](https://github.com/MONOGRID/gainmap-js/blob/efe9079becfba3be19b0ffecfc0e12627277bbbc/src/encode/types.ts#L100)
+Defined in: [src/encode/types.ts:100](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/encode/types.ts#L100)
 
 This library can provide gainmap compressed in these mimeTypes

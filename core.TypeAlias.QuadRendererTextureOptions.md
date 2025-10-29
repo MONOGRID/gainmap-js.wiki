@@ -4,7 +4,7 @@
 
 > **QuadRendererTextureOptions** = `Omit`\<`RenderTargetOptions`, `"type"` \| `"format"` \| `"colorSpace"` \| `"encoding"` \| `"depthTexture"` \| `"stencilBuffer"` \| `"depthBuffer"` \| `"internalFormat"`\> & `object`
 
-Defined in: [src/core/types.ts:71](https://github.com/MONOGRID/gainmap-js/blob/efe9079becfba3be19b0ffecfc0e12627277bbbc/src/core/types.ts#L71)
+Defined in: [src/core/types.ts:71](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/core/types.ts#L71)
 
 ## Type Declaration
 
