@@ -4,7 +4,7 @@
 
 > **HDRRawImage** = `object`
 
-Defined in: [src/encode/types.ts:117](https://github.com/MONOGRID/gainmap-js/blob/e85f31e3e8a48eed0e46790807de978c096ff338/src/encode/types.ts#L117)
+Defined in: [src/encode/types.ts:117](https://github.com/MONOGRID/gainmap-js/blob/36213c8e393f31aeca378244f614057b33fe4d61/src/encode/types.ts#L117)
 
 Raw HDR image data
 
@@ -14,7 +14,7 @@ Raw HDR image data
 
 > **data**: [`HDRRawImageBuffer`](../wiki/encode.TypeAlias.HDRRawImageBuffer)
 
-Defined in: [src/encode/types.ts:118](https://github.com/MONOGRID/gainmap-js/blob/e85f31e3e8a48eed0e46790807de978c096ff338/src/encode/types.ts#L118)
+Defined in: [src/encode/types.ts:118](https://github.com/MONOGRID/gainmap-js/blob/36213c8e393f31aeca378244f614057b33fe4d61/src/encode/types.ts#L118)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/encode/types.ts:118](https://github.com/MONOGRID/gainmap-js/blo
 
 > **height**: `number`
 
-Defined in: [src/encode/types.ts:120](https://github.com/MONOGRID/gainmap-js/blob/e85f31e3e8a48eed0e46790807de978c096ff338/src/encode/types.ts#L120)
+Defined in: [src/encode/types.ts:120](https://github.com/MONOGRID/gainmap-js/blob/36213c8e393f31aeca378244f614057b33fe4d61/src/encode/types.ts#L120)
 
 ***
 
@@ -30,4 +30,4 @@ Defined in: [src/encode/types.ts:120](https://github.com/MONOGRID/gainmap-js/blo
 
 > **width**: `number`
 
-Defined in: [src/encode/types.ts:119](https://github.com/MONOGRID/gainmap-js/blob/e85f31e3e8a48eed0e46790807de978c096ff338/src/encode/types.ts#L119)
+Defined in: [src/encode/types.ts:119](https://github.com/MONOGRID/gainmap-js/blob/36213c8e393f31aeca378244f614057b33fe4d61/src/encode/types.ts#L119)
