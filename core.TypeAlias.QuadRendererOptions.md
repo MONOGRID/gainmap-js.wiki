@@ -4,7 +4,7 @@
 
 > **QuadRendererOptions**\<`TType`, `TMaterial`\> = `object`
 
-Defined in: [src/core/QuadRenderer.ts:60](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/core/QuadRenderer.ts#L60)
+Defined in: [src/core/QuadRenderer.ts:60](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/core/QuadRenderer.ts#L60)
 
 ## Type Parameters
 
@@ -22,7 +22,7 @@ Defined in: [src/core/QuadRenderer.ts:60](https://github.com/MONOGRID/gainmap-js
 
 > **colorSpace**: `ColorSpace`
 
-Defined in: [src/core/QuadRenderer.ts:76](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/core/QuadRenderer.ts#L76)
+Defined in: [src/core/QuadRenderer.ts:76](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/core/QuadRenderer.ts#L76)
 
 ColorSpace of the renderTarget
 
@@ -32,7 +32,7 @@ ColorSpace of the renderTarget
 
 > **height**: `number`
 
-Defined in: [src/core/QuadRenderer.ts:68](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/core/QuadRenderer.ts#L68)
+Defined in: [src/core/QuadRenderer.ts:68](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/core/QuadRenderer.ts#L68)
 
 height of the renderTarget
 
@@ -42,7 +42,7 @@ height of the renderTarget
 
 > **material**: `TMaterial`
 
-Defined in: [src/core/QuadRenderer.ts:80](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/core/QuadRenderer.ts#L80)
+Defined in: [src/core/QuadRenderer.ts:80](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/core/QuadRenderer.ts#L80)
 
 material to use for rendering
 
@@ -52,7 +52,7 @@ material to use for rendering
 
 > `optional` **renderer**: `WebGLRenderer`
 
-Defined in: [src/core/QuadRenderer.ts:84](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/core/QuadRenderer.ts#L84)
+Defined in: [src/core/QuadRenderer.ts:84](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/core/QuadRenderer.ts#L84)
 
 Renderer instance to use
 
@@ -62,7 +62,7 @@ Renderer instance to use
 
 > `optional` **renderTargetOptions**: [`QuadRendererTextureOptions`](../wiki/core.TypeAlias.QuadRendererTextureOptions)
 
-Defined in: [src/core/QuadRenderer.ts:88](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/core/QuadRenderer.ts#L88)
+Defined in: [src/core/QuadRenderer.ts:88](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/core/QuadRenderer.ts#L88)
 
 Additional renderTarget options
 
@@ -72,7 +72,7 @@ Additional renderTarget options
 
 > **type**: `TType`
 
-Defined in: [src/core/QuadRenderer.ts:72](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/core/QuadRenderer.ts#L72)
+Defined in: [src/core/QuadRenderer.ts:72](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/core/QuadRenderer.ts#L72)
 
 TextureDataType of the renderTarget
 
@@ -82,6 +82,6 @@ TextureDataType of the renderTarget
 
 > **width**: `number`
 
-Defined in: [src/core/QuadRenderer.ts:64](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/core/QuadRenderer.ts#L64)
+Defined in: [src/core/QuadRenderer.ts:64](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/core/QuadRenderer.ts#L64)
 
 Width of the render target

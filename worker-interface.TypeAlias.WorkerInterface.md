@@ -4,7 +4,7 @@
 
 > **WorkerInterface** = `object`
 
-Defined in: [src/worker-types.ts:3](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/worker-types.ts#L3)
+Defined in: [src/worker-types.ts:3](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/worker-types.ts#L3)
 
 ## Properties
 
@@ -12,7 +12,7 @@ Defined in: [src/worker-types.ts:3](https://github.com/MONOGRID/gainmap-js/blob/
 
 > **compress**: `object`
 
-Defined in: [src/worker-types.ts:4](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/worker-types.ts#L4)
+Defined in: [src/worker-types.ts:4](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/worker-types.ts#L4)
 
 #### request
 

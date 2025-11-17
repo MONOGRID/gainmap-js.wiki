@@ -4,15 +4,29 @@
 
 > **DecodeParameters** = `object` & [`GainmapDecodingParameters`](../wiki/decode.TypeAlias.GainmapDecodingParameters) & [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata)
 
-Defined in: [src/decode/types.ts:27](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/decode/types.ts#L27)
+Defined in: [src/decode/types.ts:27](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/decode/types.ts#L27)
 
 ## Type Declaration
 
 ### gainMap
 
-> **gainMap**: `Texture`
+> **gainMap**: `Omit`\<`Texture`, `"image"`\> & `object`
 
 An Texture containing the GainMap recovery image
+
+#### Type Declaration
+
+##### image
+
+> **image**: `object`
+
+###### image.height
+
+> **height**: `number`
+
+###### image.width
+
+> **width**: `number`
 
 ### renderer?
 
@@ -28,6 +42,20 @@ Options to use when creating the output renderTarget
 
 ### sdr
 
-> **sdr**: `Texture`
+> **sdr**: `Omit`\<`Texture`, `"image"`\> & `object`
 
 An Texture containing the SDR Rendition
+
+#### Type Declaration
+
+##### image
+
+> **image**: `object`
+
+###### image.height
+
+> **height**: `number`
+
+###### image.width
+
+> **width**: `number`

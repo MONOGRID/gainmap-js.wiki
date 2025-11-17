@@ -4,7 +4,7 @@
 
 > **findTextureMinMax**(`image`, `mode`, `renderer?`): `number`[]
 
-Defined in: [src/encode/find-texture-min-max.ts:88](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/encode/find-texture-min-max.ts#L88)
+Defined in: [src/encode/find-texture-min-max.ts:88](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/encode/find-texture-min-max.ts#L88)
 
 ## Parameters
 

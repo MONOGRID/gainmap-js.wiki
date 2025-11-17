@@ -4,7 +4,7 @@
 
 > **GainmapEncodingParameters** = `object`
 
-Defined in: [src/encode/types.ts:13](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/encode/types.ts#L13)
+Defined in: [src/encode/types.ts:13](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/encode/types.ts#L13)
 
 Parameters used by content Creators in order to create a GainMap
 
@@ -14,7 +14,7 @@ Parameters used by content Creators in order to create a GainMap
 
 > `optional` **gamma**: \[`number`, `number`, `number`\]
 
-Defined in: [src/encode/types.ts:63](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/encode/types.ts#L63)
+Defined in: [src/encode/types.ts:63](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/encode/types.ts#L63)
 
 This is the gamma to apply to the stored map values.
 
@@ -40,7 +40,7 @@ This is the gamma to apply to the stored map values.
 
 > **maxContentBoost**: `number`
 
-Defined in: [src/encode/types.ts:49](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/encode/types.ts#L49)
+Defined in: [src/encode/types.ts:49](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/encode/types.ts#L49)
 
 This value lets the content creator constrain how much brighter an image can get, when shown on an HDR display, relative to the SDR rendition.
 
@@ -61,7 +61,7 @@ Non Logarithmic space
 
 > `optional` **minContentBoost**: `number`
 
-Defined in: [src/encode/types.ts:35](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/encode/types.ts#L35)
+Defined in: [src/encode/types.ts:35](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/encode/types.ts#L35)
 
 This value lets the content creator constrain how much darker an image can get, when shown on an HDR display, relative to the SDR rendition.
 This value is a constant for a particular image.
@@ -86,7 +86,7 @@ Non Logarithmic space
 
 > `optional` **offsetHdr**: \[`number`, `number`, `number`\]
 
-Defined in: [src/encode/types.ts:18](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/encode/types.ts#L18)
+Defined in: [src/encode/types.ts:18](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/encode/types.ts#L18)
 
 This is the offset to apply to the HDR pixel values during gain map generation and application.
 
@@ -102,7 +102,7 @@ This is the offset to apply to the HDR pixel values during gain map generation a
 
 > `optional` **offsetSdr**: \[`number`, `number`, `number`\]
 
-Defined in: [src/encode/types.ts:23](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/encode/types.ts#L23)
+Defined in: [src/encode/types.ts:23](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/encode/types.ts#L23)
 
 This is the offset to apply to the SDR pixel values during gain map generation and application
 

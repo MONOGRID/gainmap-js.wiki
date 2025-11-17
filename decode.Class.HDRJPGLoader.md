@@ -2,7 +2,7 @@
 
 # Class: HDRJPGLoader
 
-Defined in: [src/decode/loaders/HDRJPGLoader.ts:62](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/decode/loaders/HDRJPGLoader.ts#L62)
+Defined in: [src/decode/loaders/HDRJPGLoader.ts:62](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/decode/loaders/HDRJPGLoader.ts#L62)
 
 A Three.js Loader for a JPEG with embedded gainmap metadata.
 
@@ -60,7 +60,7 @@ result.dispose()
 
 > **new HDRJPGLoader**(`renderer?`, `manager?`): `HDRJPGLoader`
 
-Defined in: [src/decode/loaders/LoaderBase.ts:34](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/decode/loaders/LoaderBase.ts#L34)
+Defined in: [src/decode/loaders/LoaderBase.ts:34](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/decode/loaders/LoaderBase.ts#L34)
 
 #### Parameters
 
@@ -86,7 +86,7 @@ Defined in: [src/decode/loaders/LoaderBase.ts:34](https://github.com/MONOGRID/ga
 
 > **load**(`url`, `onLoad?`, `onProgress?`, `onError?`): [`QuadRenderer`](../wiki/core.Class.QuadRenderer)\<`1016`, [`GainMapDecoderMaterial`](../wiki/decode.Class.GainMapDecoderMaterial)\>
 
-Defined in: [src/decode/loaders/HDRJPGLoader.ts:73](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/decode/loaders/HDRJPGLoader.ts#L73)
+Defined in: [src/decode/loaders/HDRJPGLoader.ts:73](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/decode/loaders/HDRJPGLoader.ts#L73)
 
 Loads a JPEG containing gain map metadata
 Renders a normal SDR image if gainmap data is not found
@@ -131,7 +131,7 @@ Error callback
 
 > **setRenderer**(`renderer`): `HDRJPGLoader`
 
-Defined in: [src/decode/loaders/LoaderBase.ts:46](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/decode/loaders/LoaderBase.ts#L46)
+Defined in: [src/decode/loaders/LoaderBase.ts:46](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/decode/loaders/LoaderBase.ts#L46)
 
 Specify the renderer to use when rendering the gain map
 
@@ -155,7 +155,7 @@ Specify the renderer to use when rendering the gain map
 
 > **setRenderTargetOptions**(`options`): `HDRJPGLoader`
 
-Defined in: [src/decode/loaders/LoaderBase.ts:57](https://github.com/MONOGRID/gainmap-js/blob/1f545abaddd666d09561c7ff6587218f474e34b0/src/decode/loaders/LoaderBase.ts#L57)
+Defined in: [src/decode/loaders/LoaderBase.ts:57](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/decode/loaders/LoaderBase.ts#L57)
 
 Specify the renderTarget options to use when rendering the gain map
 
