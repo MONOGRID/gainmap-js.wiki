@@ -4,7 +4,7 @@
 
 > **decodeJPEGMetadata**(`file`): `Promise`\<\{ `errorMessage`: `any`; `gainMap`: `any`; `metadata`: `string` \| `ArrayBuffer` \| `Int8Array`\<`ArrayBufferLike`\> \| `Uint8Array`\<`ArrayBufferLike`\> \| `Uint8ClampedArray`\<`ArrayBufferLike`\>; `parsedMetadata`: [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata); `sdr`: `any`; `success`: `boolean`; \}\>
 
-Defined in: [src/libultrahdr/decode-jpeg-metadata.ts:24](https://github.com/MONOGRID/gainmap-js/blob/36213c8e393f31aeca378244f614057b33fe4d61/src/libultrahdr/decode-jpeg-metadata.ts#L24)
+Defined in: [src/libultrahdr/decode-jpeg-metadata.ts:24](https://github.com/MONOGRID/gainmap-js/blob/eab38114912297a5a1e2f22a5f4aa9439f631a63/src/libultrahdr/decode-jpeg-metadata.ts#L24)
 
 Decodes a JPEG file with an embedded Gainmap and XMP Metadata (aka JPEG-R)
 

@@ -4,7 +4,7 @@
 
 > **decode**(`params`): [`QuadRenderer`](../wiki/core.Class.QuadRenderer)\<`1016`\>
 
-Defined in: [src/decode/webgl/decode.ts:71](https://github.com/MONOGRID/gainmap-js/blob/36213c8e393f31aeca378244f614057b33fe4d61/src/decode/webgl/decode.ts#L71)
+Defined in: [src/decode/webgl/decode.ts:71](https://github.com/MONOGRID/gainmap-js/blob/eab38114912297a5a1e2f22a5f4aa9439f631a63/src/decode/webgl/decode.ts#L71)
 
 Decodes a gain map using a WebGL RenderTarget
 
