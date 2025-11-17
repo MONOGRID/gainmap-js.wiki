@@ -4,7 +4,7 @@
 
 > **getLibrary**(): `Promise`\<[`MainModule`](../wiki/libultrahdr.Interface.MainModule)\>
 
-Defined in: [src/libultrahdr/library.ts:14](https://github.com/MONOGRID/gainmap-js/blob/2ba3a09162a0e154d26d535af7a986d06194a449/src/libultrahdr/library.ts#L14)
+Defined in: [src/libultrahdr/library.ts:14](https://github.com/MONOGRID/gainmap-js/blob/a3ba7881fc16f17375270938322c514cfb0f635b/src/libultrahdr/library.ts#L14)
 
 Instances the WASM module and returns it, only one module will be created upon multiple calls.
 

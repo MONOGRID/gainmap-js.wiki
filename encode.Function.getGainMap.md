@@ -4,7 +4,7 @@
 
 > **getGainMap**(`params`): [`QuadRenderer`](../wiki/core.Class.QuadRenderer)\<`1009`, [`GainMapEncoderMaterial`](../wiki/encode.Class.GainMapEncoderMaterial)\>
 
-Defined in: [src/encode/get-gainmap.ts:17](https://github.com/MONOGRID/gainmap-js/blob/2ba3a09162a0e154d26d535af7a986d06194a449/src/encode/get-gainmap.ts#L17)
+Defined in: [src/encode/get-gainmap.ts:17](https://github.com/MONOGRID/gainmap-js/blob/a3ba7881fc16f17375270938322c514cfb0f635b/src/encode/get-gainmap.ts#L17)
 
 ## Parameters
 
