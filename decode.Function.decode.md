@@ -4,15 +4,15 @@
 
 > **decode**(`params`): [`QuadRenderer`](../wiki/core.Class.QuadRenderer)\<`1016`\>
 
-Defined in: [src/decode/decode.ts:66](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/decode/decode.ts#L66)
+Defined in: [src/decode/webgl/decode.ts:71](https://github.com/MONOGRID/gainmap-js/blob/0d85becd0e8b79fc5adfb5bbd757e35e032ee77e/src/decode/webgl/decode.ts#L71)
 
-Decodes a gain map using a WebGLRenderTarget
+Decodes a gain map using a WebGL RenderTarget
 
 ## Parameters
 
 ### params
 
-[`DecodeParameters`](../wiki/decode.TypeAlias.DecodeParameters)
+[`DecodeParametersWithRenderer`](../wiki/decode.TypeAlias.DecodeParametersWithRenderer)\<`WebGLRenderer`\>
 
 ## Returns
 
@@ -43,7 +43,7 @@ const gainMap = await textureLoader.loadAsync('gainmap.jpg')
 // load metadata
 const metadata = await (await fetch('metadata.json')).json()
 
-const result = await decode({
+const result = decode({
   sdr,
   gainMap,
   // this allows to use `result.renderTarget.texture` directly

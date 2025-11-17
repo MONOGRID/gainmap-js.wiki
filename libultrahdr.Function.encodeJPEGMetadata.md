@@ -4,7 +4,7 @@
 
 > **encodeJPEGMetadata**(`encodingResult`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/libultrahdr/encode-jpeg-metadata.ts:83](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/libultrahdr/encode-jpeg-metadata.ts#L83)
+Defined in: [src/libultrahdr/encode-jpeg-metadata.ts:83](https://github.com/MONOGRID/gainmap-js/blob/0d85becd0e8b79fc5adfb5bbd757e35e032ee77e/src/libultrahdr/encode-jpeg-metadata.ts#L83)
 
 Encapsulates a Gainmap into a single JPEG file (aka: JPEG-R) with the base map
 as the sdr visualization and the gainMap encoded into a MPF (Multi-Picture Format) tag.
@@ -33,7 +33,7 @@ const loader = new EXRLoader()
 const image = await loader.loadAsync('image.exr')
 
 // find RAW RGB Max value of a texture
-const textureMax = await findTextureMinMax(image)
+const textureMax = findTextureMinMax(image)
 
 // Encode the gainmap
 const encodingResult = encode({

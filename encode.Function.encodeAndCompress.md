@@ -4,7 +4,7 @@
 
 > **encodeAndCompress**(`params`): `Promise`\<\{ `gainMap`: [`CompressedImage`](../wiki/encode.TypeAlias.CompressedImage); `gainMapMax`: \[`number`, `number`, `number`\]; `gainMapMin`: \[`number`, `number`, `number`\]; `gamma`: \[`number`, `number`, `number`\]; `getMetadata`: () => [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata); `hdr`: `DataTexture`; `hdrCapacityMax`: `number`; `hdrCapacityMin`: `number`; `offsetHdr`: \[`number`, `number`, `number`\]; `offsetSdr`: \[`number`, `number`, `number`\]; `rawGainMap`: `Uint8ClampedArray`\<`ArrayBufferLike`\>; `rawSDR`: `Uint8ClampedArray`\<`ArrayBufferLike`\>; `sdr`: [`CompressedImage`](../wiki/encode.TypeAlias.CompressedImage); \}\>
 
-Defined in: [src/encode/encode-and-compress.ts:50](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/encode/encode-and-compress.ts#L50)
+Defined in: [src/encode/encode-and-compress.ts:50](https://github.com/MONOGRID/gainmap-js/blob/0d85becd0e8b79fc5adfb5bbd757e35e032ee77e/src/encode/encode-and-compress.ts#L50)
 
 Encodes a Gainmap starting from an HDR file into compressed file formats (`image/jpeg`, `image/webp` or `image/png`).
 
@@ -40,7 +40,7 @@ const loader = new EXRLoader()
 const image = await loader.loadAsync('image.exr')
 
 // find RAW RGB Max value of a texture
-const textureMax = await findTextureMinMax(image)
+const textureMax = findTextureMinMax(image)
 
 // Encode the gainmap
 const encodingResult = await encodeAndCompress({

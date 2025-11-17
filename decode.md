@@ -4,7 +4,6 @@
 
 ## Decoding Functions
 
-- [DecodeParameters](../wiki/decode.TypeAlias.DecodeParameters)
 - [decode](../wiki/decode.Function.decode)
 - [extractGainmapFromJPEG](../wiki/decode.Function.extractGainmapFromJPEG)
 
@@ -18,6 +17,12 @@
 - [GainMapDecoderMaterial](../wiki/decode.Class.GainMapDecoderMaterial)
 
 ## Other
+
+### Constructor
+
+Re-exports [Constructor](../wiki/core.TypeAlias.Constructor)
+
+***
 
 ### GainMapMetadata
 
@@ -52,7 +57,3 @@ Re-exports [QuadRendererTextureOptions](../wiki/core.TypeAlias.QuadRendererTextu
 ### TextureDataTypeToBufferType
 
 Re-exports [TextureDataTypeToBufferType](../wiki/core.TypeAlias.TextureDataTypeToBufferType)
-
-## Specs
-
-- [GainmapDecodingParameters](../wiki/decode.TypeAlias.GainmapDecodingParameters)

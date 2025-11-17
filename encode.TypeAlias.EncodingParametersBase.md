@@ -4,7 +4,7 @@
 
 > **EncodingParametersBase** = [`GainmapEncodingParameters`](../wiki/encode.TypeAlias.GainmapEncodingParameters) & `object`
 
-Defined in: [src/encode/types.ts:72](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/encode/types.ts#L72)
+Defined in: [src/encode/types.ts:73](https://github.com/MONOGRID/gainmap-js/blob/0d85becd0e8b79fc5adfb5bbd757e35e032ee77e/src/encode/types.ts#L73)
 
 Parameters used to Encode a GainMap
 
@@ -12,7 +12,7 @@ Parameters used to Encode a GainMap
 
 ### image
 
-> **image**: `EXR` \| `RGBE` \| `DataTexture`
+> **image**: `EXR` \| `RGBE` \| `HDR` \| `DataTexture`
 
 Input image for encoding, must be an HDR image
 

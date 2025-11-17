@@ -29,6 +29,12 @@
 
 ## Other
 
+### Constructor
+
+Re-exports [Constructor](../wiki/core.TypeAlias.Constructor)
+
+***
+
 ### GainMapMetadata
 
 Re-exports [GainMapMetadata](../wiki/core.TypeAlias.GainMapMetadata)

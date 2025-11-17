@@ -8,6 +8,7 @@
 
 ## Other
 
+- [Constructor](../wiki/core.TypeAlias.Constructor)
 - [QuadRendererOptions](../wiki/core.TypeAlias.QuadRendererOptions)
 - [QuadRendererTextureOptions](../wiki/core.TypeAlias.QuadRendererTextureOptions)
 

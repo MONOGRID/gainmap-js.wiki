@@ -1,0 +1,126 @@
+[@monogrid/gainmap-js](../wiki/modules) / decode/webgpu
+
+# decode/webgpu
+
+## Core
+
+- [QuadRenderer](../wiki/decode.webgpu.Class.QuadRenderer)
+
+## Decoding Functions
+
+- [decode](../wiki/decode.webgpu.Function.decode)
+
+## Loaders
+
+- [GainMapLoader](../wiki/decode.webgpu.Class.GainMapLoader)
+- [HDRJPGLoader](../wiki/decode.webgpu.Class.HDRJPGLoader)
+
+## Materials
+
+- [GainMapDecoderMaterial](../wiki/decode.webgpu.Class.GainMapDecoderMaterial)
+
+## Other
+
+### Constructor
+
+Re-exports [Constructor](../wiki/core.TypeAlias.Constructor)
+
+***
+
+### createDecodeFunction
+
+Re-exports [createDecodeFunction](../wiki/decode.Function.createDecodeFunction)
+
+***
+
+### DecodeConfig
+
+Re-exports [DecodeConfig](../wiki/decode.Interface.DecodeConfig)
+
+***
+
+### DecodeParameters
+
+Re-exports [DecodeParameters](../wiki/decode.TypeAlias.DecodeParameters)
+
+***
+
+### DecodeParametersWithRenderer
+
+Re-exports [DecodeParametersWithRenderer](../wiki/decode.TypeAlias.DecodeParametersWithRenderer)
+
+***
+
+### extractGainmapFromJPEG
+
+Re-exports [extractGainmapFromJPEG](../wiki/decode.Function.extractGainmapFromJPEG)
+
+***
+
+### extractXMP
+
+Re-exports [extractXMP](../wiki/decode.Function.extractXMP)
+
+***
+
+### GainmapDecodingParameters
+
+Re-exports [GainmapDecodingParameters](../wiki/decode.TypeAlias.GainmapDecodingParameters)
+
+***
+
+### GainMapMetadata
+
+Re-exports [GainMapMetadata](../wiki/core.TypeAlias.GainMapMetadata)
+
+***
+
+### GainMapNotFoundError
+
+Re-exports [GainMapNotFoundError](../wiki/decode.Class.GainMapNotFoundError)
+
+***
+
+### JPEGRLoader
+
+Renames and re-exports [HDRJPGLoader](../wiki/decode.webgpu.Class.HDRJPGLoader)
+
+***
+
+### LoaderBaseConfig
+
+Re-exports [LoaderBaseConfig](../wiki/decode.Interface.LoaderBaseConfig)
+
+***
+
+### LoaderBaseShared
+
+Re-exports [LoaderBaseShared](../wiki/decode.Class.LoaderBaseShared)
+
+***
+
+### MPFExtractor
+
+Re-exports [MPFExtractor](../wiki/decode.Class.MPFExtractor)
+
+***
+
+### MPFExtractorOptions
+
+Re-exports [MPFExtractorOptions](../wiki/decode.TypeAlias.MPFExtractorOptions)
+
+***
+
+### QuadRendererTextureOptions
+
+Re-exports [QuadRendererTextureOptions](../wiki/core.TypeAlias.QuadRendererTextureOptions)
+
+***
+
+### XMPMetadataNotFoundError
+
+Re-exports [XMPMetadataNotFoundError](../wiki/decode.Class.XMPMetadataNotFoundError)
+
+## Utility
+
+- [TextureDataTypeToBufferType](../wiki/decode.webgpu.TypeAlias.TextureDataTypeToBufferType)

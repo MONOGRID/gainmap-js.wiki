@@ -4,7 +4,7 @@
 
 > **getDataTexture**(`image`): `DataTexture`
 
-Defined in: [src/core/get-data-texture.ts:13](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/core/get-data-texture.ts#L13)
+Defined in: [src/core/get-data-texture.ts:14](https://github.com/MONOGRID/gainmap-js/blob/0d85becd0e8b79fc5adfb5bbd757e35e032ee77e/src/core/get-data-texture.ts#L14)
 
 Utility function to obtain a `DataTexture` from various input formats
 
@@ -12,7 +12,7 @@ Utility function to obtain a `DataTexture` from various input formats
 
 ### image
 
-`DataTexture` | `EXR` | `RGBE`
+`DataTexture` | `EXR` | `RGBE` | `HDR`
 
 ## Returns
 

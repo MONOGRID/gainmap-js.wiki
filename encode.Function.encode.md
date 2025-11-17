@@ -4,7 +4,7 @@
 
 > **encode**(`params`): `object`
 
-Defined in: [src/encode/encode.ts:60](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/encode/encode.ts#L60)
+Defined in: [src/encode/encode.ts:60](https://github.com/MONOGRID/gainmap-js/blob/0d85becd0e8b79fc5adfb5bbd757e35e032ee77e/src/encode/encode.ts#L60)
 
 Encodes a Gainmap starting from an HDR file.
 
@@ -65,7 +65,7 @@ const loader = new EXRLoader()
 const image = await loader.loadAsync('image.exr')
 
 // find RAW RGB Max value of a texture
-const textureMax = await findTextureMinMax(image)
+const textureMax = findTextureMinMax(image)
 
 // Encode the gainmap
 const encodingResult = encode({

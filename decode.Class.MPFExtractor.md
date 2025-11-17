@@ -2,7 +2,7 @@
 
 # Class: MPFExtractor
 
-Defined in: [src/decode/utils/MPFExtractor.ts:28](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/decode/utils/MPFExtractor.ts#L28)
+Defined in: [src/decode/shared/utils/MPFExtractor.ts:28](https://github.com/MONOGRID/gainmap-js/blob/0d85becd0e8b79fc5adfb5bbd757e35e032ee77e/src/decode/shared/utils/MPFExtractor.ts#L28)
 
 MPF Extractor (Multi Picture Format Extractor)
 By Henrik S Nilsson 2019
@@ -20,7 +20,7 @@ Kudos to: Phil Harvey (exiftool), Jaume Sanchez (android-lens-blur-depth-extract
 
 > **new MPFExtractor**(`options?`): `MPFExtractor`
 
-Defined in: [src/decode/utils/MPFExtractor.ts:31](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/decode/utils/MPFExtractor.ts#L31)
+Defined in: [src/decode/shared/utils/MPFExtractor.ts:31](https://github.com/MONOGRID/gainmap-js/blob/0d85becd0e8b79fc5adfb5bbd757e35e032ee77e/src/decode/shared/utils/MPFExtractor.ts#L31)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [src/decode/utils/MPFExtractor.ts:31](https://github.com/MONOGRID/ga
 
 > **options**: [`MPFExtractorOptions`](../wiki/decode.TypeAlias.MPFExtractorOptions)
 
-Defined in: [src/decode/utils/MPFExtractor.ts:29](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/decode/utils/MPFExtractor.ts#L29)
+Defined in: [src/decode/shared/utils/MPFExtractor.ts:29](https://github.com/MONOGRID/gainmap-js/blob/0d85becd0e8b79fc5adfb5bbd757e35e032ee77e/src/decode/shared/utils/MPFExtractor.ts#L29)
 
 ## Methods
 
@@ -46,7 +46,7 @@ Defined in: [src/decode/utils/MPFExtractor.ts:29](https://github.com/MONOGRID/ga
 
 > **extract**(`imageArrayBuffer`): `Promise`\<`Blob`[]\>
 
-Defined in: [src/decode/utils/MPFExtractor.ts:39](https://github.com/MONOGRID/gainmap-js/blob/244748216866a40c1e424bfff9084eb169523296/src/decode/utils/MPFExtractor.ts#L39)
+Defined in: [src/decode/shared/utils/MPFExtractor.ts:39](https://github.com/MONOGRID/gainmap-js/blob/0d85becd0e8b79fc5adfb5bbd757e35e032ee77e/src/decode/shared/utils/MPFExtractor.ts#L39)
 
 #### Parameters
 
