@@ -4,7 +4,7 @@
 
 > **CompressOptions** = `object`
 
-Defined in: [src/encode/types.ts:129](https://github.com/MONOGRID/gainmap-js/blob/a3ba7881fc16f17375270938322c514cfb0f635b/src/encode/types.ts#L129)
+Defined in: [src/encode/types.ts:129](https://github.com/MONOGRID/gainmap-js/blob/49da929164c38265bd9ed97b332ea3d85aaa0e5e/src/encode/types.ts#L129)
 
 Options for compressing a RAW RGBA image into the specified mimeType
 
@@ -14,7 +14,7 @@ Options for compressing a RAW RGBA image into the specified mimeType
 
 > `optional` **flipY**: `boolean`
 
-Defined in: [src/encode/types.ts:141](https://github.com/MONOGRID/gainmap-js/blob/a3ba7881fc16f17375270938322c514cfb0f635b/src/encode/types.ts#L141)
+Defined in: [src/encode/types.ts:141](https://github.com/MONOGRID/gainmap-js/blob/49da929164c38265bd9ed97b332ea3d85aaa0e5e/src/encode/types.ts#L141)
 
 FlipY of the encoding process
 
@@ -24,7 +24,7 @@ FlipY of the encoding process
 
 > **mimeType**: [`CompressionMimeType`](../wiki/encode.TypeAlias.CompressionMimeType)
 
-Defined in: [src/encode/types.ts:133](https://github.com/MONOGRID/gainmap-js/blob/a3ba7881fc16f17375270938322c514cfb0f635b/src/encode/types.ts#L133)
+Defined in: [src/encode/types.ts:133](https://github.com/MONOGRID/gainmap-js/blob/49da929164c38265bd9ed97b332ea3d85aaa0e5e/src/encode/types.ts#L133)
 
 The mimeType of the output
 
@@ -34,6 +34,6 @@ The mimeType of the output
 
 > `optional` **quality**: `number`
 
-Defined in: [src/encode/types.ts:137](https://github.com/MONOGRID/gainmap-js/blob/a3ba7881fc16f17375270938322c514cfb0f635b/src/encode/types.ts#L137)
+Defined in: [src/encode/types.ts:137](https://github.com/MONOGRID/gainmap-js/blob/49da929164c38265bd9ed97b332ea3d85aaa0e5e/src/encode/types.ts#L137)
 
 Encoding quality [0-1]
