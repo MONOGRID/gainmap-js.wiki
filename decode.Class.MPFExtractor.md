@@ -2,7 +2,7 @@
 
 # Class: MPFExtractor
 
-Defined in: [src/decode/shared/utils/MPFExtractor.ts:28](https://github.com/MONOGRID/gainmap-js/blob/eab38114912297a5a1e2f22a5f4aa9439f631a63/src/decode/shared/utils/MPFExtractor.ts#L28)
+Defined in: [src/decode/shared/utils/MPFExtractor.ts:28](https://github.com/MONOGRID/gainmap-js/blob/2ba3a09162a0e154d26d535af7a986d06194a449/src/decode/shared/utils/MPFExtractor.ts#L28)
 
 MPF Extractor (Multi Picture Format Extractor)
 By Henrik S Nilsson 2019
@@ -20,7 +20,7 @@ Kudos to: Phil Harvey (exiftool), Jaume Sanchez (android-lens-blur-depth-extract
 
 > **new MPFExtractor**(`options?`): `MPFExtractor`
 
-Defined in: [src/decode/shared/utils/MPFExtractor.ts:31](https://github.com/MONOGRID/gainmap-js/blob/eab38114912297a5a1e2f22a5f4aa9439f631a63/src/decode/shared/utils/MPFExtractor.ts#L31)
+Defined in: [src/decode/shared/utils/MPFExtractor.ts:31](https://github.com/MONOGRID/gainmap-js/blob/2ba3a09162a0e154d26d535af7a986d06194a449/src/decode/shared/utils/MPFExtractor.ts#L31)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [src/decode/shared/utils/MPFExtractor.ts:31](https://github.com/MONO
 
 > **options**: [`MPFExtractorOptions`](../wiki/decode.TypeAlias.MPFExtractorOptions)
 
-Defined in: [src/decode/shared/utils/MPFExtractor.ts:29](https://github.com/MONOGRID/gainmap-js/blob/eab38114912297a5a1e2f22a5f4aa9439f631a63/src/decode/shared/utils/MPFExtractor.ts#L29)
+Defined in: [src/decode/shared/utils/MPFExtractor.ts:29](https://github.com/MONOGRID/gainmap-js/blob/2ba3a09162a0e154d26d535af7a986d06194a449/src/decode/shared/utils/MPFExtractor.ts#L29)
 
 ## Methods
 
@@ -46,7 +46,7 @@ Defined in: [src/decode/shared/utils/MPFExtractor.ts:29](https://github.com/MONO
 
 > **extract**(`imageArrayBuffer`): `Promise`\<`Blob`[]\>
 
-Defined in: [src/decode/shared/utils/MPFExtractor.ts:39](https://github.com/MONOGRID/gainmap-js/blob/eab38114912297a5a1e2f22a5f4aa9439f631a63/src/decode/shared/utils/MPFExtractor.ts#L39)
+Defined in: [src/decode/shared/utils/MPFExtractor.ts:39](https://github.com/MONOGRID/gainmap-js/blob/2ba3a09162a0e154d26d535af7a986d06194a449/src/decode/shared/utils/MPFExtractor.ts#L39)
 
 #### Parameters
 
