@@ -4,7 +4,7 @@
 
 > **PromiseWorkerType** = `object`
 
-Defined in: [src/worker-types.ts:26](https://github.com/MONOGRID/gainmap-js/blob/49da929164c38265bd9ed97b332ea3d85aaa0e5e/src/worker-types.ts#L26)
+Defined in: [src/worker-types.ts:26](https://github.com/MONOGRID/gainmap-js/blob/3e6c762c21307934797129bb6f89570cbe57a2a1/src/worker-types.ts#L26)
 
 ## Properties
 
@@ -12,7 +12,7 @@ Defined in: [src/worker-types.ts:26](https://github.com/MONOGRID/gainmap-js/blob
 
 > **postMessage**: (`message`, `transferables?`) => `Promise`\<`any`\>
 
-Defined in: [src/worker-types.ts:28](https://github.com/MONOGRID/gainmap-js/blob/49da929164c38265bd9ed97b332ea3d85aaa0e5e/src/worker-types.ts#L28)
+Defined in: [src/worker-types.ts:28](https://github.com/MONOGRID/gainmap-js/blob/3e6c762c21307934797129bb6f89570cbe57a2a1/src/worker-types.ts#L28)
 
 #### Parameters
 

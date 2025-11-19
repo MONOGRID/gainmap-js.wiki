@@ -4,6 +4,6 @@
 
 > **HDRRawImageBuffer** = `EXR`\[`"data"`\] \| `RGBE`\[`"data"`\]
 
-Defined in: [src/encode/types.ts:109](https://github.com/MONOGRID/gainmap-js/blob/49da929164c38265bd9ed97b332ea3d85aaa0e5e/src/encode/types.ts#L109)
+Defined in: [src/encode/types.ts:109](https://github.com/MONOGRID/gainmap-js/blob/3e6c762c21307934797129bb6f89570cbe57a2a1/src/encode/types.ts#L109)
 
 Accepted HDR image buffers, definitions coming from the THREE.js Library types
