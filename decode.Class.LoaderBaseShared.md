@@ -2,7 +2,7 @@
 
 # Abstract Class: LoaderBaseShared\<TRenderer, TQuadRenderer, TMaterial, TUrl\>
 
-Defined in: [src/decode/shared/Loader.ts:41](https://github.com/MONOGRID/gainmap-js/blob/3e6c762c21307934797129bb6f89570cbe57a2a1/src/decode/shared/Loader.ts#L41)
+Defined in: [src/decode/shared/Loader.ts:41](https://github.com/MONOGRID/gainmap-js/blob/a0e1c8167e4c1a1c1b4ed4a1519ecf69cd04a916/src/decode/shared/Loader.ts#L41)
 
 Shared base class for loaders that extracts common logic
 
@@ -34,7 +34,7 @@ Shared base class for loaders that extracts common logic
 
 > **new LoaderBaseShared**\<`TRenderer`, `TQuadRenderer`, `TMaterial`, `TUrl`\>(`config`, `manager?`): `LoaderBaseShared`\<`TRenderer`, `TQuadRenderer`, `TMaterial`, `TUrl`\>
 
-Defined in: [src/decode/shared/Loader.ts:47](https://github.com/MONOGRID/gainmap-js/blob/3e6c762c21307934797129bb6f89570cbe57a2a1/src/decode/shared/Loader.ts#L47)
+Defined in: [src/decode/shared/Loader.ts:47](https://github.com/MONOGRID/gainmap-js/blob/a0e1c8167e4c1a1c1b4ed4a1519ecf69cd04a916/src/decode/shared/Loader.ts#L47)
 
 #### Parameters
 
@@ -60,7 +60,7 @@ Defined in: [src/decode/shared/Loader.ts:47](https://github.com/MONOGRID/gainmap
 
 > `protected` **\_config**: [`LoaderBaseConfig`](../wiki/decode.Interface.LoaderBaseConfig)\<`TRenderer`, `TQuadRenderer`, `TMaterial`\>
 
-Defined in: [src/decode/shared/Loader.ts:45](https://github.com/MONOGRID/gainmap-js/blob/3e6c762c21307934797129bb6f89570cbe57a2a1/src/decode/shared/Loader.ts#L45)
+Defined in: [src/decode/shared/Loader.ts:45](https://github.com/MONOGRID/gainmap-js/blob/a0e1c8167e4c1a1c1b4ed4a1519ecf69cd04a916/src/decode/shared/Loader.ts#L45)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [src/decode/shared/Loader.ts:45](https://github.com/MONOGRID/gainmap
 
 > `protected` **\_internalLoadingManager**: `LoadingManager`
 
-Defined in: [src/decode/shared/Loader.ts:44](https://github.com/MONOGRID/gainmap-js/blob/3e6c762c21307934797129bb6f89570cbe57a2a1/src/decode/shared/Loader.ts#L44)
+Defined in: [src/decode/shared/Loader.ts:44](https://github.com/MONOGRID/gainmap-js/blob/a0e1c8167e4c1a1c1b4ed4a1519ecf69cd04a916/src/decode/shared/Loader.ts#L44)
 
 ## Methods
 
@@ -76,7 +76,7 @@ Defined in: [src/decode/shared/Loader.ts:44](https://github.com/MONOGRID/gainmap
 
 > `protected` **createTextures**(`sdrImage`, `gainMapImage`, `needsFlip`): `object`
 
-Defined in: [src/decode/shared/Loader.ts:121](https://github.com/MONOGRID/gainmap-js/blob/3e6c762c21307934797129bb6f89570cbe57a2a1/src/decode/shared/Loader.ts#L121)
+Defined in: [src/decode/shared/Loader.ts:121](https://github.com/MONOGRID/gainmap-js/blob/a0e1c8167e4c1a1c1b4ed4a1519ecf69cd04a916/src/decode/shared/Loader.ts#L121)
 
 #### Parameters
 
@@ -110,7 +110,7 @@ Defined in: [src/decode/shared/Loader.ts:121](https://github.com/MONOGRID/gainma
 
 > `protected` **prepareQuadRenderer**(): `TQuadRenderer`
 
-Defined in: [src/decode/shared/Loader.ts:64](https://github.com/MONOGRID/gainmap-js/blob/3e6c762c21307934797129bb6f89570cbe57a2a1/src/decode/shared/Loader.ts#L64)
+Defined in: [src/decode/shared/Loader.ts:64](https://github.com/MONOGRID/gainmap-js/blob/a0e1c8167e4c1a1c1b4ed4a1519ecf69cd04a916/src/decode/shared/Loader.ts#L64)
 
 #### Returns
 
@@ -122,7 +122,7 @@ Defined in: [src/decode/shared/Loader.ts:64](https://github.com/MONOGRID/gainmap
 
 > `protected` **processImages**(`sdrBuffer`, `gainMapBuffer?`, `imageOrientation?`): `Promise`\<\{ `gainMapImage`: `HTMLImageElement` \| `ImageBitmap` \| `undefined`; `needsFlip`: `boolean`; `sdrImage`: `HTMLImageElement` \| `ImageBitmap`; \}\>
 
-Defined in: [src/decode/shared/Loader.ts:93](https://github.com/MONOGRID/gainmap-js/blob/3e6c762c21307934797129bb6f89570cbe57a2a1/src/decode/shared/Loader.ts#L93)
+Defined in: [src/decode/shared/Loader.ts:93](https://github.com/MONOGRID/gainmap-js/blob/a0e1c8167e4c1a1c1b4ed4a1519ecf69cd04a916/src/decode/shared/Loader.ts#L93)
 
 #### Parameters
 
@@ -148,7 +148,7 @@ Defined in: [src/decode/shared/Loader.ts:93](https://github.com/MONOGRID/gainmap
 
 > **setRenderer**(`renderer`): `LoaderBaseShared`\<`TRenderer`, `TQuadRenderer`, `TMaterial`, `TUrl`\>
 
-Defined in: [src/decode/shared/Loader.ts:54](https://github.com/MONOGRID/gainmap-js/blob/3e6c762c21307934797129bb6f89570cbe57a2a1/src/decode/shared/Loader.ts#L54)
+Defined in: [src/decode/shared/Loader.ts:54](https://github.com/MONOGRID/gainmap-js/blob/a0e1c8167e4c1a1c1b4ed4a1519ecf69cd04a916/src/decode/shared/Loader.ts#L54)
 
 #### Parameters
 
@@ -166,7 +166,7 @@ Defined in: [src/decode/shared/Loader.ts:54](https://github.com/MONOGRID/gainmap
 
 > **setRenderTargetOptions**(`options`): `LoaderBaseShared`\<`TRenderer`, `TQuadRenderer`, `TMaterial`, `TUrl`\>
 
-Defined in: [src/decode/shared/Loader.ts:59](https://github.com/MONOGRID/gainmap-js/blob/3e6c762c21307934797129bb6f89570cbe57a2a1/src/decode/shared/Loader.ts#L59)
+Defined in: [src/decode/shared/Loader.ts:59](https://github.com/MONOGRID/gainmap-js/blob/a0e1c8167e4c1a1c1b4ed4a1519ecf69cd04a916/src/decode/shared/Loader.ts#L59)
 
 #### Parameters
 
@@ -184,7 +184,7 @@ Defined in: [src/decode/shared/Loader.ts:59](https://github.com/MONOGRID/gainmap
 
 > `protected` **updateQuadRenderer**(`quadRenderer`, `sdrImage`, `gainMap`, `sdr`, `metadata`): `void`
 
-Defined in: [src/decode/shared/Loader.ts:155](https://github.com/MONOGRID/gainmap-js/blob/3e6c762c21307934797129bb6f89570cbe57a2a1/src/decode/shared/Loader.ts#L155)
+Defined in: [src/decode/shared/Loader.ts:155](https://github.com/MONOGRID/gainmap-js/blob/a0e1c8167e4c1a1c1b4ed4a1519ecf69cd04a916/src/decode/shared/Loader.ts#L155)
 
 #### Parameters
 

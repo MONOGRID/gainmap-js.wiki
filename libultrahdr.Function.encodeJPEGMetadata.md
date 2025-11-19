@@ -4,7 +4,7 @@
 
 > **encodeJPEGMetadata**(`encodingResult`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/libultrahdr/encode-jpeg-metadata.ts:83](https://github.com/MONOGRID/gainmap-js/blob/3e6c762c21307934797129bb6f89570cbe57a2a1/src/libultrahdr/encode-jpeg-metadata.ts#L83)
+Defined in: [src/libultrahdr/encode-jpeg-metadata.ts:83](https://github.com/MONOGRID/gainmap-js/blob/a0e1c8167e4c1a1c1b4ed4a1519ecf69cd04a916/src/libultrahdr/encode-jpeg-metadata.ts#L83)
 
 Encapsulates a Gainmap into a single JPEG file (aka: JPEG-R) with the base map
 as the sdr visualization and the gainMap encoded into a MPF (Multi-Picture Format) tag.
