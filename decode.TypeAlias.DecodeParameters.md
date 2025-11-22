@@ -4,7 +4,7 @@
 
 > **DecodeParameters** = `object` & [`GainmapDecodingParameters`](../wiki/decode.TypeAlias.GainmapDecodingParameters) & [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata)
 
-Defined in: [src/decode/shared/types.ts:24](https://github.com/MONOGRID/gainmap-js/blob/a0e1c8167e4c1a1c1b4ed4a1519ecf69cd04a916/src/decode/shared/types.ts#L24)
+Defined in: [src/decode/shared/types.ts:24](https://github.com/MONOGRID/gainmap-js/blob/00b6e43f2ada89e39d76491017ff173574a20873/src/decode/shared/types.ts#L24)
 
 Parameters for generic decoding
 

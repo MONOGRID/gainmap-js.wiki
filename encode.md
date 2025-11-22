@@ -41,6 +41,12 @@ Re-exports [GainMapMetadata](../wiki/core.TypeAlias.GainMapMetadata)
 
 ***
 
+### GainMapMetadataExtended
+
+Re-exports [GainMapMetadataExtended](../wiki/core.TypeAlias.GainMapMetadataExtended)
+
+***
+
 ### QuadRendererTextureOptions
 
 Re-exports [QuadRendererTextureOptions](../wiki/core.TypeAlias.QuadRendererTextureOptions)

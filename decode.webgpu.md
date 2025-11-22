@@ -75,6 +75,12 @@ Re-exports [GainMapMetadata](../wiki/core.TypeAlias.GainMapMetadata)
 
 ***
 
+### GainMapMetadataExtended
+
+Re-exports [GainMapMetadataExtended](../wiki/core.TypeAlias.GainMapMetadataExtended)
+
+***
+
 ### GainMapNotFoundError
 
 Re-exports [GainMapNotFoundError](../wiki/decode.Class.GainMapNotFoundError)

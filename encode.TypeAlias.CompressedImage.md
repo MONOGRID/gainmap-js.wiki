@@ -4,7 +4,7 @@
 
 > **CompressedImage** = `object`
 
-Defined in: [src/encode/types.ts:150](https://github.com/MONOGRID/gainmap-js/blob/a0e1c8167e4c1a1c1b4ed4a1519ecf69cd04a916/src/encode/types.ts#L150)
+Defined in: [src/encode/types.ts:150](https://github.com/MONOGRID/gainmap-js/blob/00b6e43f2ada89e39d76491017ff173574a20873/src/encode/types.ts#L150)
 
 Data structure representing a compressed image with a mimeType
 
@@ -12,9 +12,9 @@ Data structure representing a compressed image with a mimeType
 
 ### data
 
-> **data**: `Uint8Array`
+> **data**: `Uint8Array`\<`ArrayBuffer`\>
 
-Defined in: [src/encode/types.ts:151](https://github.com/MONOGRID/gainmap-js/blob/a0e1c8167e4c1a1c1b4ed4a1519ecf69cd04a916/src/encode/types.ts#L151)
+Defined in: [src/encode/types.ts:151](https://github.com/MONOGRID/gainmap-js/blob/00b6e43f2ada89e39d76491017ff173574a20873/src/encode/types.ts#L151)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/encode/types.ts:151](https://github.com/MONOGRID/gainmap-js/blo
 
 > **height**: `number`
 
-Defined in: [src/encode/types.ts:154](https://github.com/MONOGRID/gainmap-js/blob/a0e1c8167e4c1a1c1b4ed4a1519ecf69cd04a916/src/encode/types.ts#L154)
+Defined in: [src/encode/types.ts:154](https://github.com/MONOGRID/gainmap-js/blob/00b6e43f2ada89e39d76491017ff173574a20873/src/encode/types.ts#L154)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/encode/types.ts:154](https://github.com/MONOGRID/gainmap-js/blo
 
 > **mimeType**: [`CompressionMimeType`](../wiki/encode.TypeAlias.CompressionMimeType)
 
-Defined in: [src/encode/types.ts:152](https://github.com/MONOGRID/gainmap-js/blob/a0e1c8167e4c1a1c1b4ed4a1519ecf69cd04a916/src/encode/types.ts#L152)
+Defined in: [src/encode/types.ts:152](https://github.com/MONOGRID/gainmap-js/blob/00b6e43f2ada89e39d76491017ff173574a20873/src/encode/types.ts#L152)
 
 ***
 
@@ -38,4 +38,4 @@ Defined in: [src/encode/types.ts:152](https://github.com/MONOGRID/gainmap-js/blo
 
 > **width**: `number`
 
-Defined in: [src/encode/types.ts:153](https://github.com/MONOGRID/gainmap-js/blob/a0e1c8167e4c1a1c1b4ed4a1519ecf69cd04a916/src/encode/types.ts#L153)
+Defined in: [src/encode/types.ts:153](https://github.com/MONOGRID/gainmap-js/blob/00b6e43f2ada89e39d76491017ff173574a20873/src/encode/types.ts#L153)

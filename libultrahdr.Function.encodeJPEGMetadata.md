@@ -2,9 +2,9 @@
 
 # Function: encodeJPEGMetadata()
 
-> **encodeJPEGMetadata**(`encodingResult`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
+> **encodeJPEGMetadata**(`encodingResult`): `Uint8Array`\<`ArrayBuffer`\>
 
-Defined in: [src/libultrahdr/encode-jpeg-metadata.ts:83](https://github.com/MONOGRID/gainmap-js/blob/a0e1c8167e4c1a1c1b4ed4a1519ecf69cd04a916/src/libultrahdr/encode-jpeg-metadata.ts#L83)
+Defined in: [src/libultrahdr/encode-jpeg-metadata.ts:83](https://github.com/MONOGRID/gainmap-js/blob/00b6e43f2ada89e39d76491017ff173574a20873/src/libultrahdr/encode-jpeg-metadata.ts#L83)
 
 Encapsulates a Gainmap into a single JPEG file (aka: JPEG-R) with the base map
 as the sdr visualization and the gainMap encoded into a MPF (Multi-Picture Format) tag.
@@ -15,11 +15,13 @@ as the sdr visualization and the gainMap encoded into a MPF (Multi-Picture Forma
 
 [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata) & `object`
 
+Encoding result containing SDR image, gain map image, and metadata
+
 ## Returns
 
-`Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
+`Uint8Array`\<`ArrayBuffer`\>
 
-an Uint8Array representing a JPEG-R file
+A Uint8Array representing a JPEG-R file
 
 ## Example
 
@@ -79,7 +81,7 @@ const metadata = encodingResult.getMetadata()
 
 // embed the compressed images + metadata into a single
 // JPEG file
-const jpeg = await encodeJPEGMetadata({
+const jpeg = encodeJPEGMetadata({
   ...encodingResult,
   ...metadata,
   sdr,
