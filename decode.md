@@ -63,3 +63,9 @@ Re-exports [QuadRendererTextureOptions](../wiki/core.TypeAlias.QuadRendererTextu
 ### TextureDataTypeToBufferType
 
 Re-exports [TextureDataTypeToBufferType](../wiki/core.TypeAlias.TextureDataTypeToBufferType)
+
+***
+
+### TextureImageFormat
+
+Re-exports [TextureImageFormat](../wiki/core.TypeAlias.TextureImageFormat)

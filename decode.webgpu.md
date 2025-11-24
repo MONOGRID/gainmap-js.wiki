@@ -123,6 +123,12 @@ Re-exports [QuadRendererTextureOptions](../wiki/core.TypeAlias.QuadRendererTextu
 
 ***
 
+### TextureImageFormat
+
+Re-exports [TextureImageFormat](../wiki/core.TypeAlias.TextureImageFormat)
+
+***
+
 ### XMPMetadataNotFoundError
 
 Re-exports [XMPMetadataNotFoundError](../wiki/decode.Class.XMPMetadataNotFoundError)

@@ -4,7 +4,7 @@
 
 > **decode**(`params`): `Promise`\<[`QuadRenderer`](../wiki/decode.webgpu.Class.QuadRenderer)\<`1016`, [`GainMapDecoderMaterial`](../wiki/decode.webgpu.Class.GainMapDecoderMaterial)\>\>
 
-Defined in: [src/decode/webgpu/decode.ts:71](https://github.com/MONOGRID/gainmap-js/blob/00b6e43f2ada89e39d76491017ff173574a20873/src/decode/webgpu/decode.ts#L71)
+Defined in: [src/decode/webgpu/decode.ts:71](https://github.com/MONOGRID/gainmap-js/blob/8c163da5c208412814d3f4ee9e3647d0ad3bba12/src/decode/webgpu/decode.ts#L71)
 
 Decodes a gain map using WebGPU RenderTarget
 

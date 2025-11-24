@@ -4,7 +4,7 @@
 
 > **getSDRRendition**(`hdrTexture`, `renderer?`, `toneMapping?`, `renderTargetOptions?`): [`QuadRenderer`](../wiki/core.Class.QuadRenderer)\<`1009`\>
 
-Defined in: [src/encode/get-sdr-rendition.ts:25](https://github.com/MONOGRID/gainmap-js/blob/00b6e43f2ada89e39d76491017ff173574a20873/src/encode/get-sdr-rendition.ts#L25)
+Defined in: [src/encode/get-sdr-rendition.ts:25](https://github.com/MONOGRID/gainmap-js/blob/8c163da5c208412814d3f4ee9e3647d0ad3bba12/src/encode/get-sdr-rendition.ts#L25)
 
 Renders an SDR Representation of an HDR Image
 

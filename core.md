@@ -12,6 +12,7 @@
 - [GainMapMetadataExtended](../wiki/core.TypeAlias.GainMapMetadataExtended)
 - [QuadRendererOptions](../wiki/core.TypeAlias.QuadRendererOptions)
 - [QuadRendererTextureOptions](../wiki/core.TypeAlias.QuadRendererTextureOptions)
+- [TextureImageFormat](../wiki/core.TypeAlias.TextureImageFormat)
 
 ## Specs
 

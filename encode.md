@@ -51,6 +51,12 @@ Re-exports [GainMapMetadataExtended](../wiki/core.TypeAlias.GainMapMetadataExten
 
 Re-exports [QuadRendererTextureOptions](../wiki/core.TypeAlias.QuadRendererTextureOptions)
 
+***
+
+### TextureImageFormat
+
+Re-exports [TextureImageFormat](../wiki/core.TypeAlias.TextureImageFormat)
+
 ## Specs
 
 - [GainmapEncodingParameters](../wiki/encode.TypeAlias.GainmapEncodingParameters)
