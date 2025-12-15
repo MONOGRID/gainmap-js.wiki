@@ -4,7 +4,7 @@
 
 > **getWorkerInterface**(`worker`): [`WorkerInterfaceImplementation`](../wiki/worker-interface.TypeAlias.WorkerInterfaceImplementation)
 
-Defined in: [src/worker-interface.ts:33](https://github.com/MONOGRID/gainmap-js/blob/8c163da5c208412814d3f4ee9e3647d0ad3bba12/src/worker-interface.ts#L33)
+Defined in: [src/worker-interface.ts:33](https://github.com/MONOGRID/gainmap-js/blob/d56a957e1f9d4a81711bf3e2d6af3601ab7472e3/src/worker-interface.ts#L33)
 
 Returns an interface where methods of the worker can be called by the host site
 
