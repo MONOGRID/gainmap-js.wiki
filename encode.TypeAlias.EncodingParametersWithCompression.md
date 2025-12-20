@@ -4,7 +4,7 @@
 
 > **EncodingParametersWithCompression** = [`EncodingParametersBase`](../wiki/encode.TypeAlias.EncodingParametersBase) & [`CompressOptions`](../wiki/encode.TypeAlias.CompressOptions) & `object`
 
-Defined in: [src/encode/types.ts:182](https://github.com/MONOGRID/gainmap-js/blob/d56a957e1f9d4a81711bf3e2d6af3601ab7472e3/src/encode/types.ts#L182)
+Defined in: [src/encode/types.ts:182](https://github.com/MONOGRID/gainmap-js/blob/d41c54925c3490f046d7b67add413a7ca79d8b6d/src/encode/types.ts#L182)
 
 Additional parameters to encode a GainMap compressed with a mimeType
 
