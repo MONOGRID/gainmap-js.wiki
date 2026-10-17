@@ -4,7 +4,7 @@
 
 > **createDecodeFunction**\<`TRenderer`, `TQuadRenderer`, `TMaterial`\>(`config`): (`params`) => `TQuadRenderer`
 
-Defined in: [src/decode/shared/decode.ts:31](https://github.com/MONOGRID/gainmap-js/blob/b87b2b0bb2f98e49d200e4c5ebaf8a9b6c67f653/src/decode/shared/decode.ts#L31)
+Defined in: [src/decode/shared/decode.ts:31](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/decode/shared/decode.ts#L31)
 
 Shared decode implementation factory
 Creates a decode function that prepares a QuadRenderer with the given parameters

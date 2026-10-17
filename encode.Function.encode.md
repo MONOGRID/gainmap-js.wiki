@@ -4,7 +4,7 @@
 
 > **encode**(`params`): `object`
 
-Defined in: [src/encode/encode.ts:60](https://github.com/MONOGRID/gainmap-js/blob/b87b2b0bb2f98e49d200e4c5ebaf8a9b6c67f653/src/encode/encode.ts#L60)
+Defined in: [src/encode/encode.ts:60](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/encode/encode.ts#L60)
 
 Encodes a Gainmap starting from an HDR file.
 

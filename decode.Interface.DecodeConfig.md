@@ -2,7 +2,7 @@
 
 # Interface: DecodeConfig\<TRenderer, TQuadRenderer, TMaterial\>
 
-Defined in: [src/decode/shared/decode.ts:13](https://github.com/MONOGRID/gainmap-js/blob/b87b2b0bb2f98e49d200e4c5ebaf8a9b6c67f653/src/decode/shared/decode.ts#L13)
+Defined in: [src/decode/shared/decode.ts:13](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/decode/shared/decode.ts#L13)
 
 Configuration for decode function
 
@@ -26,7 +26,7 @@ Configuration for decode function
 
 > **createMaterial**: (`params`) => `TMaterial`
 
-Defined in: [src/decode/shared/decode.ts:15](https://github.com/MONOGRID/gainmap-js/blob/b87b2b0bb2f98e49d200e4c5ebaf8a9b6c67f653/src/decode/shared/decode.ts#L15)
+Defined in: [src/decode/shared/decode.ts:15](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/decode/shared/decode.ts#L15)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [src/decode/shared/decode.ts:15](https://github.com/MONOGRID/gainmap
 
 > **createQuadRenderer**: (`params`) => `TQuadRenderer`
 
-Defined in: [src/decode/shared/decode.ts:16](https://github.com/MONOGRID/gainmap-js/blob/b87b2b0bb2f98e49d200e4c5ebaf8a9b6c67f653/src/decode/shared/decode.ts#L16)
+Defined in: [src/decode/shared/decode.ts:16](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/decode/shared/decode.ts#L16)
 
 #### Parameters
 
@@ -88,4 +88,4 @@ Defined in: [src/decode/shared/decode.ts:16](https://github.com/MONOGRID/gainmap
 
 > **renderer**: `TRenderer`
 
-Defined in: [src/decode/shared/decode.ts:14](https://github.com/MONOGRID/gainmap-js/blob/b87b2b0bb2f98e49d200e4c5ebaf8a9b6c67f653/src/decode/shared/decode.ts#L14)
+Defined in: [src/decode/shared/decode.ts:14](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/decode/shared/decode.ts#L14)

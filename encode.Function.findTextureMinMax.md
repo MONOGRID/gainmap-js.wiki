@@ -4,13 +4,13 @@
 
 > **findTextureMinMax**(`image`, `mode`, `renderer?`): `number`[]
 
-Defined in: [src/encode/find-texture-min-max.ts:91](https://github.com/MONOGRID/gainmap-js/blob/b87b2b0bb2f98e49d200e4c5ebaf8a9b6c67f653/src/encode/find-texture-min-max.ts#L91)
+Defined in: [src/encode/find-texture-min-max.ts:89](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/encode/find-texture-min-max.ts#L89)
 
 ## Parameters
 
 ### image
 
-`DataTexture` | `EXR` | `RGBE` | `HDR`
+`DataTexture` | `DataTextureLoaderTexData`
 
 ### mode
 
