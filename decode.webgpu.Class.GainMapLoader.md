@@ -2,7 +2,7 @@
 
 # Class: GainMapLoader
 
-Defined in: [src/decode/webgpu/loaders/GainMapLoader.ts:58](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/decode/webgpu/loaders/GainMapLoader.ts#L58)
+Defined in: [src/decode/webgpu/loaders/GainMapLoader.ts:58](https://github.com/MONOGRID/gainmap-js/blob/1b8d9297a74bfd8a4c88d0a7cae8733322958056/src/decode/webgpu/loaders/GainMapLoader.ts#L58)
 
 A Three.js Loader for the gain map format (WebGPU version).
 
@@ -60,7 +60,7 @@ result.dispose()
 
 > **new GainMapLoader**(`renderer?`, `manager?`): `GainMapLoader`
 
-Defined in: [src/decode/webgpu/loaders/LoaderBaseWebGPU.ts:17](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/decode/webgpu/loaders/LoaderBaseWebGPU.ts#L17)
+Defined in: [src/decode/webgpu/loaders/LoaderBaseWebGPU.ts:17](https://github.com/MONOGRID/gainmap-js/blob/1b8d9297a74bfd8a4c88d0a7cae8733322958056/src/decode/webgpu/loaders/LoaderBaseWebGPU.ts#L17)
 
 #### Parameters
 
@@ -86,7 +86,7 @@ Defined in: [src/decode/webgpu/loaders/LoaderBaseWebGPU.ts:17](https://github.co
 
 > `protected` **\_config**: [`LoaderBaseConfig`](../wiki/decode.Interface.LoaderBaseConfig)\<`WebGPURenderer`, [`QuadRenderer`](../wiki/decode.webgpu.Class.QuadRenderer)\<`1016`, [`GainMapDecoderMaterial`](../wiki/decode.webgpu.Class.GainMapDecoderMaterial)\>, [`GainMapDecoderMaterial`](../wiki/decode.webgpu.Class.GainMapDecoderMaterial)\>
 
-Defined in: [src/decode/shared/Loader.ts:45](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/decode/shared/Loader.ts#L45)
+Defined in: [src/decode/shared/Loader.ts:45](https://github.com/MONOGRID/gainmap-js/blob/1b8d9297a74bfd8a4c88d0a7cae8733322958056/src/decode/shared/Loader.ts#L45)
 
 #### Inherited from
 
@@ -98,7 +98,7 @@ Defined in: [src/decode/shared/Loader.ts:45](https://github.com/MONOGRID/gainmap
 
 > `protected` **\_internalLoadingManager**: `LoadingManager`
 
-Defined in: [src/decode/shared/Loader.ts:44](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/decode/shared/Loader.ts#L44)
+Defined in: [src/decode/shared/Loader.ts:44](https://github.com/MONOGRID/gainmap-js/blob/1b8d9297a74bfd8a4c88d0a7cae8733322958056/src/decode/shared/Loader.ts#L44)
 
 #### Inherited from
 
@@ -110,7 +110,7 @@ Defined in: [src/decode/shared/Loader.ts:44](https://github.com/MONOGRID/gainmap
 
 > `protected` **createTextures**(`sdrImage`, `gainMapImage`, `needsFlip`): `object`
 
-Defined in: [src/decode/shared/Loader.ts:121](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/decode/shared/Loader.ts#L121)
+Defined in: [src/decode/shared/Loader.ts:121](https://github.com/MONOGRID/gainmap-js/blob/1b8d9297a74bfd8a4c88d0a7cae8733322958056/src/decode/shared/Loader.ts#L121)
 
 #### Parameters
 
@@ -148,7 +148,7 @@ Defined in: [src/decode/shared/Loader.ts:121](https://github.com/MONOGRID/gainma
 
 > **load**(`urls`, `onLoad?`, `onProgress?`, `onError?`): [`QuadRenderer`](../wiki/decode.webgpu.Class.QuadRenderer)\<`1016`, [`GainMapDecoderMaterial`](../wiki/decode.webgpu.Class.GainMapDecoderMaterial)\>
 
-Defined in: [src/decode/webgpu/loaders/GainMapLoader.ts:73](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/decode/webgpu/loaders/GainMapLoader.ts#L73)
+Defined in: [src/decode/webgpu/loaders/GainMapLoader.ts:73](https://github.com/MONOGRID/gainmap-js/blob/1b8d9297a74bfd8a4c88d0a7cae8733322958056/src/decode/webgpu/loaders/GainMapLoader.ts#L73)
 
 Loads a gainmap using separate data
 * sdr image
@@ -197,7 +197,7 @@ Error callback
 
 > `protected` **prepareQuadRenderer**(): [`QuadRenderer`](../wiki/decode.webgpu.Class.QuadRenderer)
 
-Defined in: [src/decode/shared/Loader.ts:64](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/decode/shared/Loader.ts#L64)
+Defined in: [src/decode/shared/Loader.ts:64](https://github.com/MONOGRID/gainmap-js/blob/1b8d9297a74bfd8a4c88d0a7cae8733322958056/src/decode/shared/Loader.ts#L64)
 
 #### Returns
 
@@ -213,7 +213,7 @@ Defined in: [src/decode/shared/Loader.ts:64](https://github.com/MONOGRID/gainmap
 
 > `protected` **processImages**(`sdrBuffer`, `gainMapBuffer?`, `imageOrientation?`): `Promise`\<\{ `gainMapImage`: `HTMLImageElement` \| `ImageBitmap` \| `undefined`; `needsFlip`: `boolean`; `sdrImage`: `HTMLImageElement` \| `ImageBitmap`; \}\>
 
-Defined in: [src/decode/shared/Loader.ts:93](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/decode/shared/Loader.ts#L93)
+Defined in: [src/decode/shared/Loader.ts:93](https://github.com/MONOGRID/gainmap-js/blob/1b8d9297a74bfd8a4c88d0a7cae8733322958056/src/decode/shared/Loader.ts#L93)
 
 #### Parameters
 
@@ -243,7 +243,7 @@ Defined in: [src/decode/shared/Loader.ts:93](https://github.com/MONOGRID/gainmap
 
 > **setRenderer**(`renderer`): `GainMapLoader`
 
-Defined in: [src/decode/shared/Loader.ts:54](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/decode/shared/Loader.ts#L54)
+Defined in: [src/decode/shared/Loader.ts:54](https://github.com/MONOGRID/gainmap-js/blob/1b8d9297a74bfd8a4c88d0a7cae8733322958056/src/decode/shared/Loader.ts#L54)
 
 #### Parameters
 
@@ -265,7 +265,7 @@ Defined in: [src/decode/shared/Loader.ts:54](https://github.com/MONOGRID/gainmap
 
 > **setRenderTargetOptions**(`options`): `GainMapLoader`
 
-Defined in: [src/decode/shared/Loader.ts:59](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/decode/shared/Loader.ts#L59)
+Defined in: [src/decode/shared/Loader.ts:59](https://github.com/MONOGRID/gainmap-js/blob/1b8d9297a74bfd8a4c88d0a7cae8733322958056/src/decode/shared/Loader.ts#L59)
 
 #### Parameters
 
@@ -287,7 +287,7 @@ Defined in: [src/decode/shared/Loader.ts:59](https://github.com/MONOGRID/gainmap
 
 > `protected` **updateQuadRenderer**(`quadRenderer`, `sdrImage`, `gainMap`, `sdr`, `metadata`): `void`
 
-Defined in: [src/decode/shared/Loader.ts:155](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/decode/shared/Loader.ts#L155)
+Defined in: [src/decode/shared/Loader.ts:155](https://github.com/MONOGRID/gainmap-js/blob/1b8d9297a74bfd8a4c88d0a7cae8733322958056/src/decode/shared/Loader.ts#L155)
 
 #### Parameters
 

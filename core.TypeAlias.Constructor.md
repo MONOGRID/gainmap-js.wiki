@@ -4,7 +4,7 @@
 
 > **Constructor** = (...`args`) => `any`
 
-Defined in: [src/core/types.ts:5](https://github.com/MONOGRID/gainmap-js/blob/bfbe2efe99f483c7de571cb51146e293ca378dd0/src/core/types.ts#L5)
+Defined in: [src/core/types.ts:5](https://github.com/MONOGRID/gainmap-js/blob/1b8d9297a74bfd8a4c88d0a7cae8733322958056/src/core/types.ts#L5)
 
 ## Parameters
 
