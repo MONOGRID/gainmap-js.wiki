@@ -2,7 +2,7 @@
 
 # Class: XMPMetadataNotFoundError
 
-Defined in: [src/decode/shared/errors/XMPMetadataNotFoundError.ts:1](https://github.com/MONOGRID/gainmap-js/blob/1b8d9297a74bfd8a4c88d0a7cae8733322958056/src/decode/shared/errors/XMPMetadataNotFoundError.ts#L1)
+Defined in: [src/decode/shared/errors/XMPMetadataNotFoundError.ts:1](https://github.com/MONOGRID/gainmap-js/blob/3f0a827bf238a0e6aab276236d11f113aeee438f/src/decode/shared/errors/XMPMetadataNotFoundError.ts#L1)
 
 ## Extends
 

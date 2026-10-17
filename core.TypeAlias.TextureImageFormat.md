@@ -4,7 +4,7 @@
 
 > **TextureImageFormat** = `object`
 
-Defined in: [src/core/types.ts:97](https://github.com/MONOGRID/gainmap-js/blob/1b8d9297a74bfd8a4c88d0a7cae8733322958056/src/core/types.ts#L97)
+Defined in: [src/core/types.ts:97](https://github.com/MONOGRID/gainmap-js/blob/3f0a827bf238a0e6aab276236d11f113aeee438f/src/core/types.ts#L97)
 
 Accepted image format for textures.
 For many operations we need a texture based on an image with width & height.
@@ -16,7 +16,7 @@ It could also be a canvas, the only thing we actually need is a width and a heig
 
 > **height**: `number`
 
-Defined in: [src/core/types.ts:97](https://github.com/MONOGRID/gainmap-js/blob/1b8d9297a74bfd8a4c88d0a7cae8733322958056/src/core/types.ts#L97)
+Defined in: [src/core/types.ts:97](https://github.com/MONOGRID/gainmap-js/blob/3f0a827bf238a0e6aab276236d11f113aeee438f/src/core/types.ts#L97)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/core/types.ts:97](https://github.com/MONOGRID/gainmap-js/blob/1
 
 > **width**: `number`
 
-Defined in: [src/core/types.ts:97](https://github.com/MONOGRID/gainmap-js/blob/1b8d9297a74bfd8a4c88d0a7cae8733322958056/src/core/types.ts#L97)
+Defined in: [src/core/types.ts:97](https://github.com/MONOGRID/gainmap-js/blob/3f0a827bf238a0e6aab276236d11f113aeee438f/src/core/types.ts#L97)
