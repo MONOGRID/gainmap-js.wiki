@@ -4,7 +4,7 @@
 
 > **GainmapEncodingParameters** = `object`
 
-Defined in: [src/encode/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/3f0a827bf238a0e6aab276236d11f113aeee438f/src/encode/types.ts#L11)
+Defined in: [src/encode/types.ts:11](https://github.com/MONOGRID/gainmap-js/blob/21fbf023dbc17188c690b6191304ebef6499c8ae/src/encode/types.ts#L11)
 
 Parameters used by content Creators in order to create a GainMap
 
@@ -12,9 +12,9 @@ Parameters used by content Creators in order to create a GainMap
 
 ### gamma?
 
-> `optional` **gamma**: \[`number`, `number`, `number`\]
+> `optional` **gamma?**: \[`number`, `number`, `number`\]
 
-Defined in: [src/encode/types.ts:61](https://github.com/MONOGRID/gainmap-js/blob/3f0a827bf238a0e6aab276236d11f113aeee438f/src/encode/types.ts#L61)
+Defined in: [src/encode/types.ts:61](https://github.com/MONOGRID/gainmap-js/blob/21fbf023dbc17188c690b6191304ebef6499c8ae/src/encode/types.ts#L61)
 
 This is the gamma to apply to the stored map values.
 
@@ -40,7 +40,7 @@ This is the gamma to apply to the stored map values.
 
 > **maxContentBoost**: `number`
 
-Defined in: [src/encode/types.ts:47](https://github.com/MONOGRID/gainmap-js/blob/3f0a827bf238a0e6aab276236d11f113aeee438f/src/encode/types.ts#L47)
+Defined in: [src/encode/types.ts:47](https://github.com/MONOGRID/gainmap-js/blob/21fbf023dbc17188c690b6191304ebef6499c8ae/src/encode/types.ts#L47)
 
 This value lets the content creator constrain how much brighter an image can get, when shown on an HDR display, relative to the SDR rendition.
 
@@ -59,9 +59,9 @@ Non Logarithmic space
 
 ### minContentBoost?
 
-> `optional` **minContentBoost**: `number`
+> `optional` **minContentBoost?**: `number`
 
-Defined in: [src/encode/types.ts:33](https://github.com/MONOGRID/gainmap-js/blob/3f0a827bf238a0e6aab276236d11f113aeee438f/src/encode/types.ts#L33)
+Defined in: [src/encode/types.ts:33](https://github.com/MONOGRID/gainmap-js/blob/21fbf023dbc17188c690b6191304ebef6499c8ae/src/encode/types.ts#L33)
 
 This value lets the content creator constrain how much darker an image can get, when shown on an HDR display, relative to the SDR rendition.
 This value is a constant for a particular image.
@@ -84,9 +84,9 @@ Non Logarithmic space
 
 ### offsetHdr?
 
-> `optional` **offsetHdr**: \[`number`, `number`, `number`\]
+> `optional` **offsetHdr?**: \[`number`, `number`, `number`\]
 
-Defined in: [src/encode/types.ts:16](https://github.com/MONOGRID/gainmap-js/blob/3f0a827bf238a0e6aab276236d11f113aeee438f/src/encode/types.ts#L16)
+Defined in: [src/encode/types.ts:16](https://github.com/MONOGRID/gainmap-js/blob/21fbf023dbc17188c690b6191304ebef6499c8ae/src/encode/types.ts#L16)
 
 This is the offset to apply to the HDR pixel values during gain map generation and application.
 
@@ -100,9 +100,9 @@ This is the offset to apply to the HDR pixel values during gain map generation a
 
 ### offsetSdr?
 
-> `optional` **offsetSdr**: \[`number`, `number`, `number`\]
+> `optional` **offsetSdr?**: \[`number`, `number`, `number`\]
 
-Defined in: [src/encode/types.ts:21](https://github.com/MONOGRID/gainmap-js/blob/3f0a827bf238a0e6aab276236d11f113aeee438f/src/encode/types.ts#L21)
+Defined in: [src/encode/types.ts:21](https://github.com/MONOGRID/gainmap-js/blob/21fbf023dbc17188c690b6191304ebef6499c8ae/src/encode/types.ts#L21)
 
 This is the offset to apply to the SDR pixel values during gain map generation and application
 

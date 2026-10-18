@@ -57,6 +57,12 @@ Re-exports [extractGainmapFromJPEG](../wiki/decode.Function.extractGainmapFromJP
 
 ***
 
+### extractISO
+
+Re-exports [extractISO](../wiki/decode.Function.extractISO)
+
+***
+
 ### extractXMP
 
 Re-exports [extractXMP](../wiki/decode.Function.extractXMP)

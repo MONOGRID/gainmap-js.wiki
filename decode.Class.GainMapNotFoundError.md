@@ -2,7 +2,7 @@
 
 # Class: GainMapNotFoundError
 
-Defined in: [src/decode/shared/errors/GainMapNotFoundError.ts:1](https://github.com/MONOGRID/gainmap-js/blob/3f0a827bf238a0e6aab276236d11f113aeee438f/src/decode/shared/errors/GainMapNotFoundError.ts#L1)
+Defined in: [src/decode/shared/errors/GainMapNotFoundError.ts:1](https://github.com/MONOGRID/gainmap-js/blob/21fbf023dbc17188c690b6191304ebef6499c8ae/src/decode/shared/errors/GainMapNotFoundError.ts#L1)
 
 ## Extends
 

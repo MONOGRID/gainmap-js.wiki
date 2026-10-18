@@ -6,6 +6,7 @@
 
 - [decode](../wiki/decode.Function.decode)
 - [extractGainmapFromJPEG](../wiki/decode.Function.extractGainmapFromJPEG)
+- [extractISO](../wiki/decode.Function.extractISO)
 
 ## Loaders
 

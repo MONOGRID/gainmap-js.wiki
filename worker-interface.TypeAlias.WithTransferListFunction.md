@@ -1,10 +1,10 @@
 [@monogrid/gainmap-js](../wiki/modules) / [worker-interface](../wiki/worker-interface) / WithTransferListFunction
 
-# Type Alias: WithTransferListFunction()
+# Type Alias: WithTransferListFunction
 
 > **WithTransferListFunction** = \<`T`\>(`payload`, `transferList`) => `T`
 
-Defined in: [src/worker-types.ts:24](https://github.com/MONOGRID/gainmap-js/blob/3f0a827bf238a0e6aab276236d11f113aeee438f/src/worker-types.ts#L24)
+Defined in: [src/worker-types.ts:24](https://github.com/MONOGRID/gainmap-js/blob/21fbf023dbc17188c690b6191304ebef6499c8ae/src/worker-types.ts#L24)
 
 ## Type Parameters
 

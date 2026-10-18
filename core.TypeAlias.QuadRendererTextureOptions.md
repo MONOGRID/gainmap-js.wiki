@@ -4,13 +4,13 @@
 
 > **QuadRendererTextureOptions** = `Omit`\<`RenderTargetOptions`, `"type"` \| `"format"` \| `"colorSpace"` \| `"encoding"` \| `"depthTexture"` \| `"stencilBuffer"` \| `"depthBuffer"` \| `"internalFormat"`\> & `object`
 
-Defined in: [src/core/types.ts:81](https://github.com/MONOGRID/gainmap-js/blob/3f0a827bf238a0e6aab276236d11f113aeee438f/src/core/types.ts#L81)
+Defined in: [src/core/types.ts:81](https://github.com/MONOGRID/gainmap-js/blob/21fbf023dbc17188c690b6191304ebef6499c8ae/src/core/types.ts#L81)
 
 ## Type Declaration
 
 ### anisotropy?
 
-> `optional` **anisotropy**: `number`
+> `optional` **anisotropy?**: `number`
 
 #### Default Value
 
@@ -20,7 +20,7 @@ Defined in: [src/core/types.ts:81](https://github.com/MONOGRID/gainmap-js/blob/3
 
 ### mapping?
 
-> `optional` **mapping**: `Mapping`
+> `optional` **mapping?**: `Mapping`
 
 #### Default Value
 
