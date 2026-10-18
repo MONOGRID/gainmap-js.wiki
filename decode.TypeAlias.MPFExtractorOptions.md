@@ -4,7 +4,7 @@
 
 > **MPFExtractorOptions** = `object`
 
-Defined in: [src/decode/shared/utils/MPFExtractor.ts:1](https://github.com/MONOGRID/gainmap-js/blob/21fbf023dbc17188c690b6191304ebef6499c8ae/src/decode/shared/utils/MPFExtractor.ts#L1)
+Defined in: [src/decode/shared/utils/MPFExtractor.ts:1](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/shared/utils/MPFExtractor.ts#L1)
 
 ## Properties
 
@@ -12,7 +12,7 @@ Defined in: [src/decode/shared/utils/MPFExtractor.ts:1](https://github.com/MONOG
 
 > **debug**: `boolean`
 
-Defined in: [src/decode/shared/utils/MPFExtractor.ts:2](https://github.com/MONOGRID/gainmap-js/blob/21fbf023dbc17188c690b6191304ebef6499c8ae/src/decode/shared/utils/MPFExtractor.ts#L2)
+Defined in: [src/decode/shared/utils/MPFExtractor.ts:2](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/shared/utils/MPFExtractor.ts#L2)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/decode/shared/utils/MPFExtractor.ts:2](https://github.com/MONOG
 
 > **extractFII**: `boolean`
 
-Defined in: [src/decode/shared/utils/MPFExtractor.ts:3](https://github.com/MONOGRID/gainmap-js/blob/21fbf023dbc17188c690b6191304ebef6499c8ae/src/decode/shared/utils/MPFExtractor.ts#L3)
+Defined in: [src/decode/shared/utils/MPFExtractor.ts:3](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/shared/utils/MPFExtractor.ts#L3)
 
 ***
 
@@ -28,4 +28,4 @@ Defined in: [src/decode/shared/utils/MPFExtractor.ts:3](https://github.com/MONOG
 
 > **extractNonFII**: `boolean`
 
-Defined in: [src/decode/shared/utils/MPFExtractor.ts:4](https://github.com/MONOGRID/gainmap-js/blob/21fbf023dbc17188c690b6191304ebef6499c8ae/src/decode/shared/utils/MPFExtractor.ts#L4)
+Defined in: [src/decode/shared/utils/MPFExtractor.ts:4](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/shared/utils/MPFExtractor.ts#L4)

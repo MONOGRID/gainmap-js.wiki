@@ -4,7 +4,7 @@
 
 > **GainMapMetadataExtended** = [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata) & `object`
 
-Defined in: [src/core/types.ts:72](https://github.com/MONOGRID/gainmap-js/blob/21fbf023dbc17188c690b6191304ebef6499c8ae/src/core/types.ts#L72)
+Defined in: [src/core/types.ts:72](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/core/types.ts#L72)
 
 ## Type Declaration
 
