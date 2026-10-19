@@ -4,7 +4,7 @@
 
 > **WithTransferListFunction** = \<`T`\>(`payload`, `transferList`) => `T`
 
-Defined in: [src/worker-types.ts:24](https://github.com/MONOGRID/gainmap-js/blob/e8996f2e3bf00fed02054b13a0d1d8c8a0474afe/src/worker-types.ts#L24)
+Defined in: [src/worker-types.ts:24](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/worker-types.ts#L24)
 
 ## Type Parameters
 

@@ -4,7 +4,7 @@
 
 > **TextureDataTypeToBufferType**\<`TType`\> = `TType` *extends* *typeof* `UnsignedByteType` ? `Uint8ClampedArray`\<`ArrayBuffer`\> : `TType` *extends* *typeof* `ByteType` ? `Int8Array`\<`ArrayBuffer`\> : `TType` *extends* *typeof* `ShortType` ? `Int16Array`\<`ArrayBuffer`\> : `TType` *extends* *typeof* `UnsignedShortType` ? `Uint16Array`\<`ArrayBuffer`\> : `TType` *extends* *typeof* `IntType` ? `Int32Array`\<`ArrayBuffer`\> : `TType` *extends* *typeof* `UnsignedIntType` ? `Uint32Array`\<`ArrayBuffer`\> : `TType` *extends* *typeof* `FloatType` ? `Float32Array`\<`ArrayBuffer`\> : `TType` *extends* *typeof* `HalfFloatType` ? `Uint16Array`\<`ArrayBuffer`\> : `TType` *extends* *typeof* `UnsignedShort4444Type` ? `Uint16Array`\<`ArrayBuffer`\> : `TType` *extends* *typeof* `UnsignedShort5551Type` ? `Uint16Array`\<...\> : ... *extends* ... ? ... : ...
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:42](https://github.com/MONOGRID/gainmap-js/blob/e8996f2e3bf00fed02054b13a0d1d8c8a0474afe/src/decode/webgpu/core/QuadRenderer.ts#L42)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:42](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/decode/webgpu/core/QuadRenderer.ts#L42)
 
 Utility Type that translates `three` texture types to their TypedArray counterparts.
 

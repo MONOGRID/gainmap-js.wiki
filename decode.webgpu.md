@@ -24,6 +24,7 @@
 ## Nodes
 
 - [GainMapNode](../wiki/decode.webgpu.Class.GainMapNode)
+- [RenderTargetNode](../wiki/decode.webgpu.Class.RenderTargetNode)
 
 ## Other
 
