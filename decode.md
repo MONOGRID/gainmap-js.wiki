@@ -4,18 +4,18 @@
 
 ## Decoding Functions
 
-- [decode](../wiki/decode.Function.decode)
+- [~~decode~~](../wiki/decode.Function.decode)
 - [extractGainmapFromJPEG](../wiki/decode.Function.extractGainmapFromJPEG)
 - [extractISO](../wiki/decode.Function.extractISO)
 
 ## Loaders
 
-- [GainMapLoader](../wiki/decode.Class.GainMapLoader)
-- [HDRJPGLoader](../wiki/decode.Class.HDRJPGLoader)
+- [~~GainMapLoader~~](../wiki/decode.Class.GainMapLoader)
+- [~~HDRJPGLoader~~](../wiki/decode.Class.HDRJPGLoader)
 
 ## Materials
 
-- [GainMapDecoderMaterial](../wiki/decode.Class.GainMapDecoderMaterial)
+- [~~GainMapDecoderMaterial~~](../wiki/decode.Class.GainMapDecoderMaterial)
 
 ## Other
 
@@ -37,7 +37,7 @@ Re-exports [GainMapMetadataExtended](../wiki/core.TypeAlias.GainMapMetadataExten
 
 ***
 
-### JPEGRLoader
+### ~~JPEGRLoader~~
 
 Renames and re-exports [HDRJPGLoader](../wiki/decode.Class.HDRJPGLoader)
 

@@ -1,10 +1,14 @@
 [@monogrid/gainmap-js](../wiki/modules) / [decode/webgpu](../wiki/decode.webgpu) / QuadRenderer
 
-# Class: QuadRenderer\<TType, TMaterial\>
+# ~~Class: QuadRenderer\<TType, TMaterial\>~~
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:95](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgpu/core/QuadRenderer.ts#L95)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:96](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgpu/core/QuadRenderer.ts#L96)
 
 Utility class used for rendering a texture with a material (WebGPU version)
+
+## Deprecated
+
+Will be removed in v4.0.0. The WebGPU decode now happens in [GainMapNode](../wiki/decode.webgpu.Class.GainMapNode), use [HDRJPGNodeLoader](../wiki/decode.webgpu.Class.HDRJPGNodeLoader), [GainMapNodeLoader](../wiki/decode.webgpu.Class.GainMapNodeLoader) or [gainMapNode](../wiki/decode.webgpu.Function.gainMapNode), see the [migration guide](https://github.com/MONOGRID/gainmap-js#migrating-to-v400).
 
 ## Type Parameters
 
@@ -22,7 +26,7 @@ Utility class used for rendering a texture with a material (WebGPU version)
 
 > **new QuadRenderer**\<`TType`, `TMaterial`\>(`options`): `QuadRenderer`\<`TType`, `TMaterial`\>
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:113](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgpu/core/QuadRenderer.ts#L113)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:114](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgpu/core/QuadRenderer.ts#L114)
 
 Constructs a new QuadRenderer
 
@@ -40,13 +44,13 @@ Parameters for this QuadRenderer
 
 ## Accessors
 
-### colorSpace
+### ~~colorSpace~~
 
 #### Get Signature
 
 > **get** **colorSpace**(): `ColorSpace`
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:336](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgpu/core/QuadRenderer.ts#L336)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:337](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgpu/core/QuadRenderer.ts#L337)
 
 ##### Returns
 
@@ -54,13 +58,13 @@ Defined in: [src/decode/webgpu/core/QuadRenderer.ts:336](https://github.com/MONO
 
 ***
 
-### height
+### ~~height~~
 
 #### Get Signature
 
 > **get** **height**(): `number`
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:307](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgpu/core/QuadRenderer.ts#L307)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:308](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgpu/core/QuadRenderer.ts#L308)
 
 Height of the texture
 
@@ -72,7 +76,7 @@ Height of the texture
 
 > **set** **height**(`value`): `void`
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:308](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgpu/core/QuadRenderer.ts#L308)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:309](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgpu/core/QuadRenderer.ts#L309)
 
 ##### Parameters
 
@@ -86,13 +90,13 @@ Defined in: [src/decode/webgpu/core/QuadRenderer.ts:308](https://github.com/MONO
 
 ***
 
-### material
+### ~~material~~
 
 #### Get Signature
 
 > **get** **material**(): `TMaterial`
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:331](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgpu/core/QuadRenderer.ts#L331)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:332](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgpu/core/QuadRenderer.ts#L332)
 
 The `Material` used.
 
@@ -102,13 +106,13 @@ The `Material` used.
 
 ***
 
-### renderer
+### ~~renderer~~
 
 #### Get Signature
 
 > **get** **renderer**(): `WebGPURenderer`
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:316](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgpu/core/QuadRenderer.ts#L316)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:317](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgpu/core/QuadRenderer.ts#L317)
 
 The renderer used
 
@@ -118,13 +122,13 @@ The renderer used
 
 ***
 
-### renderTarget
+### ~~renderTarget~~
 
 #### Get Signature
 
 > **get** **renderTarget**(): `RenderTarget`\<`Texture`\<`unknown`, `TextureEventMap`\>, `RenderTargetEventMap`\>
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:321](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgpu/core/QuadRenderer.ts#L321)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:322](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgpu/core/QuadRenderer.ts#L322)
 
 The `RenderTarget` used.
 
@@ -136,7 +140,7 @@ The `RenderTarget` used.
 
 > **set** **renderTarget**(`value`): `void`
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:322](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgpu/core/QuadRenderer.ts#L322)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:323](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgpu/core/QuadRenderer.ts#L323)
 
 ##### Parameters
 
@@ -150,13 +154,13 @@ Defined in: [src/decode/webgpu/core/QuadRenderer.ts:322](https://github.com/MONO
 
 ***
 
-### type
+### ~~type~~
 
 #### Get Signature
 
 > **get** **type**(): `TType`
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:335](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgpu/core/QuadRenderer.ts#L335)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:336](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgpu/core/QuadRenderer.ts#L336)
 
 ##### Returns
 
@@ -164,13 +168,13 @@ Defined in: [src/decode/webgpu/core/QuadRenderer.ts:335](https://github.com/MONO
 
 ***
 
-### width
+### ~~width~~
 
 #### Get Signature
 
 > **get** **width**(): `number`
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:298](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgpu/core/QuadRenderer.ts#L298)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:299](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgpu/core/QuadRenderer.ts#L299)
 
 Width of the texture
 
@@ -182,7 +186,7 @@ Width of the texture
 
 > **set** **width**(`value`): `void`
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:299](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgpu/core/QuadRenderer.ts#L299)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:300](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgpu/core/QuadRenderer.ts#L300)
 
 ##### Parameters
 
@@ -196,11 +200,11 @@ Defined in: [src/decode/webgpu/core/QuadRenderer.ts:299](https://github.com/MONO
 
 ## Methods
 
-### dispose()
+### ~~dispose()~~
 
 > **dispose**(`disposeRenderTarget?`): `void`
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:274](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgpu/core/QuadRenderer.ts#L274)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:275](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgpu/core/QuadRenderer.ts#L275)
 
 Will dispose of **all** assets used by this renderer.
 
@@ -242,11 +246,11 @@ result.dispose(true)
 
 ***
 
-### disposeOnDemandRenderer()
+### ~~disposeOnDemandRenderer()~~
 
 > **disposeOnDemandRenderer**(): `void`
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:237](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgpu/core/QuadRenderer.ts#L237)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:238](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgpu/core/QuadRenderer.ts#L238)
 
 If using a disposable renderer, it will dispose it.
 
@@ -256,11 +260,11 @@ If using a disposable renderer, it will dispose it.
 
 ***
 
-### render()
+### ~~render()~~
 
 > **render**(): `Promise`\<`void`\>
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:176](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgpu/core/QuadRenderer.ts#L176)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:177](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgpu/core/QuadRenderer.ts#L177)
 
 Renders the input texture using the specified material
 
@@ -270,11 +274,11 @@ Renders the input texture using the specified material
 
 ***
 
-### toArray()
+### ~~toArray()~~
 
 > **toArray**(): `Promise`\<[`TextureDataTypeToBufferType`](../wiki/decode.webgpu.TypeAlias.TextureDataTypeToBufferType)\<`TType`\>\>
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:196](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgpu/core/QuadRenderer.ts#L196)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:197](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgpu/core/QuadRenderer.ts#L197)
 
 Obtains a Buffer containing the rendered texture.
 
@@ -290,11 +294,11 @@ Error if the browser cannot read pixels from this RenderTarget type.
 
 ***
 
-### toDataTexture()
+### ~~toDataTexture()~~
 
 > **toDataTexture**(`options?`): `Promise`\<`DataTexture`\>
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:209](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgpu/core/QuadRenderer.ts#L209)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:210](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgpu/core/QuadRenderer.ts#L210)
 
 Performs a readPixel operation in the renderTarget
 and returns a DataTexture containing the read data
@@ -313,11 +317,11 @@ options
 
 ***
 
-### instantiateRenderer()
+### ~~instantiateRenderer()~~
 
 > `static` **instantiateRenderer**(): `WebGPURenderer`
 
-Defined in: [src/decode/webgpu/core/QuadRenderer.ts:167](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgpu/core/QuadRenderer.ts#L167)
+Defined in: [src/decode/webgpu/core/QuadRenderer.ts:168](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgpu/core/QuadRenderer.ts#L168)
 
 Instantiates a temporary renderer
 

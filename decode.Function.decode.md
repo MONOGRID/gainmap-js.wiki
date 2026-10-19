@@ -1,10 +1,10 @@
 [@monogrid/gainmap-js](../wiki/modules) / [decode](../wiki/decode) / decode
 
-# Function: decode()
+# ~~Function: decode()~~
 
 > **decode**(`params`): [`QuadRenderer`](../wiki/core.Class.QuadRenderer)\<`1016`\>
 
-Defined in: [src/decode/webgl/decode.ts:71](https://github.com/MONOGRID/gainmap-js/blob/6570966b3c16dc86d68a1f9848d7683bbef9e206/src/decode/webgl/decode.ts#L71)
+Defined in: [src/decode/webgl/decode.ts:73](https://github.com/MONOGRID/gainmap-js/blob/4bb8f6c9f1070cab7e040f9f94c41d5c41770b20/src/decode/webgl/decode.ts#L73)
 
 Decodes a gain map using a WebGL RenderTarget
 
@@ -17,6 +17,10 @@ Decodes a gain map using a WebGL RenderTarget
 ## Returns
 
 [`QuadRenderer`](../wiki/core.Class.QuadRenderer)\<`1016`\>
+
+## Deprecated
+
+Will be removed in v4.0.0. Use `gainMapNode()` from `@monogrid/gainmap-js/webgpu` with `WebGPURenderer` (which also has a WebGL2 backend) instead: it is **not a drop-in replacement**, it returns a `GainMapNode` instead of a render target, see the [migration guide](https://github.com/MONOGRID/gainmap-js#migrating-to-v400).
 
 ## Example
 
