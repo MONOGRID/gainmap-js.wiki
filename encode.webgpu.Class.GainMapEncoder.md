@@ -2,7 +2,7 @@
 
 # Class: GainMapEncoder
 
-Defined in: [src/encode/webgpu/GainMapEncoder.ts:115](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/GainMapEncoder.ts#L115)
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:121](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L121)
 
 Encodes an HDR image into an SDR rendition + a gain map, on the GPU, with TSL nodes.
 
@@ -47,7 +47,7 @@ const jpeg = encodeJPEGMetadata(result)
 
 > **new GainMapEncoder**(`image`, `options?`): `GainMapEncoder`
 
-Defined in: [src/encode/webgpu/GainMapEncoder.ts:131](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/GainMapEncoder.ts#L131)
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:137](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L137)
 
 #### Parameters
 
@@ -73,7 +73,7 @@ encoding parameters, all of them can be changed later through the node uniforms
 
 > `readonly` **gainMap**: [`GainMapEncoderNode`](../wiki/encode.webgpu.Class.GainMapEncoderNode)
 
-Defined in: [src/encode/webgpu/GainMapEncoder.ts:123](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/GainMapEncoder.ts#L123)
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:129](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L129)
 
 The gain map node
 
@@ -83,7 +83,7 @@ The gain map node
 
 > `readonly` **sdr**: [`SDRRenditionNode`](../wiki/encode.webgpu.Class.SDRRenditionNode)
 
-Defined in: [src/encode/webgpu/GainMapEncoder.ts:119](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/GainMapEncoder.ts#L119)
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:125](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L125)
 
 The SDR rendition node
 
@@ -95,7 +95,7 @@ The SDR rendition node
 
 > **get** **height**(): `number`
 
-Defined in: [src/encode/webgpu/GainMapEncoder.ts:146](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/GainMapEncoder.ts#L146)
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:152](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L152)
 
 Height of the encoded images
 
@@ -111,7 +111,7 @@ Height of the encoded images
 
 > **get** **metadata**(): [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata)
 
-Defined in: [src/encode/webgpu/GainMapEncoder.ts:151](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/GainMapEncoder.ts#L151)
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:157](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L157)
 
 The gain map metadata matching the current parameters
 
@@ -127,7 +127,7 @@ The gain map metadata matching the current parameters
 
 > **get** **width**(): `number`
 
-Defined in: [src/encode/webgpu/GainMapEncoder.ts:144](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/GainMapEncoder.ts#L144)
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:150](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L150)
 
 Width of the encoded images
 
@@ -141,7 +141,7 @@ Width of the encoded images
 
 > **compress**(`renderer`, `options`): `Promise`\<[`GainMapEncoderCompressedResult`](../wiki/encode.webgpu.TypeAlias.GainMapEncoderCompressedResult)\>
 
-Defined in: [src/encode/webgpu/GainMapEncoder.ts:213](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/GainMapEncoder.ts#L213)
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:249](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L249)
 
 Renders (if needed), reads back and compresses the SDR rendition and gain map
 
@@ -171,7 +171,7 @@ if the browser does not support [createImageBitmap](https://caniuse.com/createim
 
 > **createPreviewNode**(): [`GainMapNode`](../wiki/decode.webgpu.Class.GainMapNode)
 
-Defined in: [src/encode/webgpu/GainMapEncoder.ts:173](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/GainMapEncoder.ts#L173)
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:209](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L209)
 
 Creates a [GainMapNode](../wiki/decode.webgpu.Class.GainMapNode) decoding the encoded result on the fly,
 it follows any change to the encoding parameters.
@@ -187,7 +187,7 @@ Its `maxDisplayBoost` is initialized to restore the full HDR range, and is not c
 
 > **dispose**(): `void`
 
-Defined in: [src/encode/webgpu/GainMapEncoder.ts:235](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/GainMapEncoder.ts#L235)
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:271](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L271)
 
 Disposes the nodes, and the HDR texture if it was created by the encoder from raw data
 
@@ -197,11 +197,42 @@ Disposes the nodes, and the HDR texture if it was created by the encoder from ra
 
 ***
 
+### fitContentBoost()
+
+> **fitContentBoost**(`renderer`): `Promise`\<\{ `max`: `number`; `min`: `number`; \}\>
+
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:189](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L189)
+
+Finds the actual range of the per pixel gain between the HDR image and its current SDR rendition
+and uses it as `minContentBoost` / `maxContentBoost`, so that the gain map can restore the HDR image exactly.
+
+Unlike [GainMapEncoder.fitMaxContentBoost](../wiki/#fitmaxcontentboost) this takes the SDR rendition into account:
+tone mapping operators like Cineon, AgX or ACES make some pixels of the SDR rendition brighter
+(or less saturated) than the HDR image, which requires a `minContentBoost` below 1,
+and they compress highlights more than a plain clamp, which may require a `maxContentBoost` above the HDR max.
+Exposure, brightness, contrast and saturation have the same effect.
+
+Call it again whenever the SDR rendition or the offsets change.
+
+#### Parameters
+
+##### renderer
+
+`WebGPURenderer`
+
+#### Returns
+
+`Promise`\<\{ `max`: `number`; `min`: `number`; \}\>
+
+the new `minContentBoost` and `maxContentBoost`
+
+***
+
 ### fitMaxContentBoost()
 
 > **fitMaxContentBoost**(`renderer`): `Promise`\<`number`\>
 
-Defined in: [src/encode/webgpu/GainMapEncoder.ts:162](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/GainMapEncoder.ts#L162)
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:168](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L168)
 
 Finds the max value of the HDR image and uses it as `maxContentBoost`,
 so the full HDR range is encoded.
@@ -224,7 +255,7 @@ the new `maxContentBoost`
 
 > **read**(`renderer`): `Promise`\<[`GainMapEncoderRawResult`](../wiki/encode.webgpu.TypeAlias.GainMapEncoderRawResult)\>
 
-Defined in: [src/encode/webgpu/GainMapEncoder.ts:192](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/GainMapEncoder.ts#L192)
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:228](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L228)
 
 Renders (if needed) and reads back the raw SDR rendition and gain map
 
@@ -244,7 +275,7 @@ Renders (if needed) and reads back the raw SDR rendition and gain map
 
 > **render**(`renderer`): `void`
 
-Defined in: [src/encode/webgpu/GainMapEncoder.ts:182](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/GainMapEncoder.ts#L182)
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:218](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L218)
 
 Renders the SDR rendition and the gain map, only if something changed since the last render
 

@@ -4,7 +4,7 @@
 
 > **GainMapEncoderRawResult** = `object`
 
-Defined in: [src/encode/webgpu/GainMapEncoder.ts:28](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/GainMapEncoder.ts#L28)
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:34](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L34)
 
 Raw (uncompressed) result of a [GainMapEncoder](../wiki/encode.webgpu.Class.GainMapEncoder)
 
@@ -14,7 +14,7 @@ Raw (uncompressed) result of a [GainMapEncoder](../wiki/encode.webgpu.Class.Gain
 
 > **gainMap**: `ImageData`
 
-Defined in: [src/encode/webgpu/GainMapEncoder.ts:32](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/GainMapEncoder.ts#L32)
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:38](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L38)
 
 Gain map, rows top to bottom
 
@@ -24,7 +24,7 @@ Gain map, rows top to bottom
 
 > **metadata**: [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata)
 
-Defined in: [src/encode/webgpu/GainMapEncoder.ts:33](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/GainMapEncoder.ts#L33)
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:39](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L39)
 
 ***
 
@@ -32,6 +32,6 @@ Defined in: [src/encode/webgpu/GainMapEncoder.ts:33](https://github.com/MONOGRID
 
 > **sdr**: `ImageData`
 
-Defined in: [src/encode/webgpu/GainMapEncoder.ts:30](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/GainMapEncoder.ts#L30)
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:36](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L36)
 
 SDR rendition, rows top to bottom

@@ -4,7 +4,7 @@
 
 > **HDRInput** = `Texture` \| `Node`
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:26](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/nodes/SDRRenditionNode.ts#L26)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:26](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/SDRRenditionNode.ts#L26)
 
 HDR input of the encoder: a texture or any TSL node returning a linear HDR color (vec3 or vec4)
 

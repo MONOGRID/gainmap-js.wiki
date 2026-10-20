@@ -4,7 +4,7 @@
 
 > **extractISO**(`input`): [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata) \| `undefined`
 
-Defined in: [src/decode/shared/utils/extractISO.ts:19](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/decode/shared/utils/extractISO.ts#L19)
+Defined in: [src/decode/shared/utils/extractISO.ts:19](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/decode/shared/utils/extractISO.ts#L19)
 
 Extracts ISO 21496-1 gain map metadata from a JPEG file
 

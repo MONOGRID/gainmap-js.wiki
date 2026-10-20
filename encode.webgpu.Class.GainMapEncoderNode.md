@@ -2,7 +2,7 @@
 
 # Class: GainMapEncoderNode
 
-Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:54](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L54)
+Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:54](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L54)
 
 A TSL texture node holding the gain map (recovery map) of an HDR image: the second step of gain map encoding.
 
@@ -35,7 +35,7 @@ const metadata = gainMap.metadata
 
 > **new GainMapEncoderNode**(`sdr`, `params?`): `GainMapEncoderNode`
 
-Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:73](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L73)
+Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:79](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L79)
 
 #### Parameters
 
@@ -65,7 +65,7 @@ encoding parameters, all of them can be changed later through the uniforms
 
 > `protected` **\_material**: `NodeMaterial`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:42](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/core/webgpu/RenderTargetNode.ts#L42)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:42](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/core/webgpu/RenderTargetNode.ts#L42)
 
 #### Inherited from
 
@@ -77,7 +77,7 @@ Defined in: [src/core/webgpu/RenderTargetNode.ts:42](https://github.com/MONOGRID
 
 > `protected` **\_quadMesh**: `QuadMesh`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:41](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/core/webgpu/RenderTargetNode.ts#L41)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:41](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/core/webgpu/RenderTargetNode.ts#L41)
 
 #### Inherited from
 
@@ -85,11 +85,22 @@ Defined in: [src/core/webgpu/RenderTargetNode.ts:41](https://github.com/MONOGRID
 
 ***
 
+### pixelGain
+
+> `readonly` **pixelGain**: `Node`\<`"vec3"`\>
+
+Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:71](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L71)
+
+The linear gain of each pixel, `(hdr + offsetHdr) / (sdr + offsetSdr)`, before it's clamped
+to the content boost range and encoded
+
+***
+
 ### renderTarget
 
 > `readonly` **renderTarget**: `RenderTarget`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:33](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/core/webgpu/RenderTargetNode.ts#L33)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:33](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/core/webgpu/RenderTargetNode.ts#L33)
 
 The render target holding the result
 
@@ -103,7 +114,7 @@ The render target holding the result
 
 > **revision**: `number` = `0`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:39](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/core/webgpu/RenderTargetNode.ts#L39)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:39](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/core/webgpu/RenderTargetNode.ts#L39)
 
 Incremented every time the render target is rendered,
 nodes depending on this one use it to know when to render again
@@ -118,7 +129,7 @@ nodes depending on this one use it to know when to render again
 
 > `readonly` **sdr**: [`SDRRenditionNode`](../wiki/encode.webgpu.Class.SDRRenditionNode)
 
-Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:60](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L60)
+Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:60](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L60)
 
 The SDR rendition this gain map is computed from
 
@@ -128,7 +139,7 @@ The SDR rendition this gain map is computed from
 
 > `readonly` **uniforms**: [`GainMapEncoderNodeUniforms`](../wiki/encode.webgpu.TypeAlias.GainMapEncoderNodeUniforms)
 
-Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:65](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L65)
+Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:65](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L65)
 
 Shared uniforms
 
@@ -140,7 +151,7 @@ Shared uniforms
 
 > **get** **gamma**(): `UniformNode`\<`"vec3"`, `Vector3`\>
 
-Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:110](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L110)
+Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:116](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L116)
 
 ##### See
 
@@ -158,7 +169,7 @@ Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:110](https://github.c
 
 > **get** **height**(): `number`
 
-Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:129](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L129)
+Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:135](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L135)
 
 Same size as the SDR rendition
 
@@ -178,7 +189,7 @@ Same size as the SDR rendition
 
 > **get** **maxContentBoost**(): `UniformNode`\<`"float"`, `number`\>
 
-Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:124](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L124)
+Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:130](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L130)
 
 ##### See
 
@@ -200,7 +211,7 @@ Non logarithmic space, values <= 1 are clamped to 1.0001 since a gain map can't 
 
 > **get** **metadata**(): [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata)
 
-Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:139](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L139)
+Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:145](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L145)
 
 The gain map metadata matching the current uniform values
 
@@ -216,7 +227,7 @@ The gain map metadata matching the current uniform values
 
 > **get** **minContentBoost**(): `UniformNode`\<`"float"`, `number`\>
 
-Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:119](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L119)
+Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:125](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L125)
 
 ##### See
 
@@ -238,7 +249,7 @@ Non logarithmic space
 
 > **get** **offsetHdr**(): `UniformNode`\<`"vec3"`, `Vector3`\>
 
-Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:114](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L114)
+Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:120](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L120)
 
 ##### See
 
@@ -256,7 +267,7 @@ Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:114](https://github.c
 
 > **get** **offsetSdr**(): `UniformNode`\<`"vec3"`, `Vector3`\>
 
-Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:112](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L112)
+Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:118](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L118)
 
 ##### See
 
@@ -274,7 +285,7 @@ Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:112](https://github.c
 
 > **get** **value**(): `Texture`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:139](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/core/webgpu/RenderTargetNode.ts#L139)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:139](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/core/webgpu/RenderTargetNode.ts#L139)
 
 ##### Returns
 
@@ -284,7 +295,7 @@ Defined in: [src/core/webgpu/RenderTargetNode.ts:139](https://github.com/MONOGRI
 
 > **set** **value**(`value`): `void`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:133](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/core/webgpu/RenderTargetNode.ts#L133)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:133](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/core/webgpu/RenderTargetNode.ts#L133)
 
 ##### Parameters
 
@@ -308,7 +319,7 @@ Defined in: [src/core/webgpu/RenderTargetNode.ts:133](https://github.com/MONOGRI
 
 > **get** **width**(): `number`
 
-Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:127](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L127)
+Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:133](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L133)
 
 Same size as the SDR rendition
 
@@ -328,7 +339,7 @@ Same size as the SDR rendition
 
 > **get** `static` **type**(): `string`
 
-Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:55](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L55)
+Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:55](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L55)
 
 ##### Returns
 
@@ -340,7 +351,7 @@ Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:55](https://github.co
 
 > `protected` **\_getDependencies**(): [`SDRRenditionNode`](../wiki/encode.webgpu.Class.SDRRenditionNode)[]
 
-Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:162](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L162)
+Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:168](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L168)
 
 Render target nodes read by this node, rendered (if needed) before this one
 
@@ -358,7 +369,7 @@ Render target nodes read by this node, rendered (if needed) before this one
 
 > `protected` **\_getState**(): `number`[]
 
-Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:154](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L154)
+Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:160](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L160)
 
 Values the result depends on, compared with `===` to the ones of the last render
 
@@ -376,7 +387,7 @@ Values the result depends on, compared with `===` to the ones of the last render
 
 > `protected` **\_onRender**(): `void`
 
-Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:166](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L166)
+Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:172](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L172)
 
 Called after the render target has been rendered
 
@@ -394,7 +405,7 @@ Called after the render target has been rendered
 
 > **clone**(): `GainMapEncoderNode`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:147](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/core/webgpu/RenderTargetNode.ts#L147)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:147](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/core/webgpu/RenderTargetNode.ts#L147)
 
 Clones created by `sample()` & co. are plain TextureNodes reading this node's texture,
 they keep it updated before rendering as well
@@ -413,7 +424,7 @@ they keep it updated before rendering as well
 
 > **dispose**(): `void`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:158](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/core/webgpu/RenderTargetNode.ts#L158)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:158](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/core/webgpu/RenderTargetNode.ts#L158)
 
 Disposes the render target and the material
 
@@ -431,7 +442,7 @@ Disposes the render target and the material
 
 > **invalidate**(): `GainMapEncoderNode`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:87](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/core/webgpu/RenderTargetNode.ts#L87)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:87](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/core/webgpu/RenderTargetNode.ts#L87)
 
 Forces a render the next time [RenderTargetNode.render](../wiki/decode.webgpu.Class.RenderTargetNode#render) is called,
 use it when something the node can't track changed (e.g. a custom input node)
@@ -450,7 +461,7 @@ use it when something the node can't track changed (e.g. a custom input node)
 
 > **render**(`renderer`): `boolean`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:100](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/core/webgpu/RenderTargetNode.ts#L100)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:100](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/core/webgpu/RenderTargetNode.ts#L100)
 
 Renders into [RenderTargetNode.renderTarget](../wiki/decode.webgpu.Class.RenderTargetNode#rendertarget), only if something changed since the last render.
 

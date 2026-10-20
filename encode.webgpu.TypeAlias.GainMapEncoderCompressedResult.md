@@ -4,7 +4,7 @@
 
 > **GainMapEncoderCompressedResult** = [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata) & `object`
 
-Defined in: [src/encode/webgpu/GainMapEncoder.ts:43](https://github.com/MONOGRID/gainmap-js/blob/66c63ae72a13114a358a841134621727efc4027e/src/encode/webgpu/GainMapEncoder.ts#L43)
+Defined in: [src/encode/webgpu/GainMapEncoder.ts:49](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/GainMapEncoder.ts#L49)
 
 Compressed result of a [GainMapEncoder](../wiki/encode.webgpu.Class.GainMapEncoder),
 can be passed as is to `encodeJPEGMetadata` when compressed as `image/jpeg`
