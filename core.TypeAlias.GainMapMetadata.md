@@ -4,7 +4,7 @@
 
 > **GainMapMetadata** = `object`
 
-Defined in: [src/core/types.ts:14](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/core/types.ts#L14)
+Defined in: [src/core/types.ts:14](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/core/types.ts#L14)
 
 This is the Metadata stored in an encoded Gainmap which is used
 to decode it and return an HDR image
@@ -15,7 +15,7 @@ to decode it and return an HDR image
 
 > **gainMapMax**: \[`number`, `number`, `number`\]
 
-Defined in: [src/core/types.ts:69](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/core/types.ts#L69)
+Defined in: [src/core/types.ts:69](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/core/types.ts#L69)
 
 This is log2 of max content boost, which is the maximum allowed ratio of
 the linear luminance for the Target HDR rendition relative to
@@ -27,7 +27,7 @@ the linear luminance for the Target HDR rendition relative to
 
 > **gainMapMin**: \[`number`, `number`, `number`\]
 
-Defined in: [src/core/types.ts:63](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/core/types.ts#L63)
+Defined in: [src/core/types.ts:63](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/core/types.ts#L63)
 
 This is log2 of min content boost, which is the minimum allowed ratio of
 the linear luminance for the target HDR rendition relative to
@@ -39,7 +39,7 @@ the linear luminance for the target HDR rendition relative to
 
 > **gamma**: \[`number`, `number`, `number`\]
 
-Defined in: [src/core/types.ts:26](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/core/types.ts#L26)
+Defined in: [src/core/types.ts:26](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/core/types.ts#L26)
 
 This is the gamma to apply to the stored map values.
 
@@ -64,7 +64,7 @@ This is the gamma to apply to the stored map values.
 
 > **hdrCapacityMax**: `number`
 
-Defined in: [src/core/types.ts:47](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/core/types.ts#L47)
+Defined in: [src/core/types.ts:47](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/core/types.ts#L47)
 
 Stores the value of hdr_capacity_max. This is log2 of the maximum display boost value for which the map is applied completely.
 
@@ -82,7 +82,7 @@ Logarithmic space
 
 > **hdrCapacityMin**: `number`
 
-Defined in: [src/core/types.ts:36](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/core/types.ts#L36)
+Defined in: [src/core/types.ts:36](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/core/types.ts#L36)
 
 This is log2 of the minimum display boost value for which the map is applied at all.
 
@@ -99,7 +99,7 @@ Logarithmic space
 
 > **offsetHdr**: \[`number`, `number`, `number`\]
 
-Defined in: [src/core/types.ts:57](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/core/types.ts#L57)
+Defined in: [src/core/types.ts:57](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/core/types.ts#L57)
 
 This is the offset to apply to the HDR pixel values during gain map generation and application.
 
@@ -115,7 +115,7 @@ This is the offset to apply to the HDR pixel values during gain map generation a
 
 > **offsetSdr**: \[`number`, `number`, `number`\]
 
-Defined in: [src/core/types.ts:52](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/core/types.ts#L52)
+Defined in: [src/core/types.ts:52](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/core/types.ts#L52)
 
 This is the offset to apply to the SDR pixel values during gain map generation and application
 

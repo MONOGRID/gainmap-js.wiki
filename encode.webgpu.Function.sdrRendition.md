@@ -4,7 +4,7 @@
 
 > **sdrRendition**(`hdr`, `options?`): [`SDRRenditionNode`](../wiki/encode.webgpu.Class.SDRRenditionNode) & `NodeClass`\<`NodeClassEventMap`\> & `NodeElements` & `object`
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:244](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/SDRRenditionNode.ts#L244)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:244](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/encode/webgpu/nodes/SDRRenditionNode.ts#L244)
 
 TSL function creating a [SDRRenditionNode](../wiki/encode.webgpu.Class.SDRRenditionNode)
 

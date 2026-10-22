@@ -4,7 +4,7 @@
 
 > **SDRRenditionNodeOptions** = `object`
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:34](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/SDRRenditionNode.ts#L34)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:34](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/encode/webgpu/nodes/SDRRenditionNode.ts#L34)
 
 Options of a [SDRRenditionNode](../wiki/encode.webgpu.Class.SDRRenditionNode)
 
@@ -14,7 +14,7 @@ Options of a [SDRRenditionNode](../wiki/encode.webgpu.Class.SDRRenditionNode)
 
 > `optional` **height?**: `number`
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:49](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/SDRRenditionNode.ts#L49)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:49](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/encode/webgpu/nodes/SDRRenditionNode.ts#L49)
 
 Height of the output, required when the HDR input is a generic node
 (textures and texture nodes provide their own size)
@@ -25,7 +25,7 @@ Height of the output, required when the HDR input is a generic node
 
 > `optional` **toneMapping?**: `ToneMapping`
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:39](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/SDRRenditionNode.ts#L39)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:39](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/encode/webgpu/nodes/SDRRenditionNode.ts#L39)
 
 Tone mapping applied to the SDR rendition
 
@@ -39,7 +39,7 @@ Tone mapping applied to the SDR rendition
 
 > `optional` **width?**: `number`
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:44](https://github.com/MONOGRID/gainmap-js/blob/c7a691fa080027fc08171931f6863896496d2c92/src/encode/webgpu/nodes/SDRRenditionNode.ts#L44)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:44](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/encode/webgpu/nodes/SDRRenditionNode.ts#L44)
 
 Width of the output, required when the HDR input is a generic node
 (textures and texture nodes provide their own size)
