@@ -4,6 +4,6 @@
 
 > **HDRRawImageBuffer** = `NonNullable`\<`DataTextureLoaderTexData`\[`"data"`\]\>
 
-Defined in: [src/encode/types.ts:106](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/encode/types.ts#L106)
+Defined in: [src/encode/types.ts:106](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/encode/types.ts#L106)
 
 Accepted HDR image buffers, definitions coming from the THREE.js Library types

@@ -2,7 +2,7 @@
 
 # Class: HDRJPGNodeLoader
 
-Defined in: [src/decode/webgpu/loaders/HDRJPGNodeLoader.ts:32](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/decode/webgpu/loaders/HDRJPGNodeLoader.ts#L32)
+Defined in: [src/decode/webgpu/loaders/HDRJPGNodeLoader.ts:32](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/decode/webgpu/loaders/HDRJPGNodeLoader.ts#L32)
 
 A Three.js Loader for a JPEG with embedded gain map metadata,
 returning a [GainMapNode](../wiki/decode.webgpu.Class.GainMapNode) (a TSL texture node holding the decoded HDR image).
@@ -61,7 +61,7 @@ Defined in: node\_modules/@types/three/src/loaders/Loader.d.ts:7
 
 > **load**(`url`, `onLoad?`, `onProgress?`, `onError?`): [`GainMapNode`](../wiki/decode.webgpu.Class.GainMapNode)
 
-Defined in: [src/decode/webgpu/loaders/HDRJPGNodeLoader.ts:43](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/decode/webgpu/loaders/HDRJPGNodeLoader.ts#L43)
+Defined in: [src/decode/webgpu/loaders/HDRJPGNodeLoader.ts:43](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/decode/webgpu/loaders/HDRJPGNodeLoader.ts#L43)
 
 Loads a JPEG containing gain map metadata
 Renders a normal SDR image if gainmap data is not found

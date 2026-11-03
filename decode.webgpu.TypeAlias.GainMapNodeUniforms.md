@@ -4,7 +4,7 @@
 
 > **GainMapNodeUniforms** = `object`
 
-Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:26](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/decode/webgpu/nodes/GainMapNode.ts#L26)
+Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:26](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/decode/webgpu/nodes/GainMapNode.ts#L26)
 
 Textures and uniforms driving a [GainMapNode](../wiki/decode.webgpu.Class.GainMapNode) decode
 
@@ -14,7 +14,7 @@ Textures and uniforms driving a [GainMapNode](../wiki/decode.webgpu.Class.GainMa
 
 > **gainMap**: `TextureNode`
 
-Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:28](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/decode/webgpu/nodes/GainMapNode.ts#L28)
+Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:28](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/decode/webgpu/nodes/GainMapNode.ts#L28)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:28](https://github.com/MONOG
 
 > **gainMapMax**: `UniformNode`\<`"vec3"`, `Vector3`\>
 
-Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:33](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/decode/webgpu/nodes/GainMapNode.ts#L33)
+Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:33](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/decode/webgpu/nodes/GainMapNode.ts#L33)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:33](https://github.com/MONOG
 
 > **gainMapMin**: `UniformNode`\<`"vec3"`, `Vector3`\>
 
-Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:32](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/decode/webgpu/nodes/GainMapNode.ts#L32)
+Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:32](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/decode/webgpu/nodes/GainMapNode.ts#L32)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:32](https://github.com/MONOG
 
 > **gamma**: `UniformNode`\<`"vec3"`, `Vector3`\>
 
-Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:29](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/decode/webgpu/nodes/GainMapNode.ts#L29)
+Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:29](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/decode/webgpu/nodes/GainMapNode.ts#L29)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:29](https://github.com/MONOG
 
 > **hdrCapacityMax**: `UniformNode`\<`"float"`, `number`\>
 
-Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:35](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/decode/webgpu/nodes/GainMapNode.ts#L35)
+Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:35](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/decode/webgpu/nodes/GainMapNode.ts#L35)
 
 ***
 
@@ -54,7 +54,7 @@ Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:35](https://github.com/MONOG
 
 > **hdrCapacityMin**: `UniformNode`\<`"float"`, `number`\>
 
-Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:34](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/decode/webgpu/nodes/GainMapNode.ts#L34)
+Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:34](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/decode/webgpu/nodes/GainMapNode.ts#L34)
 
 ***
 
@@ -62,7 +62,7 @@ Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:34](https://github.com/MONOG
 
 > **maxDisplayBoost**: `UniformNode`\<`"float"`, `number`\>
 
-Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:36](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/decode/webgpu/nodes/GainMapNode.ts#L36)
+Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:36](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/decode/webgpu/nodes/GainMapNode.ts#L36)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:36](https://github.com/MONOG
 
 > **offsetHdr**: `UniformNode`\<`"vec3"`, `Vector3`\>
 
-Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:31](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/decode/webgpu/nodes/GainMapNode.ts#L31)
+Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:31](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/decode/webgpu/nodes/GainMapNode.ts#L31)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:31](https://github.com/MONOG
 
 > **offsetSdr**: `UniformNode`\<`"vec3"`, `Vector3`\>
 
-Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:30](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/decode/webgpu/nodes/GainMapNode.ts#L30)
+Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:30](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/decode/webgpu/nodes/GainMapNode.ts#L30)
 
 ***
 
@@ -86,4 +86,4 @@ Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:30](https://github.com/MONOG
 
 > **sdr**: `TextureNode`
 
-Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:27](https://github.com/MONOGRID/gainmap-js/blob/892af77a3693512b39f733a66dd12ddd08779f42/src/decode/webgpu/nodes/GainMapNode.ts#L27)
+Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:27](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/decode/webgpu/nodes/GainMapNode.ts#L27)
