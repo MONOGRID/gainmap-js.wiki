@@ -2,7 +2,7 @@
 
 # Class: GainMapNodeLoader
 
-Defined in: [src/decode/webgpu/loaders/GainMapNodeLoader.ts:28](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/decode/webgpu/loaders/GainMapNodeLoader.ts#L28)
+Defined in: [src/decode/webgpu/loaders/GainMapNodeLoader.ts:28](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/decode/webgpu/loaders/GainMapNodeLoader.ts#L28)
 
 A Three.js Loader for the gain map format stored as separate files (sdr image, gain map image, metadata json),
 returning a [GainMapNode](../wiki/decode.webgpu.Class.GainMapNode) (a TSL texture node holding the decoded HDR image).
@@ -58,7 +58,7 @@ Defined in: node\_modules/@types/three/src/loaders/Loader.d.ts:7
 
 > **load**(`urls`, `onLoad?`, `onProgress?`, `onError?`): [`GainMapNode`](../wiki/decode.webgpu.Class.GainMapNode)
 
-Defined in: [src/decode/webgpu/loaders/GainMapNodeLoader.ts:43](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/decode/webgpu/loaders/GainMapNodeLoader.ts#L43)
+Defined in: [src/decode/webgpu/loaders/GainMapNodeLoader.ts:43](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/decode/webgpu/loaders/GainMapNodeLoader.ts#L43)
 
 Loads a gainmap using separate data
 * sdr image

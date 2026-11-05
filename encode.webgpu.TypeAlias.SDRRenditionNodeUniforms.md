@@ -4,7 +4,7 @@
 
 > **SDRRenditionNodeUniforms** = `object`
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:55](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/encode/webgpu/nodes/SDRRenditionNode.ts#L55)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:55](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/encode/webgpu/nodes/SDRRenditionNode.ts#L55)
 
 Uniforms driving a [SDRRenditionNode](../wiki/encode.webgpu.Class.SDRRenditionNode)
 
@@ -14,7 +14,7 @@ Uniforms driving a [SDRRenditionNode](../wiki/encode.webgpu.Class.SDRRenditionNo
 
 > **brightness**: `UniformNode`\<`"float"`, `number`\>
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:57](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/encode/webgpu/nodes/SDRRenditionNode.ts#L57)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:57](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/encode/webgpu/nodes/SDRRenditionNode.ts#L57)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:57](https://github.com/
 
 > **contrast**: `UniformNode`\<`"float"`, `number`\>
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:58](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/encode/webgpu/nodes/SDRRenditionNode.ts#L58)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:58](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/encode/webgpu/nodes/SDRRenditionNode.ts#L58)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:58](https://github.com/
 
 > **exposure**: `UniformNode`\<`"float"`, `number`\>
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:56](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/encode/webgpu/nodes/SDRRenditionNode.ts#L56)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:56](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/encode/webgpu/nodes/SDRRenditionNode.ts#L56)
 
 ***
 
@@ -38,4 +38,4 @@ Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:56](https://github.com/
 
 > **saturation**: `UniformNode`\<`"float"`, `number`\>
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:59](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/encode/webgpu/nodes/SDRRenditionNode.ts#L59)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:59](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/encode/webgpu/nodes/SDRRenditionNode.ts#L59)

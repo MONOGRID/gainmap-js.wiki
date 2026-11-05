@@ -4,7 +4,7 @@
 
 > **gainMapNode**(`sdr`, `gainMap`, `metadata`): [`GainMapNode`](../wiki/decode.webgpu.Class.GainMapNode) & `NodeClass`\<`NodeClassEventMap`\> & `NodeElements` & `object`
 
-Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:252](https://github.com/MONOGRID/gainmap-js/blob/e91eafd0d3c30a77250bff2c1c0c35d6220985ff/src/decode/webgpu/nodes/GainMapNode.ts#L252)
+Defined in: [src/decode/webgpu/nodes/GainMapNode.ts:252](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/decode/webgpu/nodes/GainMapNode.ts#L252)
 
 TSL function creating a [GainMapNode](../wiki/decode.webgpu.Class.GainMapNode) from an SDR texture, a gain map texture and its metadata
 
