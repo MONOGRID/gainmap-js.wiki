@@ -4,7 +4,7 @@
 
 > **extractGainmapFromJPEG**(`jpegFile`): `Promise`\<\{ `gainMap`: `Uint8Array`\<`ArrayBuffer`\>; `metadata`: [`GainMapMetadata`](../wiki/core.TypeAlias.GainMapMetadata); `sdr`: `Uint8Array`\<`ArrayBuffer`\>; \}\>
 
-Defined in: [src/decode/shared/extract.ts:28](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/decode/shared/extract.ts#L28)
+Defined in: [src/decode/shared/extract.ts:28](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/decode/shared/extract.ts#L28)
 
 Extracts gain map metadata and the gain map recovery image
 from a single JPEG file.

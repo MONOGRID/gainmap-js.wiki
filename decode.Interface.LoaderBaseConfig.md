@@ -2,7 +2,7 @@
 
 # Interface: LoaderBaseConfig\<TRenderer, TQuadRenderer, TMaterial\>
 
-Defined in: [src/decode/shared/Loader.ts:16](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/decode/shared/Loader.ts#L16)
+Defined in: [src/decode/shared/Loader.ts:16](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/decode/shared/Loader.ts#L16)
 
 Configuration for the loader base class
 
@@ -26,7 +26,7 @@ Configuration for the loader base class
 
 > **createMaterial**: (`params`) => `TMaterial`
 
-Defined in: [src/decode/shared/Loader.ts:19](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/decode/shared/Loader.ts#L19)
+Defined in: [src/decode/shared/Loader.ts:19](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/decode/shared/Loader.ts#L19)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [src/decode/shared/Loader.ts:19](https://github.com/MONOGRID/gainmap
 
 > **createQuadRenderer**: (`params`) => `TQuadRenderer`
 
-Defined in: [src/decode/shared/Loader.ts:20](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/decode/shared/Loader.ts#L20)
+Defined in: [src/decode/shared/Loader.ts:20](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/decode/shared/Loader.ts#L20)
 
 #### Parameters
 
@@ -88,7 +88,7 @@ Defined in: [src/decode/shared/Loader.ts:20](https://github.com/MONOGRID/gainmap
 
 > `optional` **renderer?**: `TRenderer`
 
-Defined in: [src/decode/shared/Loader.ts:17](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/decode/shared/Loader.ts#L17)
+Defined in: [src/decode/shared/Loader.ts:17](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/decode/shared/Loader.ts#L17)
 
 ***
 
@@ -96,4 +96,4 @@ Defined in: [src/decode/shared/Loader.ts:17](https://github.com/MONOGRID/gainmap
 
 > `optional` **renderTargetOptions?**: [`QuadRendererTextureOptions`](../wiki/core.TypeAlias.QuadRendererTextureOptions)
 
-Defined in: [src/decode/shared/Loader.ts:18](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/decode/shared/Loader.ts#L18)
+Defined in: [src/decode/shared/Loader.ts:18](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/decode/shared/Loader.ts#L18)

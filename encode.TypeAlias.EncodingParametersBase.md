@@ -4,7 +4,7 @@
 
 > **EncodingParametersBase** = [`GainmapEncodingParameters`](../wiki/encode.TypeAlias.GainmapEncodingParameters) & `object`
 
-Defined in: [src/encode/types.ts:70](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/encode/types.ts#L70)
+Defined in: [src/encode/types.ts:70](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/encode/types.ts#L70)
 
 Parameters used to Encode a GainMap
 

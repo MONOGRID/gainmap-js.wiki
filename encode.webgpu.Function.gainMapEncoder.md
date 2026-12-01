@@ -4,7 +4,7 @@
 
 > **gainMapEncoder**(`sdr`, `params?`): [`GainMapEncoderNode`](../wiki/encode.webgpu.Class.GainMapEncoderNode) & `NodeClass`\<`NodeClassEventMap`\> & `NodeElements` & `object`
 
-Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:194](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L194)
+Defined in: [src/encode/webgpu/nodes/GainMapEncoderNode.ts:194](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/encode/webgpu/nodes/GainMapEncoderNode.ts#L194)
 
 TSL function creating a [GainMapEncoderNode](../wiki/encode.webgpu.Class.GainMapEncoderNode)
 

@@ -2,7 +2,7 @@
 
 # Abstract Class: RenderTargetNode
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:29](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/core/webgpu/RenderTargetNode.ts#L29)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:29](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L29)
 
 Base class for TSL texture nodes whose texture is a render target, filled by rendering a full screen quad.
 
@@ -31,7 +31,7 @@ call [RenderTargetNode.render](../wiki/#render) yourself.
 
 > **new RenderTargetNode**(`material`, `renderTargetOptions`): `RenderTargetNode`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:52](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/core/webgpu/RenderTargetNode.ts#L52)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:52](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L52)
 
 #### Parameters
 
@@ -62,7 +62,7 @@ and resized to [RenderTargetNode.width](../wiki/#width) x [RenderTargetNode.heig
 
 > `protected` **\_material**: `NodeMaterial`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:42](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/core/webgpu/RenderTargetNode.ts#L42)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:42](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L42)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [src/core/webgpu/RenderTargetNode.ts:42](https://github.com/MONOGRID
 
 > `protected` **\_quadMesh**: `QuadMesh`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:41](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/core/webgpu/RenderTargetNode.ts#L41)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:41](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L41)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [src/core/webgpu/RenderTargetNode.ts:41](https://github.com/MONOGRID
 
 > `readonly` **renderTarget**: `RenderTarget`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:33](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/core/webgpu/RenderTargetNode.ts#L33)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:33](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L33)
 
 The render target holding the result
 
@@ -88,7 +88,7 @@ The render target holding the result
 
 > **revision**: `number` = `0`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:39](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/core/webgpu/RenderTargetNode.ts#L39)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:39](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L39)
 
 Incremented every time the render target is rendered,
 nodes depending on this one use it to know when to render again
@@ -101,7 +101,7 @@ nodes depending on this one use it to know when to render again
 
 > **get** `abstract` **height**(): `number`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:66](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/core/webgpu/RenderTargetNode.ts#L66)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:66](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L66)
 
 Height of the result, the node doesn't render while it's 0
 
@@ -117,7 +117,7 @@ Height of the result, the node doesn't render while it's 0
 
 > **get** **value**(): `Texture`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:139](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/core/webgpu/RenderTargetNode.ts#L139)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:139](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L139)
 
 ##### Returns
 
@@ -127,7 +127,7 @@ Defined in: [src/core/webgpu/RenderTargetNode.ts:139](https://github.com/MONOGRI
 
 > **set** **value**(`value`): `void`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:133](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/core/webgpu/RenderTargetNode.ts#L133)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:133](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L133)
 
 ##### Parameters
 
@@ -151,7 +151,7 @@ Defined in: [src/core/webgpu/RenderTargetNode.ts:133](https://github.com/MONOGRI
 
 > **get** `abstract` **width**(): `number`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:64](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/core/webgpu/RenderTargetNode.ts#L64)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:64](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L64)
 
 Width of the result, the node doesn't render while it's 0
 
@@ -165,7 +165,7 @@ Width of the result, the node doesn't render while it's 0
 
 > `protected` **\_getDependencies**(): `RenderTargetNode`[]
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:76](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/core/webgpu/RenderTargetNode.ts#L76)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:76](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L76)
 
 Render target nodes read by this node, rendered (if needed) before this one
 
@@ -179,7 +179,7 @@ Render target nodes read by this node, rendered (if needed) before this one
 
 > `abstract` `protected` **\_getState**(): `unknown`[]
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:71](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/core/webgpu/RenderTargetNode.ts#L71)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:71](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L71)
 
 Values the result depends on, compared with `===` to the ones of the last render
 
@@ -193,7 +193,7 @@ Values the result depends on, compared with `===` to the ones of the last render
 
 > `protected` **\_onRender**(): `void`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:81](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/core/webgpu/RenderTargetNode.ts#L81)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:81](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L81)
 
 Called after the render target has been rendered
 
@@ -207,7 +207,7 @@ Called after the render target has been rendered
 
 > **clone**(): `RenderTargetNode`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:147](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/core/webgpu/RenderTargetNode.ts#L147)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:147](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L147)
 
 Clones created by `sample()` & co. are plain TextureNodes reading this node's texture,
 they keep it updated before rendering as well
@@ -226,7 +226,7 @@ they keep it updated before rendering as well
 
 > **dispose**(): `void`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:158](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/core/webgpu/RenderTargetNode.ts#L158)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:158](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L158)
 
 Disposes the render target and the material
 
@@ -244,7 +244,7 @@ Disposes the render target and the material
 
 > **invalidate**(): `RenderTargetNode`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:87](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/core/webgpu/RenderTargetNode.ts#L87)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:87](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L87)
 
 Forces a render the next time [RenderTargetNode.render](../wiki/#render) is called,
 use it when something the node can't track changed (e.g. a custom input node)
@@ -259,7 +259,7 @@ use it when something the node can't track changed (e.g. a custom input node)
 
 > **render**(`renderer`): `boolean`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:100](https://github.com/MONOGRID/gainmap-js/blob/b3cfd9f80e0f22d400d4b57707483ee0ac566757/src/core/webgpu/RenderTargetNode.ts#L100)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:100](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L100)
 
 Renders into [RenderTargetNode.renderTarget](../wiki/#rendertarget), only if something changed since the last render.
 
