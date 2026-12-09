@@ -2,7 +2,7 @@
 
 # Class: SDRRenditionNode
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:88](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/encode/webgpu/nodes/SDRRenditionNode.ts#L88)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:88](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/encode/webgpu/nodes/SDRRenditionNode.ts#L88)
 
 A TSL texture node holding the SDR rendition of an HDR image: the first step of gain map encoding.
 
@@ -34,7 +34,7 @@ sdr.setToneMapping(LinearToneMapping)
 
 > **new SDRRenditionNode**(`hdr`, `options?`): `SDRRenditionNode`
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:112](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/encode/webgpu/nodes/SDRRenditionNode.ts#L112)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:112](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/encode/webgpu/nodes/SDRRenditionNode.ts#L112)
 
 #### Parameters
 
@@ -66,7 +66,7 @@ if the input is a generic node and `width` or `height` are not provided
 
 > `protected` **\_material**: `NodeMaterial`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:42](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L42)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:42](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/core/webgpu/RenderTargetNode.ts#L42)
 
 #### Inherited from
 
@@ -78,7 +78,7 @@ Defined in: [src/core/webgpu/RenderTargetNode.ts:42](https://github.com/MONOGRID
 
 > `protected` **\_quadMesh**: `QuadMesh`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:41](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L41)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:41](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/core/webgpu/RenderTargetNode.ts#L41)
 
 #### Inherited from
 
@@ -90,7 +90,7 @@ Defined in: [src/core/webgpu/RenderTargetNode.ts:41](https://github.com/MONOGRID
 
 > `readonly` **hdr**: `Node`
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:94](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/encode/webgpu/nodes/SDRRenditionNode.ts#L94)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:94](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/encode/webgpu/nodes/SDRRenditionNode.ts#L94)
 
 The HDR input, as a node
 
@@ -100,7 +100,7 @@ The HDR input, as a node
 
 > `readonly` **renderTarget**: `RenderTarget`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:33](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L33)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:33](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/core/webgpu/RenderTargetNode.ts#L33)
 
 The render target holding the result
 
@@ -114,7 +114,7 @@ The render target holding the result
 
 > **revision**: `number` = `0`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:39](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L39)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:39](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/core/webgpu/RenderTargetNode.ts#L39)
 
 Incremented every time the render target is rendered,
 nodes depending on this one use it to know when to render again
@@ -129,7 +129,7 @@ nodes depending on this one use it to know when to render again
 
 > `readonly` **uniforms**: [`SDRRenditionNodeUniforms`](../wiki/encode.webgpu.TypeAlias.SDRRenditionNodeUniforms)
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:99](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/encode/webgpu/nodes/SDRRenditionNode.ts#L99)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:99](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/encode/webgpu/nodes/SDRRenditionNode.ts#L99)
 
 Shared uniforms
 
@@ -141,7 +141,7 @@ Shared uniforms
 
 > **get** **brightness**(): `UniformNode`\<`"float"`, `number`\>
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:146](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/encode/webgpu/nodes/SDRRenditionNode.ts#L146)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:146](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/encode/webgpu/nodes/SDRRenditionNode.ts#L146)
 
 Brightness offset applied after tone mapping
 
@@ -157,7 +157,7 @@ Brightness offset applied after tone mapping
 
 > **get** **contrast**(): `UniformNode`\<`"float"`, `number`\>
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:148](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/encode/webgpu/nodes/SDRRenditionNode.ts#L148)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:148](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/encode/webgpu/nodes/SDRRenditionNode.ts#L148)
 
 Contrast applied after tone mapping
 
@@ -173,7 +173,7 @@ Contrast applied after tone mapping
 
 > **get** **exposure**(): `UniformNode`\<`"float"`, `number`\>
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:144](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/encode/webgpu/nodes/SDRRenditionNode.ts#L144)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:144](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/encode/webgpu/nodes/SDRRenditionNode.ts#L144)
 
 Exposure applied to the HDR input before tone mapping
 
@@ -189,7 +189,7 @@ Exposure applied to the HDR input before tone mapping
 
 > **get** **height**(): `number`
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:179](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/encode/webgpu/nodes/SDRRenditionNode.ts#L179)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:179](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/encode/webgpu/nodes/SDRRenditionNode.ts#L179)
 
 Height of the output, 0 while the input texture is not loaded
 
@@ -209,7 +209,7 @@ Height of the output, 0 while the input texture is not loaded
 
 > **get** **saturation**(): `UniformNode`\<`"float"`, `number`\>
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:150](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/encode/webgpu/nodes/SDRRenditionNode.ts#L150)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:150](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/encode/webgpu/nodes/SDRRenditionNode.ts#L150)
 
 Saturation applied after tone mapping
 
@@ -225,7 +225,7 @@ Saturation applied after tone mapping
 
 > **get** **value**(): `Texture`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:139](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L139)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:139](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/core/webgpu/RenderTargetNode.ts#L139)
 
 ##### Returns
 
@@ -235,7 +235,7 @@ Defined in: [src/core/webgpu/RenderTargetNode.ts:139](https://github.com/MONOGRI
 
 > **set** **value**(`value`): `void`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:133](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L133)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:133](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/core/webgpu/RenderTargetNode.ts#L133)
 
 ##### Parameters
 
@@ -259,7 +259,7 @@ Defined in: [src/core/webgpu/RenderTargetNode.ts:133](https://github.com/MONOGRI
 
 > **get** **width**(): `number`
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:172](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/encode/webgpu/nodes/SDRRenditionNode.ts#L172)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:172](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/encode/webgpu/nodes/SDRRenditionNode.ts#L172)
 
 Width of the output, 0 while the input texture is not loaded
 
@@ -279,7 +279,7 @@ Width of the output, 0 while the input texture is not loaded
 
 > **get** `static` **type**(): `string`
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:89](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/encode/webgpu/nodes/SDRRenditionNode.ts#L89)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:89](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/encode/webgpu/nodes/SDRRenditionNode.ts#L89)
 
 ##### Returns
 
@@ -291,7 +291,7 @@ Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:89](https://github.com/
 
 > `protected` **\_getDependencies**(): [`RenderTargetNode`](../wiki/decode.webgpu.Class.RenderTargetNode)[]
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:233](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/encode/webgpu/nodes/SDRRenditionNode.ts#L233)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:233](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/encode/webgpu/nodes/SDRRenditionNode.ts#L233)
 
 Render target nodes read by this node, rendered (if needed) before this one
 
@@ -309,7 +309,7 @@ Render target nodes read by this node, rendered (if needed) before this one
 
 > `protected` **\_getState**(): (`number` \| `undefined`)[]
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:225](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/encode/webgpu/nodes/SDRRenditionNode.ts#L225)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:225](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/encode/webgpu/nodes/SDRRenditionNode.ts#L225)
 
 Values the result depends on, compared with `===` to the ones of the last render
 
@@ -327,7 +327,7 @@ Values the result depends on, compared with `===` to the ones of the last render
 
 > `protected` **\_onRender**(): `void`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:81](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L81)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:81](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/core/webgpu/RenderTargetNode.ts#L81)
 
 Called after the render target has been rendered
 
@@ -345,7 +345,7 @@ Called after the render target has been rendered
 
 > **clone**(): `SDRRenditionNode`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:147](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L147)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:147](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/core/webgpu/RenderTargetNode.ts#L147)
 
 Clones created by `sample()` & co. are plain TextureNodes reading this node's texture,
 they keep it updated before rendering as well
@@ -364,7 +364,7 @@ they keep it updated before rendering as well
 
 > **dispose**(): `void`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:158](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L158)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:158](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/core/webgpu/RenderTargetNode.ts#L158)
 
 Disposes the render target and the material
 
@@ -382,7 +382,7 @@ Disposes the render target and the material
 
 > **getToneMapping**(): `ToneMapping`
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:155](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/encode/webgpu/nodes/SDRRenditionNode.ts#L155)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:155](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/encode/webgpu/nodes/SDRRenditionNode.ts#L155)
 
 The tone mapping applied to the SDR rendition
 
@@ -396,7 +396,7 @@ The tone mapping applied to the SDR rendition
 
 > **invalidate**(): `SDRRenditionNode`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:87](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L87)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:87](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/core/webgpu/RenderTargetNode.ts#L87)
 
 Forces a render the next time [RenderTargetNode.render](../wiki/decode.webgpu.Class.RenderTargetNode#render) is called,
 use it when something the node can't track changed (e.g. a custom input node)
@@ -415,7 +415,7 @@ use it when something the node can't track changed (e.g. a custom input node)
 
 > **render**(`renderer`): `boolean`
 
-Defined in: [src/core/webgpu/RenderTargetNode.ts:100](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/core/webgpu/RenderTargetNode.ts#L100)
+Defined in: [src/core/webgpu/RenderTargetNode.ts:100](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/core/webgpu/RenderTargetNode.ts#L100)
 
 Renders into [RenderTargetNode.renderTarget](../wiki/decode.webgpu.Class.RenderTargetNode#rendertarget), only if something changed since the last render.
 
@@ -443,7 +443,7 @@ Called automatically when the node is part of a rendered node graph.
 
 > **setToneMapping**(`value`): `SDRRenditionNode`
 
-Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:164](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/encode/webgpu/nodes/SDRRenditionNode.ts#L164)
+Defined in: [src/encode/webgpu/nodes/SDRRenditionNode.ts:164](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/encode/webgpu/nodes/SDRRenditionNode.ts#L164)
 
 Sets the tone mapping applied to the SDR rendition
 (`toneMapping` can't be used as a property name: it's a TSL method of every node)

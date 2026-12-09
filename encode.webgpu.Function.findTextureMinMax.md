@@ -4,7 +4,7 @@
 
 > **findTextureMinMax**(`image`, `mode`, `renderer`, `size?`): `Promise`\<\[`number`, `number`, `number`\]\>
 
-Defined in: [src/encode/webgpu/find-texture-min-max.ts:49](https://github.com/MONOGRID/gainmap-js/blob/dcc4e3a28248e649c4d342c9167640e681ee5586/src/encode/webgpu/find-texture-min-max.ts#L49)
+Defined in: [src/encode/webgpu/find-texture-min-max.ts:49](https://github.com/MONOGRID/gainmap-js/blob/29b7759ec39cc1b1a00e992f858614005bc73ee0/src/encode/webgpu/find-texture-min-max.ts#L49)
 
 Finds the min or max value of each RGB channel of an HDR image, on the GPU.
 
